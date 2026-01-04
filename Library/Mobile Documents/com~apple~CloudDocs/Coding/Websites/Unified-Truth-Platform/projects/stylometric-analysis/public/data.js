@@ -1,6 +1,6 @@
 window.ANALYSIS_DATA = {
   "meta": {
-    "generated_at": "2025-12-22T19:52:17.002665+00:00",
+    "generated_at": "2026-01-04T12:05:37.012896+00:00",
     "output_path": "public/data.js",
     "pca_rows": 7498,
     "authorship_rows": 273
@@ -18076,16 +18076,16 @@ window.ANALYSIS_DATA = {
       "kjv_unique_count": 1753,
       "phonetic_match_percent": 83.33333333333334,
       "sample_matches": [
-        "Red",
-        "Antionum",
-        "Gen",
-        "Give",
-        "Lorp",
-        "King",
-        "Samuel",
-        "Yea",
-        "Kib",
-        "Ahah"
+        "Zarahemla",
+        "Blessed",
+        "Land",
+        "Fa",
+        "Cherubims",
+        "We",
+        "Israel",
+        "Our",
+        "Corom",
+        "Fear"
       ]
     },
     "drift": {
@@ -41111,16 +41111,16 @@ window.ANALYSIS_DATA = {
       "kjv_unique_count": 1753,
       "phonetic_match_percent": 83.33333333333334,
       "sample_matches": [
-        "Red",
-        "Antionum",
-        "Gen",
-        "Give",
-        "Lorp",
-        "King",
-        "Samuel",
-        "Yea",
-        "Kib",
-        "Ahah"
+        "Zarahemla",
+        "Blessed",
+        "Land",
+        "Fa",
+        "Cherubims",
+        "We",
+        "Israel",
+        "Our",
+        "Corom",
+        "Fear"
       ]
     },
     "point_7_drift": {
@@ -43288,122 +43288,122 @@ window.ANALYSIS_DATA = {
         ],
         "parallel_passages": [
           {
-            "late_war_text": "let loose upon them on all sides and they fought with all their might but the men of columbia rushed upon them and subdued",
-            "bom_text": "of nephi did fortify against them with their armies and with all their might trusting in the god and the rock of their salvation",
+            "late_war_text": "acted with him the ministers of the hartford convention now there was a certain hypocrite whose name was elijah and he was a false",
+            "bom_text": "the reign of the judges over the people of nephi there was a certain num ber of the dissenters from the people of nephi",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "and they set their engines to work upon the essex with all their might nevertheless david fought against them with desperation for there was",
-            "bom_text": "of nephi did fortify against them with their armies and with all their might trusting in the god and the rock of their salvation",
+            "late_war_text": "and helpless that dwelt round about the place after which at the close of the year they went against the beautiful village of buffalo",
+            "bom_text": "another trusting in the lord that they should meet again at the close of their harvest for they sup posed that great was the",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "the month after they had prepared themselves they rushed forth with all their might against the strong hold of columbia and as their deeds",
-            "bom_text": "of nephi did fortify against them with their armies and with all their might trusting in the god and the rock of their salvation",
+            "late_war_text": "and seven wounded after this isaac caused a burning coal to be placed in the guerriere that she might be consumed and the flames",
+            "bom_text": "is dead and that he stinketh and that he ought to be placed in the sepul chre but as for myself to me he",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "the words of solomon whose wisdom hath not been excelled that there is a time to weep and a time to rejoice not many",
-            "bom_text": "is no god i say unto you nay thou knowest that there is a god but thou lovest that lucre more than him and",
+            "late_war_text": "certain vessels of the people of the united states which they had taken from the king to be given up unto them saying verily",
+            "bom_text": "of the lamanites and a token of peace which custom they had taken from the nephites and rt came to pass that when he",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "the words of solomon whose wisdom hath not been excelled that there is a time to weep and a time to rejoice not many",
-            "bom_text": "him with bold ness and said unto him believest thou that there is a god and he answered and said unto him i do",
+            "late_war_text": "unawares upon the men of lawrence nevertheless towards the going down of the sun the vessels drew nigh to each other and lawrence spake",
+            "bom_text": "as they had been spoken for behold at the going down of the sun there was no darkness and the people began to be",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "the words of solomon whose wisdom hath not been excelled that there is a time to weep and a time to rejoice not many",
-            "bom_text": "know what that meaneth and the ammon saith believest thou that there is a great spirit and he saith yea and ammon saith this",
+            "late_war_text": "unawares upon the men of lawrence nevertheless towards the going down of the sun the vessels drew nigh to each other and lawrence spake",
+            "bom_text": "he did cry from the morning even until the going down of the sun exhorting the people to believe in god unto repentance lest",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "sixth day of the ninth month being in the thirty and ninth year of american independence it came to pass that a certain private",
-            "bom_text": "xxv and now it came to pass in the twenty and ninth year of the judges that ammoron sent unto moroni desiring that he",
+            "late_war_text": "the first day of the eighth month about the going down of the sun a mighty host from malden appeared before the hold even",
+            "bom_text": "as they had been spoken for behold at the going down of the sun there was no darkness and the people began to be",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "sixth day of the ninth month being in the thirty and ninth year of american independence it came to pass that a certain private",
-            "bom_text": "also new supplies of provisions and thus ended the twenty and ninth year of the reign of the judges over the people of nephi",
+            "late_war_text": "the first day of the eighth month about the going down of the sun a mighty host from malden appeared before the hold even",
+            "bom_text": "he did cry from the morning even until the going down of the sun exhorting the people to believe in god unto repentance lest",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "sixth day of the ninth month being in the thirty and ninth year of american independence it came to pass that a certain private",
-            "bom_text": "eighth year and it came to pass in the thirty and ninth year of the reign of the judges shiblon died also and corianton",
+            "late_war_text": "columbia about two score now it was about the going down of the sun when the host of the king polluted the citadel of",
+            "bom_text": "as they had been spoken for behold at the going down of the sun there was no darkness and the people began to be",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "two hundred and he put the army in battle array in a valley and moved up towards the strong hold and brock was the",
-            "bom_text": "when they had travelled all day they pitched their tents in a valley and they called the valley alma because he led their way",
+            "late_war_text": "columbia about two score now it was about the going down of the sun when the host of the king polluted the citadel of",
+            "bom_text": "he did cry from the morning even until the going down of the sun exhorting the people to believe in god unto repentance lest",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "king came in abundance from the island of britain and pitched their tents in the canadian provinces accordingly it came to pass on the",
-            "bom_text": "the wilderness and when they had travelled all day they pitched their tents in a valley and they called the valley alma because he",
+            "late_war_text": "governor of the land of columbia and the great sanhedrim of the people had taken them under their care and sent good men amongst",
+            "bom_text": "six years had not passed away since the more part of the people had turned from their righteousness like the dog to his vomit",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "king came in abundance from the island of britain and pitched their tents in the canadian provinces accordingly it came to pass on the",
-            "bom_text": "them all they that would not join them and they pitched their tents in the valley of corihor and coriantumr pitched his tents in",
+            "late_war_text": "the tall ships of columbia to sail in peace on the waters of the mighty deep saying in their hearts of these will we",
+            "bom_text": "near the mouth thereof and when my father saw that the waters of the river emp tied into the fountain of the red sea",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "which was covenanted in good faith to the united states in the days when jefferson presided as chief governor of the land of columbia",
-            "bom_text": "his soul o that i could have had my days in the days when my father nephi first came out of the land of",
+            "late_war_text": "the tall ships of columbia to sail in peace on the waters of the mighty deep saying in their hearts of these will we",
+            "bom_text": "be strong like unto moses for he truly spake unto the waters of the red sea and they divided 12 first book of nephi",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "of the sanhedrim were opened chap iii and it came to pass that when the princes and the lords and the counsellors of britain",
-            "bom_text": "should be carried away captive into babylon and it came to pass that when my father had read and saw many great and marvellous",
+            "late_war_text": "the tall ships of columbia to sail in peace on the waters of the mighty deep saying in their hearts of these will we",
+            "bom_text": "the armies of pharaoh did follow and were drowned in the waters of the red sea now behold ye know that this is true",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "of the sanhedrim were opened chap iii and it came to pass that when the princes and the lords and the counsellors of britain",
-            "bom_text": "brothers which were laman lemuel and sam and it came to pass that when he had travelled three days in the wilderness he pitched",
+            "late_war_text": "ships of the peaceable inhabitants of columbia that moved on the waters of the deep carrying therein the destroying engines which vomited their thunders",
+            "bom_text": "near the mouth thereof and when my father saw that the waters of the river emp tied into the fountain of the red sea",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "of the sanhedrim were opened chap iii and it came to pass that when the princes and the lords and the counsellors of britain",
-            "bom_text": "accomplish the thing which he commandeth them and it came to pass that when my father had heard these words he was exceeding glad",
+            "late_war_text": "ships of the peaceable inhabitants of columbia that moved on the waters of the deep carrying therein the destroying engines which vomited their thunders",
+            "bom_text": "be strong like unto moses for he truly spake unto the waters of the red sea and they divided 12 first book of nephi",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "christian era and in the thirty and sixth year after the people of the provinces of columbia had declared themselves a free and independent",
-            "bom_text": "and it came to pass that i beheld and saw the people of the seed of my brethren that they had overcome my seed",
+            "late_war_text": "ships of the peaceable inhabitants of columbia that moved on the waters of the deep carrying therein the destroying engines which vomited their thunders",
+            "bom_text": "the armies of pharaoh did follow and were drowned in the waters of the red sea now behold ye know that this is true",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "christian era and in the thirty and sixth year after the people of the provinces of columbia had declared themselves a free and independent",
-            "bom_text": "shall fall into the pit which they digged to ensnare the people of the lord and all that fight against zion shall be destroyed",
+            "late_war_text": "king of britain forthwith to depart beyond the swellings of the waters of the great deep even two score miles and they did so",
+            "bom_text": "near the mouth thereof and when my father saw that the waters of the river emp tied into the fountain of the red sea",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "christian era and in the thirty and sixth year after the people of the provinces of columbia had declared themselves a free and independent",
-            "bom_text": "lord shall lick up the dust of their feet and the people of the lord shall not be ashamed for the people of the",
+            "late_war_text": "king of britain forthwith to depart beyond the swellings of the waters of the great deep even two score miles and they did so",
+            "bom_text": "be strong like unto moses for he truly spake unto the waters of the red sea and they divided 12 first book of nephi",
             "match_length": 4,
             "similarity_score": 1.0
           },
           {
-            "late_war_text": "of war of britain were arrayed in their might against the people of the land of columbia nevertheless it came to pass that about",
-            "bom_text": "and it came to pass that i beheld and saw the people of the seed of my brethren that they had overcome my seed",
+            "late_war_text": "king of britain forthwith to depart beyond the swellings of the waters of the great deep even two score miles and they did so",
+            "bom_text": "the armies of pharaoh did follow and were drowned in the waters of the red sea now behold ye know that this is true",
             "match_length": 4,
             "similarity_score": 1.0
           }
@@ -46243,7 +46243,7 @@ window.ANALYSIS_DATA = {
     "point_8b_corpus_3gram": {
       "ngram_n": 3,
       "target": "book_of_mormon:complete_bom",
-      "total_docs": 83,
+      "total_docs": 82,
       "bom_total_ngrams": 276086,
       "points": [
         {
@@ -47061,17 +47061,6 @@ window.ANALYSIS_DATA = {
           "similarity_pct": 11.993364386459291
         },
         {
-          "doc_id": "d0afc5d3f3e016dd",
-          "label": "various_theologians \u2014 worlds_great_sermons_vol4.txt",
-          "author": "various_theologians",
-          "category": "control_corpora",
-          "subcategory": "theological",
-          "filename": "worlds_great_sermons_vol4.txt",
-          "file_stem": "worlds_great_sermons_vol4",
-          "word_count": 60763,
-          "similarity_pct": 11.993364386459291
-        },
-        {
           "doc_id": "3224d7da6c06764a",
           "label": "walter_scott \u2014 ivanhoe.txt",
           "author": "walter_scott",
@@ -47164,7 +47153,7 @@ window.ANALYSIS_DATA = {
     "point_8c_corpus_4gram": {
       "ngram_n": 4,
       "target": "book_of_mormon:complete_bom",
-      "total_docs": 83,
+      "total_docs": 82,
       "bom_total_ngrams": 276085,
       "points": [
         {
@@ -47976,17 +47965,6 @@ window.ANALYSIS_DATA = {
           "author": "various_sermons",
           "category": "control_corpora",
           "subcategory": "speculative_sources",
-          "filename": "worlds_great_sermons_vol4.txt",
-          "file_stem": "worlds_great_sermons_vol4",
-          "word_count": 60763,
-          "similarity_pct": 1.9493996414147816
-        },
-        {
-          "doc_id": "d0afc5d3f3e016dd",
-          "label": "various_theologians \u2014 worlds_great_sermons_vol4.txt",
-          "author": "various_theologians",
-          "category": "control_corpora",
-          "subcategory": "theological",
           "filename": "worlds_great_sermons_vol4.txt",
           "file_stem": "worlds_great_sermons_vol4",
           "word_count": 60763,

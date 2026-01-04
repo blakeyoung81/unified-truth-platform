@@ -1,1 +1,18 @@
-.vercel
+__pycache__/
+.DS_Store
+venv/
+.env
+
+# Python caches
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated artifacts (do not commit)
+data/processed/
+results/*.csv
+results/data.js
+
+# Local tooling
+.cursor/
