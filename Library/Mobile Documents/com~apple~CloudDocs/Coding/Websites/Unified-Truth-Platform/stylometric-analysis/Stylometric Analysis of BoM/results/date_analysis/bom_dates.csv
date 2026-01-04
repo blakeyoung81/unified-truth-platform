@@ -1,0 +1,5 @@
+month,day,source,snippet,m_d_distance
+2,5,data/raw/book_of_mormon/complete_bom.txt,on the fifth day of the second month,3
+7,4,data/raw/book_of_mormon/complete_bom.txt,even until the fourth day of this seventh month,3
+10,12,data/raw/book_of_mormon/complete_bom.txt,"on the twelfth day, in the tenth month",2
+10,11,data/raw/book_of_mormon/complete_bom.txt,"in the eleventh month of the nineteenth year, on the tenth day",1

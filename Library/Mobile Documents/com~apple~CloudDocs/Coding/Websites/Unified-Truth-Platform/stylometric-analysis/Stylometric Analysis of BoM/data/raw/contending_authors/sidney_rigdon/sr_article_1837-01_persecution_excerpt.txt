@@ -1,0 +1,19 @@
+
+# Sidney Rigdon – Article
+#
+# Date: 1837-01 (January 1837)
+# Location: Kirtland, Ohio
+# Period: Early Mormon
+# Source: *Latter Day Saints’ Messenger and Advocate* 3, no. 4 (Jan 1837) : 436–439
+# Original Publication: *Latter Day Saints’ Messenger and Advocate*, vol. III, no. 4 (January 1837)
+# Authorship Verification: Solo (article signed by Sidney Rigdon)
+#
+# Document Type: Article/Editorial
+# Audience: Readers of the *Messenger and Advocate*
+# Length: ~250 words (excerpt)
+# Religious Context: Early Mormonism; defense against persecution
+
+Here is the second document prepared for stylometric analysis. I have again removed all metadata, editorial summaries, and formatting to ensure only Rigdon’s original 1837 prose remains.
+
+Sidney_Rigdon_Messenger_Advocate_1837.txt
+The spirit of persecution has prevailed in every age of the world, to the great disgrace of the human race; and if there is justice in heaven, to the condemnation of millions; for if the great God proves at last to be the being the Bible represents him to be, millions and tens of millions of the human race will make their bed in hell for persecuting and reviling men on account of their religion. It will be said to them, Who required at your hand to judge another man’s servant? To his own master he stands or falls. God has made it the prerogative of every individual under heaven to have, to believe, and to practise any religion which may seem good unto himself, and to stand not accountable to man, but to God, when such religion does not infringe upon the rights of others. Or, it is his privilege to have no religion at all; and it is not the prerogative of man to call him to account therefore, nor yet to slander and persecute him for it. If man worships the gods, or if he worship none, what is that to his neighbor, so long as he leaves others the privilege of worshipping as they please.

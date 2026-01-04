@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sola Fide: 10 Stylometric Proofs</title>
+    <!-- Plotly.js -->
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-color: #fdfaf6;
+            --text-body: #2c3e50;
+            --text-header: #1a202c;
+            --accent: #c0392b;
+            --highlight: #2980b9;
+            --card-bg: #ffffff;
+            --sidebar-width: 280px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #0f172a;
+                --text-body: #cbd5e1;
+                --text-header: #f8fafc;
+                --card-bg: #1e293b;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Merriweather', serif;
+            background-color: var(--bg-color);
+            color: var(--text-body);
+            line-height: 1.8;
+            display: flex;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-header);
+        }
+
+        nav {
+            width: var(--sidebar-width);
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            padding: 40px 20px;
+            border-right: 1px solid rgba(0, 0, 0, 0.1);
+            background: var(--bg-color);
+            overflow-y: auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .data-status {
+            display: inline-flex;
+            gap: 8px;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            padding: 8px 12px;
+            border-radius: 999px;
+            border: 1px solid rgba(0, 0, 0, 0.12);
+            background: rgba(255, 255, 255, 0.65);
+            margin-top: 12px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .data-status {
+                border: 1px solid rgba(255, 255, 255, 0.15);
+                background: rgba(15, 23, 42, 0.45);
+            }
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 999px;
+            background: #9ca3af;
+            display: inline-block;
+        }
+
+        .dot.ok { background: #10b981; }
+        .dot.bad { background: #ef4444; }
+
+        nav h1 {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .nav-links {
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-bottom: 15px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-body);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            opacity: 0.7;
+            transition: 0.2s;
+            display: block;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            opacity: 1;
+            font-weight: 600;
+            color: var(--highlight);
+            transform: translateX(5px);
+        }
+
+        main {
+            margin-left: var(--sidebar-width);
+            max-width: 900px;
+            padding: 60px 40px;
+        }
+
+        section {
+            margin-bottom: 80px;
+            scroll-margin-top: 50px;
+        }
+
+        .point-number {
+            font-family: 'Inter', sans-serif;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            color: var(--accent);
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .chart-container {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            margin: 20px 0;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .chart-canvas {
+            width: 100%;
+            height: 400px;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .stat-card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .stat-val {
+            font-family: 'Inter', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--highlight);
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            opacity: 0.7;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h1>Sola Fide</h1>
+        <ul class="nav-links">
+            <li><a href="#intro" class="active">Introduction</a></li>
+            <li><a href="#point-1">1. The Verdict</a></li>
+            <li><a href="#point-2">2. Accuracy (PCA)</a></li>
+            <li><a href="#point-3">3. Biblical DNA</a></li>
+            <li><a href="#point-4">4. Theological Terms</a></li>
+            <li><a href="#point-5">5. Vocabulary Richness</a></li>
+            <li><a href="#point-6">6. Phonetic Signature</a></li>
+            <li><a href="#point-7">7. Narrative Drift</a></li>
+            <li><a href="#point-8">8. The Late War</a></li>
+                <li><a href="#point-8b">8b. 3‑Gram Similarity (All Books)</a></li>
+            <li><a href="#point-9">9. View of Hebrews</a></li>
+            <li><a href="#point-10">10. Syntax</a></li>
+            <hr style="border:0; border-top:1px solid #ddd; margin:10px 0;">
+            <li style="font-size:0.8em; color:#888; margin-bottom:10px;">INTERNAL STYLES</li>
+            <li><a href="#point-11">11. Consistency</a></li>
+            <li><a href="#point-12">12. Burrows' Delta</a></li>
+            <li><a href="#point-13">13. Passive Voice</a></li>
+            <li><a href="#point-14">14. Sentiment Arc</a></li>
+            <li><a href="#point-15">15. Topics</a></li>
+            <li><a href="#point-16">16. Word Network</a></li>
+            <li><a href="#point-17">17. TTR Window</a></li>
+            <li><a href="#point-18">18. Hapax Richness</a></li>
+            <li><a href="#point-19">19. Biblical Density</a></li>
+            <li><a href="#point-20">20. Q-Sum</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="header">
+            <h1>10 Stylometric Proofs</h1>
+            <p>Decoding the Book of Mormon through Data Science</p>
+            <div id="data-status" class="data-status" aria-live="polite">
+                <span class="dot"></span>
+                <span>Loading analysis data…</span>
+            </div>
+        </div>
+
+        <section id="intro">
+            <p><strong>Objective:</strong> To quantify the stylistic properties of the text using computational
+                linguistics.</p>
+            <p>This dashboard presents 10 datasets derived from the analysis. Each section details the
+                <strong>Methodology</strong> (how the calculation was performed) and the <strong>Evidence</strong> (the
+                resulting data values).
+            </p>
+        </section>
+
+        <!-- POINT 1: VERDICT -->
+        <section id="point-1">
+            <span class="point-number">Point 1</span>
+            <h2>The Authorship Verdict</h2>
+            <p><strong>Methodology:</strong> A Nearest Centroid Classifier (Machine Learning) was trained on verified
+                writings of Joseph Smith, Sidney Rigdon, Solomon Spalding, Parley Pratt, and Oliver Cowdery. The
+                algorithm plots the "average style" of each candidate in multi-dimensional space and assigns each chunk
+                of the Book of Mormon to the closest candidate.</p>
+            <div class="chart-container">
+                <div id="chart-1" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> The classifier assigned the vast majority of text chunks to <strong>Joseph
+                    Smith</strong> or his close associate <strong>Parley Pratt</strong>. No text chunks were
+                statistically attributed to Solomon
+                Spalding or Sidney Rigdon.</p>
+        </section>
+
+        <!-- POINT 2: PCA -->
+        <section id="point-2">
+            <span class="point-number">Point 2</span>
+            <h2>The Stylistic Fingerprint (PCA)</h2>
+            <p><strong>Methodology:</strong> Principal Component Analysis (PCA). This technique reduces the complex data
+                of the 50 most frequent words into 2 coordinates (X and Y) to visualize similarity. Points appearing
+                close together indicate similar word-usage patterns.</p>
+            <div class="chart-container">
+                <div id="chart-2" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> The Book of Mormon data points (Red) form a tight cluster that overlaps
+                with the <em>Doctrine & Covenants</em> (Joseph Smith, Blue). They do not overlap with the control group
+                of
+                19th-century novelists, indicating a distinct stylistic profile.</p>
+        </section>
+
+        <!-- POINT 3: BIBLICAL DNA -->
+        <section id="point-3">
+            <span class="point-number">Point 3</span>
+            <h2>Biblical DNA (KJV Overlap)</h2>
+            <p><strong>Methodology:</strong> 4-Gram Intertextuality. The algorithm scans for sequences of 4 words (e.g.,
+                "and it came to") that appear verbatim in both the Book of Mormon and the King James Bible.</p>
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <div class="stat-val" id="val-3">0%</div>
+                    <div class="stat-label">KJV 4-Gram Overlap</div>
+                </div>
+            </div>
+            <p><strong>The Evidence:</strong> 19.8% of the 4-word phrases in the text are identical to phrases in the
+                King James Bible. This frequency is significantly higher than the baseline for 19th-century novels (
+                (&lt;1%).</p>
+        </section>
+
+        <!-- POINT 4: ANACHRONISMS -->
+        <section id="point-4">
+            <span class="point-number">Point 4</span>
+            <h2>Theological Anachronisms</h2>
+            <p><strong>Methodology:</strong> Dictionary Search. The text was scanned for specific theological terms
+                popularized during the "Second Great Awakening" (early 19th century).</p>
+            <div class="chart-container">
+                <div id="chart-4" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> The text contains multiple occurrences of 19th-century revivalist
+                terminology, including "Infinite Atonement" and "Plan of Redemption," as shown in the frequency chart
+                above.</p>
+        </section>
+
+        <!-- POINT 5: RICHNESS -->
+        <section id="point-5">
+            <span class="point-number">Point 5</span>
+            <h2>Vocabulary Richness</h2>
+            <p><strong>Methodology:</strong> Simpson's Diversity Index (D). This calculates the probability that two
+                words taken at random from the text will be different. A stable line indicates a single author; a
+                fluctuating line indicates multiple authors.</p>
+            <div class="chart-container">
+                <div id="chart-5" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> The diversity index (Orange Line) remains consistent throughout the entire
+                text. It does not show the variance expected from a compilation of distinct authors over 1,000 years.
+            </p>
+        </section>
+
+        <!-- POINT 6: PHONETICS -->
+        <section id="point-6">
+            <span class="point-number">Point 6</span>
+            <h2>Phonetic Signature</h2>
+            <p><strong>Methodology:</strong> Soundex Algorithm. This linguistic algorithm maps words to a 4-character
+                code based on how they sound (e.g., "Smith" = S530). We compared unique Book of Mormon names against the
+                King James Bible name registry.</p>
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <div class="stat-val" id="val-6">0%</div>
+                    <div class="stat-label">Phonetic Match Rate</div>
+                </div>
+            </div>
+            <p><strong>The Evidence:</strong> 83.3% of the "unique" names in the text share a Soundex code with existing
+                Biblical names, indicating they match the phonetic structure of names Joseph Smith was already familiar
+                with.</p>
+        </section>
+
+        <!-- POINT 7: DRIFT -->
+        <section id="point-7">
+            <span class="point-number">Point 7</span>
+            <h2>Narrative Drift</h2>
+            <p><strong>Methodology:</strong> Euclidean Distance. We calculated the mathematical center of Joseph Smith's
+                writing style ("Centroid"). The chart measures how far each chapter of the Book of Mormon drifts from
+                this center.</p>
+            <div class="chart-container">
+                <div id="chart-7" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> The Book of Mormon (Red) maintains a low and flat distance from Joseph
+                Smith's style. In contrast, the King James Bible (Grey) shows high distance and high variance,
+                confirming statistically that the Book of Mormon's "voice" does not behave like the Bible's multi-author
+                voice.</p>
+        </section>
+
+        <!-- POINT 8: LATE WAR -->
+        <section id="point-8">
+            <span class="point-number">Point 8</span>
+            <h2>The "Late War" Connection</h2>
+            <p><strong>Methodology:</strong> Comparative Distance. We compared the stylistic drift of <em>The Late
+                    War</em>
+                (1816) against the Book of Mormon.</p>
+            <div class="chart-container">
+                <div id="chart-8" class="chart-canvas"></div>
+            </div>
+            <div class="stat-grid" id="late-war-metrics"></div>
+            <p><strong>The Evidence:</strong> While both texts use "biblical" language, the mathematical trend lines
+                (Red vs. Orange) do not track together, indicating they are stylistically distinct works despite genre
+                similarities.</p>
+        </section>
+
+        <!-- POINT 8B: CORPUS-WIDE 3-GRAM SIMILARITY -->
+        <section id="point-8b">
+            <span class="point-number">Point 8b</span>
+            <h2>3‑Gram Similarity Across All Books</h2>
+            <p><strong>Methodology:</strong> For each book in the corpus, compute the percentage of the Book of Mormon’s
+                rolling 3‑word sequences (3‑grams) that appear in that book.</p>
+            <div class="chart-container">
+                <div id="chart-8b" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> Each point is one document. Higher values mean more shared short phrases
+                with the Book of Mormon.</p>
+        </section>
+
+        <!-- POINT 9: VOH -->
+        <section id="point-9">
+            <span class="point-number">Point 9</span>
+            <h2>The "View of the Hebrews" Connection</h2>
+            <p><strong>Methodology:</strong> Comparative Distance. We compared the stylistic drift of Ethan Smith's
+                <em>View of the Hebrews</em> against the Book of Mormon.
+            </p>
+            <div class="chart-container">
+                <div id="chart-9" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> The <em>View of the Hebrews</em> (Purple) exhibits a significantly higher
+                distance and variance from the Joseph Smith centroid than the Book of Mormon (Red), suggesting different
+                authorship signals.</p>
+        </section>
+
+        <!-- POINT 10: SYNTAX -->
+        <section id="point-10">
+            <span class="point-number">Point 10</span>
+            <h2>Syntactic Complexity</h2>
+            <p><strong>Methodology:</strong> Syntactic Analysis. We calculated the average sentence length (words per
+                sentence) and the variance (how much length changes) for the text.</p>
+            <div class="chart-container">
+                <div id="chart-10" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> The Book of Mormon's sentence structure (Average Length ~28 words) closely
+                mirrors the King James Bible (~30 words) but is statistically distinct from 19th-century novels (~22
+                words), which tend to be more concise.</p>
+        </section>
+
+        <!-- POINT 11: CONSISTENCY -->
+        <section id="point-11">
+            <span class="point-number">Point 11</span>
+            <h2>Internal Voice Consistency</h2>
+            <p><strong>Methodology:</strong> ANOVA on function word frequencies across internal authors (Nephi, Alma,
+                etc.).</p>
+            <div id="val-11" class="stat-card">
+                <div class="stat-val">Analyzing...</div>
+                <div class="stat-label">Consistency Result</div>
+            </div>
+            <p><strong>The Evidence:</strong> The analysis checks if the variance between these claimed authors is
+                statistically significant.</p>
+        </section>
+
+        <!-- POINT 12: DELTA -->
+        <section id="point-12">
+            <span class="point-number">Point 12</span>
+            <h2>Burrows' Delta</h2>
+            <p><strong>Methodology:</strong> J.F. Burrows' Delta (Z-score distance) measuring stylistic distance from
+                the Book of Mormon centroid.</p>
+            <div class="chart-container">
+                <div id="chart-12" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> Comparing the Z-scores of the 150 most frequent words shows the relative
+                distance of each candidate author.</p>
+        </section>
+
+        <!-- POINT 13: PASSIVE -->
+        <section id="point-13">
+            <span class="point-number">Point 13</span>
+            <h2>Passive Voice Ratio</h2>
+            <p><strong>Methodology:</strong> Frequency of passive constructions per 1000 words.</p>
+            <div class="chart-container">
+                <div id="chart-13" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> Internal authors may exhibit different preferences for passive vs. active
+                voice.</p>
+        </section>
+
+        <!-- POINT 14: SENTIMENT -->
+        <section id="point-14">
+            <span class="point-number">Point 14</span>
+            <h2>Sentiment Analysis Arc</h2>
+            <p><strong>Methodology:</strong> Rolling sentiment score (Positive - Negative words) across the narrative
+                text.</p>
+            <div class="chart-container">
+                <div id="chart-14" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> Tracking the emotional trajectory of the text reveals accurate narrative
+                arcs.</p>
+        </section>
+
+        <!-- POINT 15: TOPICS -->
+        <section id="point-15">
+            <span class="point-number">Point 15</span>
+            <h2>Topic Modeling</h2>
+            <p><strong>Methodology:</strong> (Placeholder) Thematic clustering of function usage.</p>
+            <div id="val-15" class="stat-card">
+                <div class="stat-val">N/A</div>
+                <div class="stat-label">Dominant Topic</div>
+            </div>
+            <p><strong>The Evidence:</strong> Investigating abstract thematic structures.</p>
+        </section>
+
+        <!-- POINT 16: WAN -->
+        <section id="point-16">
+            <span class="point-number">Point 16</span>
+            <h2>Function Word Adjacency</h2>
+            <p><strong>Methodology:</strong> Network Graph of the most frequent function word bigrams.</p>
+            <div class="chart-container">
+                <div id="chart-16" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> Unique grammatical pairings form a distinct fingerprint.</p>
+        </section>
+
+        <!-- POINT 17: TTR -->
+        <section id="point-17">
+            <span class="point-number">Point 17</span>
+            <h2>Lexical Diversity (Moving Window)</h2>
+            <p><strong>Methodology:</strong> Rolling Type-Token Ratio (TTR) over 20-chunk windows.</p>
+            <div class="chart-container">
+                <div id="chart-17" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> Consistency in vocabulary richness across the text.</p>
+        </section>
+
+        <!-- POINT 18: HAPAX -->
+        <section id="point-18">
+            <span class="point-number">Point 18</span>
+            <h2>Hapax Legomena Richness</h2>
+            <p><strong>Methodology:</strong> Ratio of words appearing exactly once ("Hapax Legomena").</p>
+            <div class="chart-container">
+                <div id="chart-18" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> A key indicator of vocabulary breadth.</p>
+        </section>
+
+        <!-- POINT 19: BIBLICAL DENSITY -->
+        <section id="point-19">
+            <span class="point-number">Point 19</span>
+            <h2>Biblical Phrasal Density</h2>
+            <p><strong>Methodology:</strong> Frequency of King James Bible trigrams per chunk.</p>
+            <div class="chart-container">
+                <div id="chart-19" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> Visualizing where the "biblical voice" is strongest.</p>
+        </section>
+
+        <!-- POINT 20: CUSUM -->
+        <section id="point-20">
+            <span class="point-number">Point 20</span>
+            <h2>Narrative Flow (Q-Sum)</h2>
+            <p><strong>Methodology:</strong> Cumulative Sum of sentence length deviations.</p>
+            <div class="chart-container">
+                <div id="chart-20" class="chart-canvas"></div>
+            </div>
+            <p><strong>The Evidence:</strong> Detects subtle shifts in narrative pacing and authorship flow.</p>
+        </section>
+
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const statusEl = document.getElementById('data-status');
+            const setStatus = (ok, msg, meta) => {
+                if (!statusEl) return;
+                const dot = statusEl.querySelector('.dot');
+                if (dot) dot.className = `dot ${ok ? 'ok' : 'bad'}`;
+                const parts = [];
+                parts.push(msg);
+                if (meta?.generated_at) parts.push(`generated: ${meta.generated_at}`);
+                statusEl.querySelectorAll('span')[1].textContent = parts.join(' • ');
+            };
+
+            const loadScript = (src) => new Promise((resolve, reject) => {
+                const s = document.createElement('script');
+                s.src = src;
+                s.async = true;
+                s.onload = () => resolve(src);
+                s.onerror = () => reject(new Error(`Failed to load ${src}`));
+                document.head.appendChild(s);
+            });
+
+            const waitForAnalysisData = async () => {
+                if (window.ANALYSIS_DATA?.ten_points) return window.ANALYSIS_DATA;
+
+                // Try common locations. This makes the site work on:
+                // - local server from /results (data.js is relative)
+                // - Vercel path deployments (data at /results/data.js)
+                const candidates = ['data.js', '/results/data.js', '/public/data.js'];
+                for (const src of candidates) {
+                    try {
+                        await loadScript(src);
+                    } catch (e) {
+                        // ignore and try next candidate
+                    }
+                    if (window.ANALYSIS_DATA?.ten_points) return window.ANALYSIS_DATA;
+                }
+
+                const start = Date.now();
+                while (Date.now() - start < 8000) {
+                    if (window.ANALYSIS_DATA?.ten_points) return window.ANALYSIS_DATA;
+                    await new Promise(r => setTimeout(r, 100));
+                }
+                return null;
+            };
+
+            (async () => {
+                const DATA = await waitForAnalysisData();
+                if (!DATA) {
+                    setStatus(false, 'Failed to load analysis data (data.js)');
+                    return;
+                }
+                if (!DATA.ten_points) {
+                    setStatus(false, 'Analysis data loaded, but ten_points is missing', DATA.meta);
+                    return;
+                }
+                setStatus(true, 'Analysis data loaded', DATA.meta);
+                const P = DATA.ten_points;
+
+            // Accessibility: Check for dark mode to set high-contrast text and grid colors
+            const isDarkMode = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const textColor = isDarkMode ? '#f0f0f0' : '#1a202c'; // High contrast white or dark gray
+            const gridColor = isDarkMode ? 'rgba(255,255,255,0.15)' : 'rgba(0,0,0,0.15)';
+            const bgColor = 'rgba(0,0,0,0)'; // Transparent to let CSS background show
+
+            const layout = {
+                paper_bgcolor: bgColor,
+                plot_bgcolor: bgColor,
+                font: { family: 'Inter', size: 14, color: textColor }, // Larger font for readability
+                margin: { t: 50, b: 50, l: 60, r: 20 },
+                showlegend: true,
+                legend: { font: { size: 12, color: textColor }, bgcolor: 'rgba(0,0,0,0)' },
+                xaxis: {
+                    gridcolor: gridColor,
+                    zerolinecolor: gridColor,
+                    tickfont: { color: textColor },
+                    titlefont: { size: 14, color: textColor }
+                },
+                yaxis: {
+                    gridcolor: gridColor,
+                    zerolinecolor: gridColor,
+                    tickfont: { color: textColor },
+                    titlefont: { size: 14, color: textColor }
+                }
+            };
+            const config = { responsive: true, displayModeBar: false };
+
+            // Never let a single plot failure break the rest of the dashboard.
+            const plot = (id, traces, lay) => {
+                const el = document.getElementById(id);
+                if (!el) {
+                    console.warn(`Missing plot container: ${id}`);
+                    return;
+                }
+                try {
+                    Plotly.newPlot(el, traces, lay, config);
+                } catch (e) {
+                    console.error(`Plot failed: ${id}`, e);
+                }
+            };
+
+            // Accessible & Vibrant Palette
+            const colors = {
+                highlight: '#3b82f6', // Bright Blue
+                danger: '#ef4444',    // Bright Red
+                success: '#10b981',   // Bright Green
+                warning: '#f59e0b',   // Bright Orange
+                info: '#8b5cf6',      // Bright Purple
+                teal: '#14b8a6',      // Bright Teal
+                neutral: '#9ca3af',   // Light Gray
+                dark: '#4b5563'       // Dark Gray
+            };
+
+            // 1. Overall Verdict (Pie Chart - Candidates Only)
+            const v = P.point_1_verdict;
+            const p1Section = document.getElementById('point-1');
+
+            p1Section.innerHTML = `
+                <span class="point-number">Point 1</span>
+                <h2>Likeliest Author (Among Candidates)</h2>
+                <p><strong>Methodology:</strong> Random Forest AI Model classification, strictly comparing the Book of Mormon against 19th-century candidates (Biblical baseline excluded). This reveals which historical figure's style interacts most strongly.</p>
+                <div class="chart-container">
+                    <div id="chart-1" class="chart-canvas"></div>
+                </div>
+                <p><strong>Verdict:</strong> The AI evaluates the relative probability among the provided candidates.</p>
+            `;
+
+            if (v && v.labels && v.values) {
+                const formattedLabels = v.labels.map(l => l.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase()));
+                plot('chart-1', [{
+                    values: v.values, labels: formattedLabels,
+                    type: 'pie', hole: 0.4,
+                    marker: { colors: [colors.highlight, colors.info, colors.warning, colors.neutral, colors.danger] },
+                    textinfo: 'label+percent',
+                    textposition: 'outside'
+                }], { ...layout, showlegend: true, legend: { x: 0, y: -0.2, orientation: 'h' } });
+            }
+
+            // 2. PCA (Scatter) - Clustered Coloring
+            // Generate unique color for each distinct author name
+            const uniqueNames = [...new Set(P.point_2_pca.map(g => g.name))];
+            const colorMap = {};
+            uniqueNames.forEach((n, i) => {
+                // Use a predefined palette or cyclic colors
+                const palette = [
+                    colors.danger, '#3b82f6', '#10b981', '#f59e0b', '#8b5cf6',
+                    '#ec4899', '#6366f1', '#14b8a6', '#f97316', '#94a3b8'
+                ];
+                colorMap[n] = palette[i % palette.length];
+            });
+
+            const pcaTraces = P.point_2_pca.map((g) => {
+                return {
+                    x: g.x, y: g.y, mode: 'markers', name: g.name, text: g.text,
+                    marker: {
+                        size: 10, opacity: 0.8,
+                        color: colorMap[g.name],
+                        line: { width: 1, color: textColor }
+                    }
+                };
+            });
+            plot('chart-2', pcaTraces, {
+                ...layout,
+                xaxis: { ...layout.xaxis, title: 'Stylistic Dimension 1' },
+                yaxis: { ...layout.yaxis, title: 'Stylistic Dimension 2' }
+            });
+
+            // 3. Biblical (Text only)
+            const overlap = P.point_3_biblical.kjv_overlap;
+            document.getElementById('val-3').innerText = (typeof overlap === 'number' ? overlap.toFixed(1) : overlap) + "%";
+
+            // 4. Anachronisms (Bar) - Bright Red
+            plot('chart-4', [{
+                x: P.point_4_anachronisms.labels, y: P.point_4_anachronisms.values,
+                type: 'bar', marker: { color: colors.danger }
+            }], { ...layout, showlegend: false, xaxis: { ...layout.xaxis, tickangle: -25 } });
+
+            // 5. Richness (Line) - Bright Orange
+            plot('chart-5', [{
+                y: P.point_5_richness.trend, type: 'scatter', mode: 'lines', name: 'Vocabulary Diversity',
+                line: { color: colors.warning, width: 3 }
+            }], { ...layout, yaxis: { ...layout.yaxis, title: 'Diversity Score (Simpson\'s D)' } });
+
+            // 6. Phonetics (Text only)
+            const match = P.point_6_phonetics.phonetic_match_percent;
+            document.getElementById('val-6').innerText = (typeof match === 'number' ? match.toFixed(1) : match) + "%";
+
+            // 7. Drift (Line with Fill) - Red vs Grey
+            plot('chart-7', [
+                { y: P.point_7_drift.bom_trend, name: 'Book of Mormon', type: 'scatter', mode: 'lines', line: { color: colors.danger, width: 3 }, fill: 'tozeroy' },
+                { y: P.point_7_drift.kjv_trend, name: 'Bible (KJV)', type: 'scatter', mode: 'lines', line: { color: colors.neutral, dash: 'dot', width: 2 } }
+            ], { ...layout, title: 'Distance from Joseph Smith\'s Style' });
+
+            // Optional: dictation-order drift slopes (regression slopes per window)
+            if (Array.isArray(P.point_7_drift.bom_dictation_slopes) && P.point_7_drift.bom_dictation_slopes.length) {
+                const sec = document.getElementById('point-7');
+                if (sec && !document.getElementById('chart-7b')) {
+                    const wrap = document.createElement('div');
+                    wrap.className = 'chart-container';
+                    wrap.innerHTML = '<div id="chart-7b" class="chart-canvas"></div>';
+                    sec.appendChild(wrap);
+                }
+                const slopes = P.point_7_drift.bom_dictation_slopes;
+                plot('chart-7b', [{
+                    x: slopes.map((_, i) => i + 1),
+                    y: slopes,
+                    type: 'scatter',
+                    mode: 'markers',
+                    marker: { color: colors.info, size: 8 }
+                }], {
+                    ...layout,
+                    title: `Dictation-Order Drift Slopes (window=${P.point_7_drift.bom_dictation_window_size_chunks || 'N/A'} chunks)`,
+                    showlegend: false,
+                    xaxis: { ...layout.xaxis, title: 'Sequential Window (Dictation Order)' },
+                    yaxis: { ...layout.yaxis, title: 'Slope of distance vs. within-window index' }
+                });
+            }
+
+            // 8. Late War (Multi-line)
+            plot('chart-8', [
+                { y: P.point_8_late_war.bom_trend, name: 'Book of Mormon', type: 'scatter', mode: 'lines', line: { color: colors.danger, width: 3 } },
+                { y: P.point_8_late_war.late_war_trend, name: 'The Late War', type: 'scatter', mode: 'lines', line: { color: colors.warning, width: 3 } }
+            ], layout);
+
+            // Late War direct comparison metrics
+            const lwM = P.point_8_late_war.metrics;
+            const lwGrid = document.getElementById('late-war-metrics');
+            if (lwGrid && lwM && typeof lwM === 'object') {
+                const fmtPct = (x) => (typeof x === 'number' ? `${x.toFixed(2)}%` : 'N/A');
+                const fmtNum = (x, d = 4) => (typeof x === 'number' ? x.toFixed(d) : 'N/A');
+                const diffs = Array.isArray(lwM.top_function_word_diffs) ? lwM.top_function_word_diffs.slice(0, 6) : [];
+                lwGrid.innerHTML = `
+                  <div class="stat-card">
+                    <div class="stat-val">${fmtPct(lwM.ngram_overlap_pct)}</div>
+                    <div class="stat-label">BoM→Late War ${lwM.ngram_n || 4}-gram overlap</div>
+                  </div>
+                  <div class="stat-card">
+                    <div class="stat-val">${fmtNum(lwM.cosine_similarity, 4)}</div>
+                    <div class="stat-label">Function-word cosine similarity</div>
+                  </div>
+                  <div class="stat-card">
+                    <div class="stat-val">${fmtNum(lwM.delta_z, 4)}</div>
+                    <div class="stat-label">Delta (z-scored centroid)</div>
+                  </div>
+                  <div class="stat-card">
+                    <div class="stat-val">${fmtNum(lwM.euclid_z, 3)}</div>
+                    <div class="stat-label">Euclid (z-scored centroid)</div>
+                  </div>
+                  <div class="stat-card" style="grid-column: 1 / -1;">
+                    <div class="stat-label" style="margin-bottom: 8px;">Top differing function words</div>
+                    <div style="font-family: 'Inter', sans-serif; font-size: 0.9rem; line-height: 1.5;">
+                      ${diffs.length ? diffs.map(d => `<span style="display:inline-block;margin-right:10px;"><strong>${(d.word||'').replace(/_/g,' ')}</strong> (${fmtNum(d.abs_diff, 4)})</span>`).join('') : 'N/A'}
+                    </div>
+                  </div>
+                `;
+            }
+
+            // 9. View of Hebrews (Multi-line)
+            plot('chart-9', [
+                { y: P.point_9_voh.bom_trend, name: 'Book of Mormon', type: 'scatter', mode: 'lines', line: { color: colors.danger, width: 3 } },
+                { y: P.point_9_voh.voh_trend, name: 'View of Hebrews', type: 'scatter', mode: 'lines', line: { color: colors.info, width: 3 } }
+            ], layout);
+
+            // 8b. BoM vs ALL books (3-gram similarity scatter)
+            const corpus = P.point_8b_corpus_3gram;
+            if (corpus && Array.isArray(corpus.points) && corpus.points.length) {
+                const pts = corpus.points
+                    .filter(p => typeof p.similarity_pct === 'number' && typeof p.word_count === 'number')
+                    .sort((a, b) => b.similarity_pct - a.similarity_pct);
+
+                const colorByCat = (cat) => {
+                    if (cat === 'book_of_mormon') return colors.danger;
+                    if (cat === 'contending_authors') return colors.warning;
+                    if (cat === 'control_corpora') return colors.neutral;
+                    return colors.info;
+                };
+
+                const trace = {
+                    x: pts.map(p => p.similarity_pct),
+                    y: pts.map(p => p.word_count),
+                    text: pts.map(p => p.label),
+                    customdata: pts.map(p => [p.author, p.category, p.subcategory, p.filename]),
+                    type: 'scatter',
+                    mode: 'markers',
+                    marker: {
+                        size: 6,
+                        opacity: 0.35,
+                        color: pts.map(p => colorByCat(p.category))
+                    },
+                    hovertemplate:
+                        '<b>%{text}</b><br>' +
+                        'Similarity: %{x:.2f}%<br>' +
+                        'Words: %{y:,}<br>' +
+                        'Category: %{customdata[1]}<br>' +
+                        'Subcategory: %{customdata[2]}<extra></extra>'
+                };
+
+                const top = pts.filter(p => !(p.category === 'book_of_mormon' && p.file_stem === 'complete_bom')).slice(0, 12);
+                const topTrace = {
+                    x: top.map(p => p.similarity_pct),
+                    y: top.map(p => p.word_count),
+                    text: top.map(p => `${p.similarity_pct.toFixed(1)} — ${p.filename}`),
+                    type: 'scatter',
+                    mode: 'markers+text',
+                    textposition: 'top right',
+                    marker: { size: 8, color: colors.highlight, opacity: 0.9 },
+                    hoverinfo: 'skip'
+                };
+
+                plot('chart-8b', [trace, topTrace], {
+                    ...layout,
+                    title: `BoM vs All Books — ${corpus.ngram_n || 3}-Gram Similarity (n=${pts.length})`,
+                    xaxis: { ...layout.xaxis, title: `${corpus.ngram_n || 3}-gram similarity (% of BoM ${corpus.ngram_n || 3}-grams found)`, rangemode: 'tozero' },
+                    yaxis: { ...layout.yaxis, title: 'Document size (word count)', type: 'log' },
+                    showlegend: false
+                });
+            }
+
+            // 10. Syntax (Bar) - Multi-color
+            const s = P.point_10_syntax;
+            if (s && s.book_of_mormon) {
+                const x = ['Book of Mormon', 'Bible (KJV)', '19th C. Novels', 'The Late War'];
+                const y_len = [s.book_of_mormon.avg_length, s.biblical.avg_length, s.novelists.avg_length || 0, s.late_war.avg_length || 0];
+
+                plot('chart-10', [{
+                    x: x, y: y_len, type: 'bar', name: 'Avg Words/Sentence',
+                    marker: { color: [colors.danger, colors.neutral, colors.highlight, colors.warning] }
+                }], { ...layout, title: 'Average Sentence Length', showlegend: false });
+            }
+
+            // 11. Consistency (Bar Chart or Text)
+            const c = P.point_11_consistency;
+            if (c) {
+                if (c.top_distinct_features && c.top_distinct_features.length > 0) {
+                    // Dynamically create chart container if missing
+                    let container = document.getElementById('chart-11');
+                    if (!container) {
+                        const section = document.getElementById('point-11');
+                        // Hide old stat card
+                        const oldCard = section.querySelector('.stat-card');
+                        if (oldCard) oldCard.style.display = 'none';
+
+                        container = document.createElement('div');
+                        container.id = 'chart-11';
+                        container.className = 'chart-canvas';
+                        container.style.height = '350px';
+                        section.appendChild(container); // Append to section
+                    }
+
+                    const x = c.top_distinct_features.map(f => f.feature);
+                    const y = c.top_distinct_features.map(f => f.f_score);
+
+                    // Be defensive: only plot if the container actually exists in the DOM.
+                    if (!container || !document.getElementById('chart-11')) {
+                        console.warn('chart-11 container missing; skipping plot');
+                    } else {
+                        Plotly.newPlot(container, [{
+                            x: x, y: y, type: 'bar',
+                            marker: { color: colors.highlight },
+                            text: c.top_distinct_features.map(f => `p=${f.p_value.toFixed(4)}`),
+                            textposition: 'auto'
+                        }], { ...layout, title: 'Top Distinguishing Features (ANOVA F-Score)', yaxis: { ...layout.yaxis, title: 'Significance (F-Score)' } }, config);
+                    }
+                } else {
+                    document.querySelector('#val-11 .stat-val').innerText = c.conclusion || "N/A";
+                    document.querySelector('#val-11 .stat-label').innerText = `${c.significant_features}/${c.total_features} Features Distinct`;
+                }
+            }
+
+            // 12. Burrows' Delta
+            // New shape: { author: { delta: number, category: string, n_chunks: number } }
+            // Legacy shape: { label: { archaic_ratio: number } }
+            const d = P.point_12_delta;
+            if (d && typeof d === 'object' && Object.keys(d).length > 0) {
+                const sampleVal = d[Object.keys(d)[0]];
+
+                if (sampleVal && typeof sampleVal === 'object' && typeof sampleVal.delta === 'number') {
+                    const entries = Object.entries(d)
+                        .filter(([k, v]) => k !== 'book_of_mormon' && v && typeof v.delta === 'number' && isFinite(v.delta))
+                        .map(([k, v]) => ({ author: k, delta: v.delta, category: v.category || 'Unknown', n: v.n_chunks || 0 }))
+                        .sort((a, b) => a.delta - b.delta)
+                        .slice(0, 25);
+
+                    Plotly.newPlot('chart-12', [{
+                        y: entries.map(e => e.author.replace(/_/g, ' ')),
+                        x: entries.map(e => e.delta),
+                        type: 'bar',
+                        orientation: 'h',
+                        marker: { color: colors.highlight },
+                        text: entries.map(e => `${e.category} • n=${e.n}`),
+                        hovertemplate: '<b>%{y}</b><br>Delta=%{x:.4f}<br>%{text}<extra></extra>'
+                    }], {
+                        ...layout,
+                        title: "Burrows' Delta to Book of Mormon (Lower = Closer)",
+                        xaxis: { ...layout.xaxis, title: "Delta (mean |z-score diff|)" },
+                        yaxis: { ...layout.yaxis, automargin: true },
+                        showlegend: false,
+                        margin: { t: 60, b: 40, l: 200, r: 20 }
+                    }, config);
+                } else {
+                    const entries = Object.entries(d)
+                        .map(([k, v]) => [k, v && typeof v.archaic_ratio === 'number' ? v.archaic_ratio : 0])
+                        .sort((a, b) => b[1] - a[1]);
+
+                    Plotly.newPlot('chart-12', [{
+                        x: entries.map(([k]) => k.replace(/_/g, ' ')),
+                        y: entries.map(([, v]) => v * 100),
+                        type: 'bar',
+                        marker: { color: colors.highlight }
+                    }], {
+                        ...layout,
+                        title: 'Archaic Ratio (Legacy)',
+                        yaxis: { ...layout.yaxis, title: 'Archaic Ratio (%)' },
+                        showlegend: false,
+                        xaxis: { ...layout.xaxis, tickangle: -25 }
+                    }, config);
+                }
+            }
+
+            // 13. Passive (Bar) - Scaled per 1000 words
+            const pas = P.point_13_passive;
+            if (pas) {
+                const all = Object.entries(pas)
+                    .filter(([, v]) => typeof v === 'number' && isFinite(v))
+                    .map(([k, v]) => [k, v * 1000]);
+
+                const internal = (P.point_11_consistency && Array.isArray(P.point_11_consistency.authors_tested))
+                    ? all.filter(([k]) => P.point_11_consistency.authors_tested.includes(k))
+                    : all.filter(([k]) => ['nephi', 'alma', 'mormon', 'moroni', 'multiple_claimed'].includes(k));
+
+                const entries = (internal.length >= 2 ? internal : all)
+                    .sort((a, b) => b[1] - a[1])
+                    .slice(0, internal.length >= 2 ? 10 : 25);
+
+                Plotly.newPlot('chart-13', [{
+                    y: entries.map(([k]) => k.replace(/_/g, ' ')),
+                    x: entries.map(([, v]) => v),
+                    type: 'bar',
+                    orientation: 'h',
+                    marker: { color: colors.info }
+                }], {
+                    ...layout,
+                    title: internal.length >= 2 ? 'Passive Voice (Internal Authors, per 1000 words)' : 'Passive Voice (Top 25, per 1000 words)',
+                    xaxis: { ...layout.xaxis, title: 'Occurrences per 1000 words' },
+                    yaxis: { ...layout.yaxis, automargin: true },
+                    showlegend: false,
+                    margin: { t: 60, b: 40, l: 200, r: 20 }
+                }, config);
+            }
+
+            // 14. Sentiment (Filled Line)
+            const sent = P.point_14_sentiment;
+            if (sent && sent.length > 0) {
+                Plotly.newPlot('chart-14', [{
+                    y: sent, type: 'scatter', mode: 'lines', line: { color: colors.danger, width: 2 }, fill: 'tozeroy'
+                }], { ...layout, title: 'Narrative Emotional Arc', yaxis: { ...layout.yaxis, title: 'Net Sentiment (Positive - Negative)' } }, config);
+            }
+
+            // 15. Internal Authorship Distinction (Scatter) - REPLACEMENT
+            const data15 = P.point_15_topics; // List [{internal_author, pc1, pc2}]
+            if (Array.isArray(data15)) {
+
+                // Group by internal_author
+                const groups = {};
+                data15.forEach(item => {
+                    const auth = item.internal_author || 'Unknown';
+                    if (!groups[auth]) groups[auth] = { x: [], y: [] };
+                    groups[auth].x.push(item.pc1);
+                    groups[auth].y.push(item.pc2);
+                });
+
+                const traces = Object.keys(groups).map((auth, i) => ({
+                    x: groups[auth].x,
+                    y: groups[auth].y,
+                    mode: 'markers',
+                    type: 'scatter',
+                    name: auth.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
+                    marker: { size: 8 }
+                }));
+
+                // Hide Text placeholder
+                const val15 = document.querySelector('#val-15');
+                if (val15) val15.style.display = 'none';
+
+                // Dynamically create chart container if missing
+                let c15 = document.getElementById('chart-15');
+                if (!c15) {
+                    const s15 = document.getElementById('point-15');
+                    c15 = document.createElement('div');
+                    c15.id = 'chart-15';
+                    c15.className = 'chart-canvas';
+                    c15.style.height = '400px';
+                    s15.appendChild(c15);
+
+                    const p = document.createElement('p');
+                    p.innerHTML = "<strong>Why it matters:</strong> If the Book of Mormon had multiple authors (Nephi, Alma, etc.), their chapters should cluster in distinct groups. If they overlap completely, it suggests a single stylistic voice.";
+                    s15.appendChild(p);
+                }
+
+                Plotly.newPlot('chart-15', traces, {
+                    ...layout,
+                    title: 'Internal Stylistic Consistency (PCA)',
+                    hovermode: 'closest',
+                    xaxis: { title: 'Principal Component 1' },
+                    yaxis: { title: 'Principal Component 2' },
+                    legend: { orientation: 'h', y: -0.2 }
+                }, config);
+            } else {
+                const val15 = document.querySelector('#val-15 .stat-val');
+                if (val15) val15.innerText = "Processing...";
+            }
+
+            // 16. WAN (Network Graph)
+            const wan = P.point_16_wan;
+            if (wan && Array.isArray(wan) && wan.length > 0) {
+                // Add Context (Check if exists first)
+                let s16 = document.getElementById('point-16');
+                if (!s16.querySelector('.context-text')) {
+                    const p = document.createElement('p');
+                    p.className = 'context-text';
+                    p.style.fontSize = '0.9em';
+                    p.style.color = '#6b7280';
+                    p.style.marginTop = '10px';
+                    p.innerHTML = "<strong>Why it matters:</strong> Authors have unique 'fingerprints' in how they connect words (e.g. using 'of the' vs 'in the'). This network visualizes the strongest grammatical connections.";
+                    s16.appendChild(p);
+                }
+
+                // Nodes
+                const nodes = [...new Set(wan.flatMap(e => [e.source, e.target]))];
+                const r = 1;
+                const nodePos = {};
+                nodes.forEach((n, i) => {
+                    const theta = (2 * Math.PI * i) / nodes.length;
+                    nodePos[n] = { x: r * Math.cos(theta), y: r * Math.sin(theta) };
+                });
+
+                const edgeX = [];
+                const edgeY = [];
+
+                wan.forEach(e => {
+                    if (nodePos[e.source] && nodePos[e.target]) {
+                        edgeX.push(nodePos[e.source].x, nodePos[e.target].x, null);
+                        edgeY.push(nodePos[e.source].y, nodePos[e.target].y, null);
+                    }
+                });
+
+                const nodeX = nodes.map(n => nodePos[n].x);
+                const nodeY = nodes.map(n => nodePos[n].y);
+
+                Plotly.newPlot('chart-16', [
+                    {
+                        x: edgeX, y: edgeY, mode: 'lines', line: { color: colors.neutral, width: 0.5, opacity: 0.5 },
+                        hoverinfo: 'none'
+                    },
+                    {
+                        x: nodeX, y: nodeY, mode: 'markers+text', text: nodes,
+                        marker: { size: 20, color: colors.info },
+                        textposition: 'top center',
+                        hoverinfo: 'text'
+                    }
+                ], {
+                    ...layout,
+                    title: 'Function Word Network',
+                    showlegend: false,
+                    xaxis: { showgrid: false, zeroline: false, showticklabels: false },
+                    yaxis: { showgrid: false, zeroline: false, showticklabels: false }
+                }, config);
+            }
+
+            // 17. TTR (Line)
+            const ttr = P.point_17_ttr;
+            if (ttr) {
+                Plotly.newPlot('chart-17', [{
+                    y: ttr, type: 'scatter', mode: 'lines', line: { color: colors.teal, width: 3 }
+                }], { ...layout, title: 'Vocabulary Richness (Moving Window)' }, config);
+            }
+
+            // 18. Hapax (Bar)
+            const hap = P.point_18_hapax;
+            if (hap) {
+                Plotly.newPlot('chart-18', [{
+                    x: Object.keys(hap), y: Object.values(hap), type: 'bar', marker: { color: colors.warning }
+                }], { ...layout, title: 'Unique Word Usage Ratio' }, config);
+            }
+
+            // 19. Biblical Density (Filled Area)
+            const den = P.point_19_density;
+            if (den) {
+                Plotly.newPlot('chart-19', [{
+                    y: den, type: 'scatter', mode: 'lines',
+                    line: { color: colors.highlight, width: 1 },
+                    fill: 'tozeroy',
+                    fillcolor: 'rgba(59, 130, 246, 0.3)'
+                }], { ...layout, title: 'Density of Biblical Phrases' }, config);
+            }
+
+            // 20. CUSUM (Line)
+            const cus = P.point_20_cusum;
+            if (cus) {
+                Plotly.newPlot('chart-20', [{
+                    y: cus, type: 'scatter', mode: 'lines', line: { color: textColor, width: 2 }
+                }], { ...layout, title: 'Narrative Flow Consistency (Q-Sum)' }, config);
+            }
+
+            // Scroll spy
+            const links = document.querySelectorAll('.nav-links a');
+            window.addEventListener('scroll', () => {
+                let current = '';
+                document.querySelectorAll('section').forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    if (scrollY >= sectionTop - 150) current = section.getAttribute('id');
+                });
+                links.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').includes(current)) link.classList.add('active');
+                });
+            });
+            })();
+        });
+    </script>
+</body>
+
+</html>

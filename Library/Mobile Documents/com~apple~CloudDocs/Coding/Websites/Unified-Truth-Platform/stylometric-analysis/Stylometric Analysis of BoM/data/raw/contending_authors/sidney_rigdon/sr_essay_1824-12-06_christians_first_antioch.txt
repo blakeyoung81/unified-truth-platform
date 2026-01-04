@@ -1,0 +1,27 @@
+
+# Sidney Rigdon – Essay (pseudonym “Theophilus”)
+#
+# Date: 1824-12-06
+# Location: likely Western Reserve (Ohio)
+# Period: Pre-1830
+# Source: *The Christian Baptist* (Vol. 2, No. 5, December 6 1824)
+# Original Publication: *The Christian Baptist* 2 (Dec. 6 1824)
+# Authorship Verification: Probable (published under the pseudonym “Theophilus,” a voice many scholars attribute to Sidney Rigdon)
+#
+# Document Type: Doctrinal essay/letter
+# Audience: Readers of *The Christian Baptist*
+# Length: ~1,500 words (excerpt)
+# Religious Context: Disciples of Christ/Restoration Movement
+
+To prepare a text for stylometric analysis (such as Mendenhall’s Indexes, Burrows’ Delta, or PCA), you must remove "noise"—the metadata, formatting, and editor's notes—leaving only the raw, uninterrupted prose of the author.
+
+Here is the cleaned version of the Sidney Rigdon (Theophilus) essay, formatted for a .txt file.
+
+Sidney_Rigdon_Theophilus_1824.txt
+Sir—In the course of my reading the sacred Scriptures, I find the historians of the New Testament using various appellations in speaking of the followers of the Lord Jesus. Sometimes they are called disciples, at other times saints, and often they denominate each other brethren; and, when gathered together into one place, they are styled “the church at such a place,” or simply “the church.” In a marginal note on Acts xi. 26 our translators remark that the believers were first called Christians at Antioch. It has occurred to me that some profit might be derived from a careful investigation into the import of these names, the reasons why the primitive believers were called by them, and the point of time at which they received the designation Christian. I therefore beg leave, through the medium of your paper, to request that you or some of your correspondents would do justice to the original, and cause those prime inheritors of the Christian name to live once more within the sphere of human contemplation, should it be only on paper. —Your compliance, &c., will much oblige, sir, yours and the public’s humble servant, THEOPHILUS.
+
+The distinguished subjects of this essay were, by their historian Luke, denominated “the disciples” and “the saints,” and both with manifest reference to the Lord Jesus. The same author also informs us that they were accustomed to consider and address each other as brethren; wherefore he likewise uses this epithet in speaking of the characters under consideration. He also styles the assemblage of those collected and dwelling together in any place “the church in,” or “the church at,” such a place; and in the plural, “the churches.” For the authenticity of these remarks, as well as for a variety of other important items respecting the subjects of our present inquiry, the reader is earnestly requested to peruse with attention the first twelve chapters of the Acts of the Apostles.
+
+As descriptive epithets are intended to convey to us some knowledge of the thing described, let us advert to the import of the above epithets and on what account they were given. As to the first, namely “disciple,” it signifies scholar or learner—one who subjects himself to the teaching of a certain master that he may learn and practise his instructions for the very purpose for which they were given. When any person puts himself thus under the guidance and direction of another, he actually becomes his disciple. The members of this ancient sect received the appellations of disciples and saints in relation to the Lord Jesus; it therefore necessarily follows that they acknowledged him their only Master. This was one of his primary injunctions—that his disciples should acknowledge no master but himself. Addressing them he says, “Ye call me Master and Lord, and ye say well, for so I am” (John 13:13). These, then, were his exclusive claims on his disciples—that they should acknowledge him exclusively their immediate and only Lord and Master, or Teacher, under God the Father, who had delivered all things into his hand.
+
+We have found, then, the first grand distinguishing peculiarity of that ancient sect of religionists: in all matters of religion—matters of faith and obedience, or whatsoever respected the conscience—they acknowledged but one Lord and Master, one divine authoritative teacher, even Christ. In order to substantiate their claim to discipleship, it was indispensably necessary that they should not only profess to receive Christ as their only Master and Lord, but they must also abide in him by abiding in his word, and his word abiding in them. “If ye continue in my word,” said he to those Jews that believed in him, “then are ye my disciples indeed; and ye shall know the truth, and the truth shall make you free” (John 8:31–32). Under this particular our Lord lays down one primary clause to which all that would become his disciples must heartily submit: “If any man will come after me, let him deny himself, and take up his cross daily, and follow me” (Luke 9:23). No one, as if he had said, can become my follower upon any other terms.

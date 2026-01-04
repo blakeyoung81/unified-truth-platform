@@ -1,0 +1,12 @@
+
+pandas
+numpy
+tqdm
+beautifulsoup4
+fpdf
+# Optional dependencies for advanced features (currently bypassed)
+# nltk
+# scikit-learn
+# scipy
+# matplotlib
+# seaborn
