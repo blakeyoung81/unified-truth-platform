@@ -111,7 +111,7 @@ export default function Hub() {
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                     <ConspiracyItem number="1" title="Is the Earth Flat?" path="/earth" delay={0.1} />
-                    <ConspiracyItem number="2" title="Origin of the Book of Mormon" path="https://stylometric-analysis-76tz764ku-blakeyoung81s-projects.vercel.app" delay={0.2} />
+                    <ConspiracyItem number="2" title="Origin of the Book of Mormon" path="/stylometric/index.html" delay={0.2} />
                     <ConspiracyItem number="3" title="Is Santa Real? (Coming Soon)" path="#" delay={0.3} />
                     <ConspiracyItem number="4" title="Area 51 Secrets (Coming Soon)" path="#" delay={0.4} />
                     <ConspiracyItem number="5" title="Moon Landing Fake? (Coming Soon)" path="#" delay={0.5} />
