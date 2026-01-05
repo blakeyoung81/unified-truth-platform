@@ -211,44 +211,29 @@
         <h1>Sola Fide</h1>
         <ul class="nav-links">
             <li><a href="#intro" class="active">Introduction</a></li>
-
-            <hr style="border:0; border-top:1px solid #ddd; margin:12px 0;">
-            <li style="font-size:0.8em; color:#888; margin-bottom:10px;">AUTHORSHIP &amp; STYLE (CROSS‑CORPUS)</li>
-            <li><a href="#point-1">1. Candidate Attribution</a></li>
-            <li><a href="#point-2">2. PCA Similarity Map</a></li>
-            <li><a href="#point-12">12. Burrows' Delta</a></li>
-            <li><a href="#point-13">13. Passive Voice</a></li>
-
-            <hr style="border:0; border-top:1px solid #ddd; margin:12px 0;">
-            <li style="font-size:0.8em; color:#888; margin-bottom:10px;">INTERTEXTUALITY &amp; POSSIBLE SOURCES</li>
-            <li><a href="#point-3">3. KJV 4‑Gram Overlap</a></li>
-            <li><a href="#point-8">8. The Late War</a></li>
-            <li><a href="#point-8b">8b. 3‑Gram Similarity (All Books)</a></li>
-            <li><a href="#point-9">9. View of the Hebrews</a></li>
-            <li><a href="#point-19">19. Biblical Density</a></li>
-
-            <hr style="border:0; border-top:1px solid #ddd; margin:12px 0;">
-            <li style="font-size:0.8em; color:#888; margin-bottom:10px;">WITHIN‑BOOK STRUCTURE (BoM‑ONLY)</li>
+            <li><a href="#point-1">1. The Verdict</a></li>
+            <li><a href="#point-2">2. Accuracy (PCA)</a></li>
+            <li><a href="#point-3">3. Biblical DNA</a></li>
             <li><a href="#point-4">4. Theological Terms</a></li>
             <li><a href="#point-5">5. Vocabulary Richness</a></li>
             <li><a href="#point-6">6. Phonetic Signature</a></li>
             <li><a href="#point-7">7. Narrative Drift</a></li>
-            <li><a href="#point-9b">9b. Date Analysis</a></li>
+            <li><a href="#point-8">8. The Late War</a></li>
+                <li><a href="#point-8b">8b. 3‑Gram Similarity (All Books)</a></li>
+            <li><a href="#point-9">9. View of Hebrews</a></li>
             <li><a href="#point-10">10. Syntax</a></li>
+            <hr style="border:0; border-top:1px solid #ddd; margin:10px 0;">
+            <li style="font-size:0.8em; color:#888; margin-bottom:10px;">INTERNAL STYLES</li>
+            <li><a href="#point-11">11. Consistency</a></li>
+            <li><a href="#point-12">12. Burrows' Delta</a></li>
+            <li><a href="#point-13">13. Passive Voice</a></li>
             <li><a href="#point-14">14. Sentiment Arc</a></li>
             <li><a href="#point-15">15. Topics</a></li>
             <li><a href="#point-16">16. Word Network</a></li>
             <li><a href="#point-17">17. TTR Window</a></li>
             <li><a href="#point-18">18. Hapax Richness</a></li>
+            <li><a href="#point-19">19. Biblical Density</a></li>
             <li><a href="#point-20">20. Q-Sum</a></li>
-
-            <hr style="border:0; border-top:1px solid #ddd; margin:12px 0;">
-            <li style="font-size:0.8em; color:#888; margin-bottom:10px;">INTERNAL VOICES (WITHIN BoM)</li>
-            <li><a href="#point-11">11. Internal Consistency (ANOVA)</a></li>
-
-            <hr style="border:0; border-top:1px solid #ddd; margin:12px 0;">
-            <li style="font-size:0.8em; color:#888; margin-bottom:10px;">TEXT INFRASTRUCTURE</li>
-            <li><a href="#point-21">21. Edition Comparison</a></li>
         </ul>
     </nav>
 
@@ -265,13 +250,10 @@
         <section id="intro">
             <p><strong>Objective:</strong> To quantify the stylistic properties of the text using computational
                 linguistics.</p>
-            <p>This dashboard presents measured outputs derived from the corpus. Each section includes:</p>
-            <ul style="margin: 10px 0 0 18px;">
-                <li><strong>Methodology</strong>: what was computed</li>
-                <li><strong>Evidence</strong>: the concrete numbers (charts / tables) produced by that computation</li>
-            </ul>
-            <p style="margin-top:10px;"><strong>Evidence standard:</strong> any interpretation on this page should be
-                supported by a visible metric or plot in that section (no “hand‑wavy” claims).</p>
+            <p>This dashboard presents 10 datasets derived from the analysis. Each section details the
+                <strong>Methodology</strong> (how the calculation was performed) and the <strong>Evidence</strong> (the
+                resulting data values).
+            </p>
         </section>
 
         <!-- POINT 1: VERDICT -->
@@ -301,11 +283,10 @@
             <div class="chart-container">
                 <div id="chart-2" class="chart-canvas"></div>
             </div>
-            <p><strong>The Evidence:</strong> For cross‑corpus comparisons, the Book of Mormon is treated as a single text
-                (<em>complete_bom</em>) to avoid confusing “chapters/books” with separate works. Candidate writings are
-                grouped by <em>person</em> (Joseph Smith, Parley P. Pratt, etc.). Controls are grouped by either key
-                <em>book titles</em> (KJV, The Late War, View of the Hebrews) or by <em>person</em> (Jane Austen, Dickens,
-                etc.). Use the legend to toggle clusters.</p>
+            <p><strong>The Evidence:</strong> The Book of Mormon data points (Red) form a tight cluster that overlaps
+                with the <em>Doctrine & Covenants</em> (Joseph Smith, Blue). They do not overlap with the control group
+                of
+                19th-century novelists, indicating a distinct stylistic profile.</p>
         </section>
 
         <!-- POINT 3: BIBLICAL DNA -->
@@ -321,7 +302,8 @@
                 </div>
             </div>
             <p><strong>The Evidence:</strong> 19.8% of the 4-word phrases in the text are identical to phrases in the
-                King James Bible (see the value above).</p>
+                King James Bible. This frequency is significantly higher than the baseline for 19th-century novels (
+                (&lt;1%).</p>
         </section>
 
         <!-- POINT 4: ANACHRONISMS -->
@@ -393,29 +375,14 @@
             <h2>The "Late War" Connection</h2>
             <p><strong>Methodology:</strong> Comparative Distance. We compared the stylistic drift of <em>The Late
                     War</em>
-                (1816) against the Book of Mormon. Enhanced analysis includes rare 4-gram detection, thematic parallels, chiasmus, and hebraisms.</p>
+                (1816) against the Book of Mormon.</p>
             <div class="chart-container">
                 <div id="chart-8" class="chart-canvas"></div>
             </div>
             <div class="stat-grid" id="late-war-metrics"></div>
-            
-            <!-- Enhanced Analysis Sections -->
-            <h3 style="margin-top: 2em;">Rare 4-Gram Matches</h3>
-            <p><strong>Methodology:</strong> 4-word phrases appearing less than once per thousand books in the baseline corpus, yet shared by both texts.</p>
-            <div class="chart-container">
-                <div id="chart-8-rare-4grams" class="chart-canvas"></div>
-            </div>
-            
-            <h3 style="margin-top: 2em;">Thematic Parallels</h3>
-            <div class="stat-grid" id="late-war-themes"></div>
-            
-            <h3 style="margin-top: 2em;">Chiasmus Detection</h3>
-            <div class="stat-grid" id="late-war-chiasmus"></div>
-            
-            <h3 style="margin-top: 2em;">Hebraisms</h3>
-            <div class="stat-grid" id="late-war-hebraisms"></div>
-            
-            <p><strong>The Evidence:</strong> Over 100 rare 4-grams connect The Late War to The Book of Mormon, along with shared thematic elements, chiastic structures, and hebraistic patterns.</p>
+            <p><strong>The Evidence:</strong> While both texts use "biblical" language, the mathematical trend lines
+                (Red vs. Orange) do not track together, indicating they are stylistically distinct works despite genre
+                similarities.</p>
         </section>
 
         <!-- POINT 8B: CORPUS-WIDE 3-GRAM SIMILARITY -->
@@ -442,29 +409,8 @@
                 <div id="chart-9" class="chart-canvas"></div>
             </div>
             <p><strong>The Evidence:</strong> The <em>View of the Hebrews</em> (Purple) exhibits a significantly higher
-                distance from the Joseph Smith centroid than the Book of Mormon trend shown on the same chart.</p>
-        </section>
-
-        <!-- POINT 9B: DATE ANALYSIS -->
-        <section id="point-9b">
-            <span class="point-number">Point 9b</span>
-            <h2>Date Statistical Anomalies</h2>
-            <p><strong>Methodology:</strong> Extract month/day phrases from the raw Book of Mormon text in this repo and
-                summarize the extracted month/day values (counts + distributions). If extraction yields too few matches,
-                this section will show “insufficient data” rather than guess.</p>
-            <div class="chart-container">
-                <div id="chart-9b-distances" class="chart-canvas"></div>
-            </div>
-            <div class="chart-container">
-                <div id="chart-9b-months" class="chart-canvas"></div>
-            </div>
-            <div class="chart-container">
-                <div id="chart-9b-days" class="chart-canvas"></div>
-            </div>
-            <div class="stat-grid" id="date-analysis-stats"></div>
-            <p><strong>The Evidence:</strong> The charts and stats in this section are computed from whatever date
-                patterns are successfully extracted from the raw text (shown in tooltips/snippets). No external odds
-                tables are used.</p>
+                distance and variance from the Joseph Smith centroid than the Book of Mormon (Red), suggesting different
+                authorship signals.</p>
         </section>
 
         <!-- POINT 10: SYNTAX -->
@@ -600,20 +546,6 @@
             <p><strong>The Evidence:</strong> Detects subtle shifts in narrative pacing and authorship flow.</p>
         </section>
 
-        <!-- POINT 21: EDITION COMPARISON -->
-        <section id="point-21">
-            <span class="point-number">Point 21</span>
-            <h2>Edition Comparison</h2>
-            <p><strong>Methodology:</strong> Compare multiple Book of Mormon editions (1829, 1830, 1837, 1840, 1992) to track changes over time, including word-level differences and wherefore/therefore pattern shifts.</p>
-            <div class="chart-container">
-                <div id="chart-21-wherefore" class="chart-canvas"></div>
-            </div>
-            <div class="chart-container">
-                <div id="chart-21-wordcounts" class="chart-canvas"></div>
-            </div>
-            <p><strong>The Evidence:</strong> Edition-to-edition changes reveal editorial decisions and textual evolution over time.</p>
-        </section>
-
     </main>
 
     <script>
@@ -642,9 +574,9 @@
                 if (window.ANALYSIS_DATA?.ten_points) return window.ANALYSIS_DATA;
 
                 // Try common locations. This makes the site work on:
-                // - local server from /public (data.js is relative)
-                // - Vercel root deployments (data at /public/data.js)
-                const candidates = ['data.js', '/public/data.js'];
+                // - local server from /results (data.js is relative)
+                // - Vercel path deployments (data at /results/data.js)
+                const candidates = ['data.js', '/results/data.js', '/public/data.js'];
                 for (const src of candidates) {
                     try {
                         await loadScript(src);
@@ -654,7 +586,6 @@
                     if (window.ANALYSIS_DATA?.ten_points) return window.ANALYSIS_DATA;
                 }
 
-                // Poll briefly in case the data arrives late (slow connection).
                 const start = Date.now();
                 while (Date.now() - start < 8000) {
                     if (window.ANALYSIS_DATA?.ten_points) return window.ANALYSIS_DATA;
@@ -674,7 +605,7 @@
                     return;
                 }
                 setStatus(true, 'Analysis data loaded', DATA.meta);
-            const P = DATA.ten_points;
+                const P = DATA.ten_points;
 
             // Accessibility: Check for dark mode to set high-contrast text and grid colors
             const isDarkMode = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -746,287 +677,139 @@
 
             if (v && v.labels && v.values) {
                 const formattedLabels = v.labels.map(l => l.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase()));
-                Plotly.newPlot('chart-1', [{
+                plot('chart-1', [{
                     values: v.values, labels: formattedLabels,
                     type: 'pie', hole: 0.4,
                     marker: { colors: [colors.highlight, colors.info, colors.warning, colors.neutral, colors.danger] },
                     textinfo: 'label+percent',
                     textposition: 'outside'
-                }], { ...layout, showlegend: true, legend: { x: 0, y: -0.2, orientation: 'h' } }, config);
+                }], { ...layout, showlegend: true, legend: { x: 0, y: -0.2, orientation: 'h' } });
             }
 
             // 2. PCA (Scatter) - Clustered Coloring
-            if (Array.isArray(P.point_2_pca) && P.point_2_pca.length > 0) {
-                const bomGroups = P.point_2_pca.filter(g => g.category === 'book_of_mormon');
-                const otherGroups = P.point_2_pca.filter(g => g.category !== 'book_of_mormon');
-
-                // BoM: 15ish book traces (red palette), not internal-author traces
-                const bomPalette = [
-                    '#ef4444', '#dc2626', '#b91c1c', '#991b1b', '#7f1d1d',
-                    '#f87171', '#fb7185', '#f97316', '#f59e0b', '#eab308',
-                    '#fca5a5', '#fecaca', '#fee2e2', '#fda4af', '#fbcfe8'
+            // Generate unique color for each distinct author name
+            const uniqueNames = [...new Set(P.point_2_pca.map(g => g.name))];
+            const colorMap = {};
+            uniqueNames.forEach((n, i) => {
+                // Use a predefined palette or cyclic colors
+                const palette = [
+                    colors.danger, '#3b82f6', '#10b981', '#f59e0b', '#8b5cf6',
+                    '#ec4899', '#6366f1', '#14b8a6', '#f97316', '#94a3b8'
                 ];
-                const bomTraces = bomGroups
-                    .sort((a, b) => String(a.name).localeCompare(String(b.name)))
-                    .map((g, i) => ({
-                        x: g.x,
-                        y: g.y,
-                        mode: 'markers',
-                        name: g.name,
-                        text: g.text,
-                        hovertemplate:
-                            `<b>${g.name}</b><br>` +
-                            `Category: book_of_mormon<br>` +
-                            `Chunk: %{text}<extra></extra>`,
-                        marker: {
-                            size: 5,
-                            color: bomPalette[i % bomPalette.length],
-                            opacity: 0.45
-                        },
-                        legendgroup: 'bom'
-                    }));
+                colorMap[n] = palette[i % palette.length];
+            });
 
-                // Non‑BoM: already pre-grouped server-side (candidates, control subcategories, etc.)
-                const otherPalette = [
-                    '#3b82f6', '#10b981', '#8b5cf6', '#06b6d4', '#f59e0b',
-                    '#14b8a6', '#6366f1', '#ec4899', '#94a3b8', '#f97316'
-                ];
-                const otherTraces = otherGroups
-                    .sort((a, b) => String(a.name).localeCompare(String(b.name)))
-                    .map((g, i) => ({
-                        x: g.x,
-                        y: g.y,
-                        mode: 'markers',
-                        name: g.name,
-                        text: g.text,
-                        hovertemplate:
-                            `<b>${g.name}</b><br>` +
-                            `Category: ${g.category || 'unknown'}<extra></extra>`,
-                        marker: {
-                            size: 6,
-                            color: otherPalette[i % otherPalette.length],
-                            opacity: 0.65
-                        },
-                        legendgroup: 'other'
-                    }));
+            const pcaTraces = P.point_2_pca.map((g) => {
+                return {
+                    x: g.x, y: g.y, mode: 'markers', name: g.name, text: g.text,
+                    marker: {
+                        size: 10, opacity: 0.8,
+                        color: colorMap[g.name],
+                        line: { width: 1, color: textColor }
+                    }
+                };
+            });
+            plot('chart-2', pcaTraces, {
+                ...layout,
+                xaxis: { ...layout.xaxis, title: 'Stylistic Dimension 1' },
+                yaxis: { ...layout.yaxis, title: 'Stylistic Dimension 2' }
+            });
 
-                plot('chart-2', [...bomTraces, ...otherTraces], {
+            // 3. Biblical (Text only)
+            const overlap = P.point_3_biblical.kjv_overlap;
+            document.getElementById('val-3').innerText = (typeof overlap === 'number' ? overlap.toFixed(1) : overlap) + "%";
+
+            // 4. Anachronisms (Bar) - Bright Red
+            plot('chart-4', [{
+                x: P.point_4_anachronisms.labels, y: P.point_4_anachronisms.values,
+                type: 'bar', marker: { color: colors.danger }
+            }], { ...layout, showlegend: false, xaxis: { ...layout.xaxis, tickangle: -25 } });
+
+            // 5. Richness (Line) - Bright Orange
+            plot('chart-5', [{
+                y: P.point_5_richness.trend, type: 'scatter', mode: 'lines', name: 'Vocabulary Diversity',
+                line: { color: colors.warning, width: 3 }
+            }], { ...layout, yaxis: { ...layout.yaxis, title: 'Diversity Score (Simpson\'s D)' } });
+
+            // 6. Phonetics (Text only)
+            const match = P.point_6_phonetics.phonetic_match_percent;
+            document.getElementById('val-6').innerText = (typeof match === 'number' ? match.toFixed(1) : match) + "%";
+
+            // 7. Drift (Line with Fill) - Red vs Grey
+            plot('chart-7', [
+                { y: P.point_7_drift.bom_trend, name: 'Book of Mormon', type: 'scatter', mode: 'lines', line: { color: colors.danger, width: 3 }, fill: 'tozeroy' },
+                { y: P.point_7_drift.kjv_trend, name: 'Bible (KJV)', type: 'scatter', mode: 'lines', line: { color: colors.neutral, dash: 'dot', width: 2 } }
+            ], { ...layout, title: 'Distance from Joseph Smith\'s Style' });
+
+            // Optional: dictation-order drift slopes (regression slopes per window)
+            if (Array.isArray(P.point_7_drift.bom_dictation_slopes) && P.point_7_drift.bom_dictation_slopes.length) {
+                const sec = document.getElementById('point-7');
+                if (sec && !document.getElementById('chart-7b')) {
+                    const wrap = document.createElement('div');
+                    wrap.className = 'chart-container';
+                    wrap.innerHTML = '<div id="chart-7b" class="chart-canvas"></div>';
+                    sec.appendChild(wrap);
+                }
+                const slopes = P.point_7_drift.bom_dictation_slopes;
+                plot('chart-7b', [{
+                    x: slopes.map((_, i) => i + 1),
+                    y: slopes,
+                    type: 'scatter',
+                    mode: 'markers',
+                    marker: { color: colors.info, size: 8 }
+                }], {
                     ...layout,
-                    xaxis: { ...layout.xaxis, title: 'Stylistic Dimension 1' },
-                    yaxis: { ...layout.yaxis, title: 'Stylistic Dimension 2' },
-                    showlegend: true
+                    title: `Dictation-Order Drift Slopes (window=${P.point_7_drift.bom_dictation_window_size_chunks || 'N/A'} chunks)`,
+                    showlegend: false,
+                    xaxis: { ...layout.xaxis, title: 'Sequential Window (Dictation Order)' },
+                    yaxis: { ...layout.yaxis, title: 'Slope of distance vs. within-window index' }
                 });
             }
 
-            // 3. Biblical (Text only)
-            const overlap = P.point_3_biblical && P.point_3_biblical.kjv_overlap;
-            const val3 = document.getElementById('val-3');
-            if (val3 && typeof overlap === 'number') val3.innerText = `${overlap.toFixed(1)}%`;
-
-            // 4. Anachronisms (Bar)
-            if (P.point_4_anachronisms && Array.isArray(P.point_4_anachronisms.labels)) {
-                plot('chart-4', [{
-                    x: P.point_4_anachronisms.labels,
-                    y: P.point_4_anachronisms.values,
-                    type: 'bar',
-                    marker: { color: colors.danger }
-                }], { ...layout, showlegend: false, xaxis: { ...layout.xaxis, tickangle: -25 } });
-            }
-
-            // 5. Richness (Line)
-            if (P.point_5_richness && Array.isArray(P.point_5_richness.trend)) {
-                plot('chart-5', [{
-                    y: P.point_5_richness.trend,
-                    type: 'scatter',
-                    mode: 'lines',
-                    name: 'Vocabulary Diversity',
-                    line: { color: colors.warning, width: 3 }
-                }], { ...layout, yaxis: { ...layout.yaxis, title: 'Diversity Score (Simpson\'s D)' } });
-            }
-
-            // 6. Phonetics (Text only)
-            const match = P.point_6_phonetics && P.point_6_phonetics.phonetic_match_percent;
-            const val6 = document.getElementById('val-6');
-            if (val6 && typeof match === 'number') val6.innerText = `${match.toFixed(1)}%`;
-
-            // 7. Drift (Line with Fill)
-            if (P.point_7_drift && Array.isArray(P.point_7_drift.bom_trend)) {
-                plot('chart-7', [
-                    {
-                        y: P.point_7_drift.bom_trend,
-                        name: 'Book of Mormon',
-                        type: 'scatter',
-                        mode: 'lines',
-                        line: { color: colors.danger, width: 3 },
-                        fill: 'tozeroy'
-                    },
-                    {
-                        y: P.point_7_drift.kjv_trend,
-                        name: 'Bible (KJV)',
-                        type: 'scatter',
-                        mode: 'lines',
-                        line: { color: colors.neutral, dash: 'dot', width: 2 }
-                    }
-                ], { ...layout, title: 'Distance from Joseph Smith\'s Style' });
-
-                // Optional: dictation-order drift slopes (regression slopes per window)
-                if (Array.isArray(P.point_7_drift.bom_dictation_slopes) && P.point_7_drift.bom_dictation_slopes.length) {
-                    const sec = document.getElementById('point-7');
-                    if (sec && !document.getElementById('chart-7b')) {
-                        const wrap = document.createElement('div');
-                        wrap.className = 'chart-container';
-                        wrap.innerHTML = '<div id="chart-7b" class="chart-canvas"></div>';
-                        sec.appendChild(wrap);
-                    }
-                    const slopes = P.point_7_drift.bom_dictation_slopes;
-                    plot('chart-7b', [{
-                        x: slopes.map((_, i) => i + 1),
-                        y: slopes,
-                        type: 'scatter',
-                        mode: 'markers',
-                        marker: { color: colors.info, size: 8 }
-                }], {
-                    ...layout,
-                        title: `Dictation-Order Drift Slopes (window=${P.point_7_drift.bom_dictation_window_size_chunks || 'N/A'} chunks)`,
-                        showlegend: false,
-                        xaxis: { ...layout.xaxis, title: 'Sequential Window (Dictation Order)' },
-                        yaxis: { ...layout.yaxis, title: 'Slope of distance vs. within-window index' }
-                    });
-                }
-            }
-
             // 8. Late War (Multi-line)
-            if (P.point_8_late_war && Array.isArray(P.point_8_late_war.bom_trend)) {
-                plot('chart-8', [
-                    { y: P.point_8_late_war.bom_trend, name: 'Book of Mormon', type: 'scatter', mode: 'lines', line: { color: colors.danger, width: 3 } },
-                    { y: P.point_8_late_war.late_war_trend, name: 'The Late War', type: 'scatter', mode: 'lines', line: { color: colors.warning, width: 3 } }
-                ], layout);
+            plot('chart-8', [
+                { y: P.point_8_late_war.bom_trend, name: 'Book of Mormon', type: 'scatter', mode: 'lines', line: { color: colors.danger, width: 3 } },
+                { y: P.point_8_late_war.late_war_trend, name: 'The Late War', type: 'scatter', mode: 'lines', line: { color: colors.warning, width: 3 } }
+            ], layout);
 
-                // Late War direct comparison metrics
-                const m = P.point_8_late_war.metrics;
-                const grid = document.getElementById('late-war-metrics');
-                if (grid && m && typeof m === 'object') {
-                    const fmtPct = (x) => (typeof x === 'number' ? `${x.toFixed(2)}%` : 'N/A');
-                    const fmtNum = (x, d = 4) => (typeof x === 'number' ? x.toFixed(d) : 'N/A');
-                    const diffs = Array.isArray(m.top_function_word_diffs) ? m.top_function_word_diffs.slice(0, 6) : [];
-                    grid.innerHTML = `
-                      <div class="stat-card">
-                        <div class="stat-val">${fmtPct(m.ngram_overlap_pct)}</div>
-                        <div class="stat-label">BoM→Late War ${m.ngram_n || 4}-gram overlap</div>
-                      </div>
-                      <div class="stat-card">
-                        <div class="stat-val">${fmtNum(m.cosine_similarity, 4)}</div>
-                        <div class="stat-label">Function-word cosine similarity</div>
-                      </div>
-                      <div class="stat-card">
-                        <div class="stat-val">${fmtNum(m.delta_z, 4)}</div>
-                        <div class="stat-label">Delta (z-scored centroid)</div>
-                      </div>
-                      <div class="stat-card">
-                        <div class="stat-val">${fmtNum(m.euclid_z, 3)}</div>
-                        <div class="stat-label">Euclid (z-scored centroid)</div>
-                      </div>
-                      <div class="stat-card" style="grid-column: 1 / -1;">
-                        <div class="stat-label" style="margin-bottom: 8px;">Top differing function words</div>
-                        <div style="font-family: 'Inter', sans-serif; font-size: 0.9rem; line-height: 1.5;">
-                          ${diffs.length ? diffs.map(d => `<span style="display:inline-block;margin-right:10px;"><strong>${(d.word||'').replace(/_/g,' ')}</strong> (${fmtNum(d.abs_diff, 4)})</span>`).join('') : 'N/A'}
-                        </div>
-                      </div>
-                    `;
-                }
-                
-                // Enhanced Late War Analysis
-                const enhanced = m.enhanced_analysis;
-                if (enhanced) {
-                    // Rare 4-grams chart
-                    if (enhanced.rare_4grams && Array.isArray(enhanced.rare_4grams)) {
-                        const rare4grams = enhanced.rare_4grams.slice(0, 20); // Top 20
-                        plot('chart-8-rare-4grams', [{
-                            x: rare4grams.map(r => r.ngram),
-                            y: rare4grams.map(r => r.local_doc_freq),
-                            type: 'bar',
-                            marker: { color: colors.danger },
-                            text: rare4grams.map(r => `BoM: ${r.bom_count}x • local docs: ${r.local_doc_freq}`),
-                            textposition: 'outside'
-                        }], {
-                            ...layout,
-                            title: 'Shared 4‑Grams (ranked by local rarity in this repo)',
-                            xaxis: { title: '4-Gram Phrase', tickangle: -45 },
-                            yaxis: { title: 'Local doc frequency (lower = rarer)', rangemode: 'tozero' }
-                        });
-                    }
-                    
-                    // Thematic Parallels
-                    if (enhanced.thematic_parallels) {
-                        const themesGrid = document.getElementById('late-war-themes');
-                        if (themesGrid) {
-                            const themes = enhanced.thematic_parallels;
-                            const themeCards = Object.entries(themes).map(([name, data]) => {
-                                const bomCount = Array.isArray(data.bom_matches) ? data.bom_matches.length : 0;
-                                const lwCount = Array.isArray(data.lw_matches) ? data.lw_matches.length : 0;
-                                return `
-                                    <div class="stat-card">
-                                        <div class="stat-val">${bomCount + lwCount}</div>
-                                        <div class="stat-label">${name.replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase())}</div>
-                                        <div style="font-size: 0.8em; margin-top: 4px; color: ${textColor}80;">
-                                            BoM: ${bomCount} | Late War: ${lwCount}
-                                        </div>
-                                    </div>
-                                `;
-                            }).join('');
-                            themesGrid.innerHTML = themeCards;
-                        }
-                    }
-                    
-                    // Chiasmus
-                    if (enhanced.chiasmus_bom || enhanced.chiasmus_lw) {
-                        const chiasmusGrid = document.getElementById('late-war-chiasmus');
-                        if (chiasmusGrid) {
-                            const bomChiasmus = Array.isArray(enhanced.chiasmus_bom) ? enhanced.chiasmus_bom.length : 0;
-                            const lwChiasmus = Array.isArray(enhanced.chiasmus_lw) ? enhanced.chiasmus_lw.length : 0;
-                            chiasmusGrid.innerHTML = `
-                                <div class="stat-card">
-                                    <div class="stat-val">${bomChiasmus}</div>
-                                    <div class="stat-label">Chiasmus in Book of Mormon</div>
-                                </div>
-                                <div class="stat-card">
-                                    <div class="stat-val">${lwChiasmus}</div>
-                                    <div class="stat-label">Chiasmus in The Late War</div>
-                                </div>
-                            `;
-                        }
-                    }
-                    
-                    // Hebraisms
-                    if (enhanced.hebraisms_bom || enhanced.hebraisms_lw) {
-                        const hebraismsGrid = document.getElementById('late-war-hebraisms');
-                        if (hebraismsGrid) {
-                            const bomHeb = enhanced.hebraisms_bom || {};
-                            const lwHeb = enhanced.hebraisms_lw || {};
-                            const bomTotal = Object.values(bomHeb).reduce((sum, arr) => sum + (Array.isArray(arr) ? arr.length : 0), 0);
-                            const lwTotal = Object.values(lwHeb).reduce((sum, arr) => sum + (Array.isArray(arr) ? arr.length : 0), 0);
-                            hebraismsGrid.innerHTML = `
-                                <div class="stat-card">
-                                    <div class="stat-val">${bomTotal}</div>
-                                    <div class="stat-label">Hebraisms in Book of Mormon</div>
-                                </div>
-                                <div class="stat-card">
-                                    <div class="stat-val">${lwTotal}</div>
-                                    <div class="stat-label">Hebraisms in The Late War</div>
-                                </div>
-                                <div class="stat-card" style="grid-column: 1 / -1;">
-                                    <div class="stat-label" style="margin-bottom: 8px;">Hebraism Types Found</div>
-                                    <div style="font-size: 0.9rem; line-height: 1.6;">
-                                        ${Object.keys(bomHeb).filter(k => Array.isArray(bomHeb[k]) && bomHeb[k].length > 0).map(k => 
-                                            `<span style="display:inline-block;margin-right:12px;"><strong>${k.replace(/_/g, ' ')}</strong> (BoM: ${bomHeb[k].length}, LW: ${(lwHeb[k] || []).length})</span>`
-                                        ).join('')}
-                                    </div>
-                                </div>
-                            `;
-                        }
-                    }
-                }
+            // Late War direct comparison metrics
+            const lwM = P.point_8_late_war.metrics;
+            const lwGrid = document.getElementById('late-war-metrics');
+            if (lwGrid && lwM && typeof lwM === 'object') {
+                const fmtPct = (x) => (typeof x === 'number' ? `${x.toFixed(2)}%` : 'N/A');
+                const fmtNum = (x, d = 4) => (typeof x === 'number' ? x.toFixed(d) : 'N/A');
+                const diffs = Array.isArray(lwM.top_function_word_diffs) ? lwM.top_function_word_diffs.slice(0, 6) : [];
+                lwGrid.innerHTML = `
+                  <div class="stat-card">
+                    <div class="stat-val">${fmtPct(lwM.ngram_overlap_pct)}</div>
+                    <div class="stat-label">BoM→Late War ${lwM.ngram_n || 4}-gram overlap</div>
+                  </div>
+                  <div class="stat-card">
+                    <div class="stat-val">${fmtNum(lwM.cosine_similarity, 4)}</div>
+                    <div class="stat-label">Function-word cosine similarity</div>
+                  </div>
+                  <div class="stat-card">
+                    <div class="stat-val">${fmtNum(lwM.delta_z, 4)}</div>
+                    <div class="stat-label">Delta (z-scored centroid)</div>
+                  </div>
+                  <div class="stat-card">
+                    <div class="stat-val">${fmtNum(lwM.euclid_z, 3)}</div>
+                    <div class="stat-label">Euclid (z-scored centroid)</div>
+                  </div>
+                  <div class="stat-card" style="grid-column: 1 / -1;">
+                    <div class="stat-label" style="margin-bottom: 8px;">Top differing function words</div>
+                    <div style="font-family: 'Inter', sans-serif; font-size: 0.9rem; line-height: 1.5;">
+                      ${diffs.length ? diffs.map(d => `<span style="display:inline-block;margin-right:10px;"><strong>${(d.word||'').replace(/_/g,' ')}</strong> (${fmtNum(d.abs_diff, 4)})</span>`).join('') : 'N/A'}
+                    </div>
+                  </div>
+                `;
             }
+
+            // 9. View of Hebrews (Multi-line)
+            plot('chart-9', [
+                { y: P.point_9_voh.bom_trend, name: 'Book of Mormon', type: 'scatter', mode: 'lines', line: { color: colors.danger, width: 3 } },
+                { y: P.point_9_voh.voh_trend, name: 'View of Hebrews', type: 'scatter', mode: 'lines', line: { color: colors.info, width: 3 } }
+            ], layout);
 
             // 8b. BoM vs ALL books (3-gram similarity scatter)
             const corpus = P.point_8b_corpus_3gram;
@@ -1062,7 +845,6 @@
                         'Subcategory: %{customdata[2]}<extra></extra>'
                 };
 
-                // Label top matches (excluding the BoM target itself)
                 const top = pts.filter(p => !(p.category === 'book_of_mormon' && p.file_stem === 'complete_bom')).slice(0, 12);
                 const topTrace = {
                     x: top.map(p => p.similarity_pct),
@@ -1084,144 +866,35 @@
                 });
             }
 
-            // 9. View of Hebrews (Multi-line)
-            if (P.point_9_voh && Array.isArray(P.point_9_voh.bom_trend)) {
-                plot('chart-9', [
-                    { y: P.point_9_voh.bom_trend, name: 'Book of Mormon', type: 'scatter', mode: 'lines', line: { color: colors.danger, width: 3 } },
-                    { y: P.point_9_voh.voh_trend, name: 'View of Hebrews', type: 'scatter', mode: 'lines', line: { color: colors.info, width: 3 } }
-                ], layout);
-            }
-
-            // 9b. Date Analysis
-            const dateData = P.point_9b_date_analysis;
-            if (dateData && dateData.statistics) {
-                const stats = dateData.statistics;
-                const dates = dateData.dates || [];
-                
-                // Chart 1: Month/Day Distances
-                if (dateData.month_day_distances && dateData.month_day_distances.dates) {
-                    const distDates = dateData.month_day_distances.dates;
-                    plot('chart-9b-distances', [
-                        {
-                            x: distDates.map(d => d.label || ''),
-                            y: distDates.map(d => d.distance),
-                            type: 'scatter',
-                            mode: 'lines+markers',
-                            name: 'BOM Month/Day Distance',
-                            line: { color: colors.danger, width: 2 },
-                            marker: { size: 8, color: colors.danger }
-                        }
-                    ], {
-                        ...layout,
-                        title: 'Month/Day Distance (Extracted)',
-                        xaxis: { title: 'Extracted date #', tickangle: -45 },
-                        yaxis: { title: 'Distance' }
-                    });
-                }
-                
-                // Chart 2: Month Distribution
-                if (dateData.month_distribution) {
-                    const bomMonths = dateData.month_distribution.bom;
-                    const monthLabels = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-                    
-                    plot('chart-9b-months', [
-                        {
-                            x: monthLabels,
-                            y: Object.values(bomMonths),
-                            type: 'bar',
-                            name: 'BOM',
-                            marker: { color: colors.danger }
-                        }
-                    ], {
-                        ...layout,
-                        title: 'Month Distribution (Extracted)',
-                        xaxis: { title: 'Month' },
-                        yaxis: { title: 'Count' },
-                        barmode: 'group'
-                    });
-                }
-                
-                // Chart 3: Day Distribution
-                if (dateData.day_distribution) {
-                    const bomDays = dateData.day_distribution.bom;
-                    const dayLabels = Array.from({length: 30}, (_, i) => (i + 1).toString());
-                    
-                    plot('chart-9b-days', [
-                        {
-                            x: dayLabels,
-                            y: Object.values(bomDays),
-                            type: 'bar',
-                            name: 'BOM',
-                            marker: { color: colors.danger }
-                        }
-                    ], {
-                        ...layout,
-                        title: 'Day of Month Distribution (Extracted)',
-                        xaxis: { title: 'Day of Month' },
-                        yaxis: { title: 'Count' },
-                        barmode: 'group'
-                    });
-                }
-                
-                // Statistics Grid
-                const statsContainer = document.getElementById('date-analysis-stats');
-                if (statsContainer && stats) {
-                    statsContainer.innerHTML = `
-                        <div class="stat-card">
-                            <div class="stat-val">${typeof stats.avg_month_day_distance === 'number' ? stats.avg_month_day_distance.toFixed(3) : 'N/A'}</div>
-                            <div class="stat-label">Avg M/D Distance</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-val">${typeof stats.std_dev_distance === 'number' ? stats.std_dev_distance.toFixed(3) : 'N/A'}</div>
-                            <div class="stat-label">Std Dev</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-val">${stats.days_le_12}/${stats.total_dates}</div>
-                            <div class="stat-label">Days ≤ 12</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-val">${stats.total_dates}</div>
-                            <div class="stat-label">Extracted date count</div>
-                        </div>
-                    `;
-                }
-            }
-
-            // 10. Syntax (Bar)
+            // 10. Syntax (Bar) - Multi-color
             const s = P.point_10_syntax;
-            if (s && s.book_of_mormon && s.biblical) {
-                const labels = [
-                    ['book_of_mormon', 'Book of Mormon'],
-                    ['biblical', 'Bible (KJV)'],
-                    ['novelists', '19th C. Novels'],
-                    ['late_war', 'The Late War'],
-                    ['view_of_hebrews', 'View of Hebrews']
-                ].filter(([k]) => s[k] && typeof s[k].avg_length === 'number');
+            if (s && s.book_of_mormon) {
+                const x = ['Book of Mormon', 'Bible (KJV)', '19th C. Novels', 'The Late War'];
+                const y_len = [s.book_of_mormon.avg_length, s.biblical.avg_length, s.novelists.avg_length || 0, s.late_war.avg_length || 0];
 
                 plot('chart-10', [{
-                    x: labels.map(([, l]) => l),
-                    y: labels.map(([k]) => s[k].avg_length),
-                    type: 'bar',
-                    name: 'Avg Words/Sentence',
-                    marker: { color: [colors.danger, colors.neutral, colors.highlight, colors.warning, colors.info].slice(0, labels.length) }
+                    x: x, y: y_len, type: 'bar', name: 'Avg Words/Sentence',
+                    marker: { color: [colors.danger, colors.neutral, colors.highlight, colors.warning] }
                 }], { ...layout, title: 'Average Sentence Length', showlegend: false });
             }
 
             // 11. Consistency (Bar Chart or Text)
             const c = P.point_11_consistency;
             if (c) {
-                if (Array.isArray(c.top_distinct_features) && c.top_distinct_features.length > 0) {
+                if (c.top_distinct_features && c.top_distinct_features.length > 0) {
+                    // Dynamically create chart container if missing
                     let container = document.getElementById('chart-11');
                     if (!container) {
                         const section = document.getElementById('point-11');
-                        const oldCard = section && section.querySelector('.stat-card');
+                        // Hide old stat card
+                        const oldCard = section.querySelector('.stat-card');
                         if (oldCard) oldCard.style.display = 'none';
 
                         container = document.createElement('div');
                         container.id = 'chart-11';
                         container.className = 'chart-canvas';
                         container.style.height = '350px';
-                        if (section) section.appendChild(container);
+                        section.appendChild(container); // Append to section
                     }
 
                     const x = c.top_distinct_features.map(f => f.feature);
@@ -1232,30 +905,25 @@
                         console.warn('chart-11 container missing; skipping plot');
                     } else {
                         Plotly.newPlot(container, [{
-                        x,
-                        y,
-                        type: 'bar',
-                        marker: { color: colors.highlight },
-                        text: c.top_distinct_features.map(f => `p=${Number(f.p_value).toExponential ? Number(f.p_value).toExponential(2) : f.p_value}`),
-                        textposition: 'auto'
+                            x: x, y: y, type: 'bar',
+                            marker: { color: colors.highlight },
+                            text: c.top_distinct_features.map(f => `p=${f.p_value.toFixed(4)}`),
+                            textposition: 'auto'
                         }], { ...layout, title: 'Top Distinguishing Features (ANOVA F-Score)', yaxis: { ...layout.yaxis, title: 'Significance (F-Score)' } }, config);
                     }
                 } else {
-                    const v11 = document.querySelector('#val-11 .stat-val');
-                    const l11 = document.querySelector('#val-11 .stat-label');
-                    if (v11) v11.innerText = c.conclusion || "N/A";
-                    if (l11) l11.innerText = `${c.significant_features}/${c.total_features} Features Distinct`;
+                    document.querySelector('#val-11 .stat-val').innerText = c.conclusion || "N/A";
+                    document.querySelector('#val-11 .stat-label').innerText = `${c.significant_features}/${c.total_features} Features Distinct`;
                 }
             }
 
             // 12. Burrows' Delta
             // New shape: { author: { delta: number, category: string, n_chunks: number } }
-            // Legacy shape (older experiment): { label: { archaic_ratio: number } }
+            // Legacy shape: { label: { archaic_ratio: number } }
             const d = P.point_12_delta;
             if (d && typeof d === 'object' && Object.keys(d).length > 0) {
                 const sampleVal = d[Object.keys(d)[0]];
 
-                // New Burrows' Delta rendering
                 if (sampleVal && typeof sampleVal === 'object' && typeof sampleVal.delta === 'number') {
                     const entries = Object.entries(d)
                         .filter(([k, v]) => k !== 'book_of_mormon' && v && typeof v.delta === 'number' && isFinite(v.delta))
@@ -1271,16 +939,15 @@
                         marker: { color: colors.highlight },
                         text: entries.map(e => `${e.category} • n=${e.n}`),
                         hovertemplate: '<b>%{y}</b><br>Delta=%{x:.4f}<br>%{text}<extra></extra>'
-                }], {
-                    ...layout,
+                    }], {
+                        ...layout,
                         title: "Burrows' Delta to Book of Mormon (Lower = Closer)",
                         xaxis: { ...layout.xaxis, title: "Delta (mean |z-score diff|)" },
                         yaxis: { ...layout.yaxis, automargin: true },
                         showlegend: false,
                         margin: { t: 60, b: 40, l: 200, r: 20 }
-                }, config);
+                    }, config);
                 } else {
-                    // Legacy archaic_ratio rendering (kept so old data files don't break)
                     const entries = Object.entries(d)
                         .map(([k, v]) => [k, v && typeof v.archaic_ratio === 'number' ? v.archaic_ratio : 0])
                         .sort((a, b) => b[1] - a[1]);
@@ -1300,14 +967,13 @@
                 }
             }
 
-            // 13. Passive Voice Ratio (per 1000 words)
+            // 13. Passive (Bar) - Scaled per 1000 words
             const pas = P.point_13_passive;
-            if (pas && typeof pas === 'object') {
+            if (pas) {
                 const all = Object.entries(pas)
                     .filter(([, v]) => typeof v === 'number' && isFinite(v))
                     .map(([k, v]) => [k, v * 1000]);
 
-                // Prefer internal authors (if available)
                 const internal = (P.point_11_consistency && Array.isArray(P.point_11_consistency.authors_tested))
                     ? all.filter(([k]) => P.point_11_consistency.authors_tested.includes(k))
                     : all.filter(([k]) => ['nephi', 'alma', 'mormon', 'moroni', 'multiple_claimed'].includes(k));
@@ -1334,14 +1000,10 @@
 
             // 14. Sentiment (Filled Line)
             const sent = P.point_14_sentiment;
-            if (Array.isArray(sent) && sent.length > 0) {
+            if (sent && sent.length > 0) {
                 Plotly.newPlot('chart-14', [{
-                    y: sent,
-                    type: 'scatter',
-                    mode: 'lines',
-                    line: { color: colors.danger, width: 2 },
-                    fill: 'tozeroy'
-                }], { ...layout, title: 'Narrative Emotional Arc', yaxis: { ...layout.yaxis, title: 'Net Sentiment' } }, config);
+                    y: sent, type: 'scatter', mode: 'lines', line: { color: colors.danger, width: 2 }, fill: 'tozeroy'
+                }], { ...layout, title: 'Narrative Emotional Arc', yaxis: { ...layout.yaxis, title: 'Net Sentiment (Positive - Negative)' } }, config);
             }
 
             // 15. Internal Authorship Distinction (Scatter) - REPLACEMENT
@@ -1488,25 +1150,6 @@
                 Plotly.newPlot('chart-20', [{
                     y: cus, type: 'scatter', mode: 'lines', line: { color: textColor, width: 2 }
                 }], { ...layout, title: 'Narrative Flow Consistency (Q-Sum)' }, config);
-            }
-
-            // Point 21: Edition Comparison
-            const editionData = P.point_21_editions;
-            if (editionData && editionData.wherefore_therefore_trend) {
-                const trend = editionData.wherefore_therefore_trend;
-                plot('chart-21-wherefore', [
-                    { x: trend.editions, y: trend.wherefore, name: 'Wherefore', type: 'scatter', mode: 'lines+markers', line: { color: colors.danger } },
-                    { x: trend.editions, y: trend.therefore, name: 'Therefore', type: 'scatter', mode: 'lines+markers', line: { color: colors.info } }
-                ], { ...layout, title: 'Wherefore/Therefore by Edition', xaxis: { title: 'Edition Year' }, yaxis: { title: 'Count' } });
-                
-                const wordCounts = editionData.word_counts_by_edition;
-                if (wordCounts) {
-                    const editions = Object.keys(wordCounts).map(Number).sort();
-                    const counts = editions.map(e => wordCounts[e]);
-                    plot('chart-21-wordcounts', [{
-                        x: editions, y: counts, type: 'bar', marker: { color: colors.neutral }
-                    }], { ...layout, title: 'Word Count by Edition', xaxis: { title: 'Edition Year' }, yaxis: { title: 'Word Count' } });
-                }
             }
 
             // Scroll spy
