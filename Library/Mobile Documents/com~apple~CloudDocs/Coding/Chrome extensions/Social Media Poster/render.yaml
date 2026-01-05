@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: transcription-service
+    env: docker
+    dockerContext: chrome-extension/transcription-service
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 8000
