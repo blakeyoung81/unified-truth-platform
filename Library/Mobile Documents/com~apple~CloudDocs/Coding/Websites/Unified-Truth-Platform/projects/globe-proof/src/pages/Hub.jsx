@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 
 const ConspiracyItem = ({ number, title, path, delay }) => {
-    const isExternal = path.startsWith('http')
+    const isExternal = path.startsWith('http') || path.endsWith('.html') || path.startsWith('/stylometric')
     const Component = isExternal ? 'a' : Link
     const props = isExternal ? { href: path, target: '_blank', rel: 'noopener noreferrer' } : { to: path }
 
