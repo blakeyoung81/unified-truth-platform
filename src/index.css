@@ -13,6 +13,10 @@
   --evo: #34d399;
   --evo-2: #10b981;
   --danger: #fb7185;
+  --moon: #c4b5fd;
+  --sun: #fb923c;
+  --ivm: #f472b6;
+  --vax: #60a5fa;
   --accent: var(--earth);
   --display: 'Fraunces', Georgia, serif;
   --sans: 'Inter', system-ui, -apple-system, sans-serif;
@@ -43,7 +47,7 @@ svg text { font-family: var(--sans); }
 /* ---------- hub ---------- */
 .hub-content {
   position: relative; z-index: 1;
-  max-width: 1080px; margin: 0 auto;
+  max-width: 1180px; margin: 0 auto;
   padding: clamp(32px, 7vh, 80px) 20px 48px;
   height: 100%; overflow-y: auto;
 }
@@ -61,7 +65,12 @@ svg text { font-family: var(--sans); }
   max-width: 640px; margin: 20px auto 44px; line-height: 1.55;
 }
 .claim-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-@media (max-width: 860px) { .claim-grid { grid-template-columns: 1fr; } }
+@media (max-width: 960px) { .claim-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .claim-grid { grid-template-columns: 1fr; } }
+.claim-card-wrap { position: relative; }
+@media (min-width: 961px) { .claim-grid > .claim-card-wrap:last-child:nth-child(3n+1) { grid-column: 2; } }
+.claim-card-wrap.falling { z-index: 5; pointer-events: none; }
+.hub-content.someone-fell { overflow: hidden; }
 
 .claim-card {
   --c: var(--accent);
@@ -105,6 +114,10 @@ svg text { font-family: var(--sans); }
 .page { --accent: var(--bom); min-height: 100vh; background: var(--bg); }
 .page.evo { --accent: var(--evo); }
 .page.bom { --accent: var(--bom); }
+.page.moon { --accent: var(--moon); }
+.page.sun { --accent: var(--sun); }
+.page.ivm { --accent: var(--ivm); }
+.page.vax { --accent: var(--vax); }
 
 .topbar {
   position: sticky; top: 0; z-index: 50;
@@ -148,7 +161,7 @@ svg text { font-family: var(--sans); }
 .hero .verdict b { color: var(--text); }
 .hero .stats { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-top: 34px; }
 .stat {
-  padding: 14px 18px; border-radius: 14px; min-width: 150px;
+  padding: 14px 18px; border-radius: 14px; min-width: 150px; max-width: 290px;
   background: var(--panel); border: 1px solid var(--panel-border); text-align: left;
 }
 .stat .n { font-family: var(--display); font-weight: 800; font-size: 1.9rem; line-height: 1; color: var(--accent); }
@@ -178,7 +191,13 @@ svg text { font-family: var(--sans); }
 .figure .fig-note { color: var(--faint); font-size: .78rem; margin: 12px 0 0; line-height: 1.45; }
 .figure svg { width: 100%; height: auto; display: block; }
 .figure { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-@media (max-width: 640px) { .figure svg.chart { min-width: 600px; } }
+/* grid/flex children default to min-width:auto, so a 600px chart would widen the whole
+   page instead of scrolling inside its own figure. Let every wrapper shrink. */
+.proof, .proof > *, .mini-grid, .mini, .proofs, .verdict-box .inner { min-width: 0; }
+@media (max-width: 640px) {
+  .figure svg.chart { min-width: 560px; }
+  .figure { box-shadow: inset -14px 0 12px -12px rgba(0,0,0,.9); }
+}
 .proof .explain { margin: 18px 0 0; color: #cdd3e4; line-height: 1.65; font-size: 1rem; max-width: 720px; }
 .proof .explain + .explain { margin-top: 10px; }
 .callout {
