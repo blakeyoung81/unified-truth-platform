@@ -1,0 +1,33 @@
+export const claims = [
+  {
+    key: 'earth',
+    path: '/earth',
+    color: 'var(--earth)',
+    label: 'Claim 01 · Cosmology',
+    quote: 'The Earth is flat.',
+    blurb: 'Ten things you can check yourself — flight paths, the midnight sun, a ship\'s hull vanishing first — rendered on a live 3D globe.',
+    cta: 'Spin the globe',
+    verdictShort: 'An oblate spheroid, confirmed ten independent ways.',
+  },
+  {
+    key: 'bom',
+    path: '/book-of-mormon',
+    color: 'var(--bom)',
+    label: 'Claim 02 · History',
+    quote: 'The Book of Mormon is an ancient record, translated from gold plates.',
+    blurb: 'We ran 20 forensic stylometry tests on every chapter against the KJV, Joseph Smith, and 19th-century authors. The fingerprints say 1829, New York.',
+    cta: 'Read the forensics',
+    verdictShort: 'A 19th-century text with a 1611 accent.',
+  },
+  {
+    key: 'evo',
+    path: '/evolution',
+    color: 'var(--evo)',
+    label: 'Claim 03 · Biology',
+    quote: 'Evolution is just a theory — humans were created separately.',
+    blurb: 'Fossil viruses in your DNA, a fused chromosome, a broken vitamin-C gene we share with chimps, and bacteria you can watch evolve in 11 days.',
+    cta: 'See the evidence',
+    verdictShort: 'Common descent, written into every cell.',
+    isNew: true,
+  },
+]

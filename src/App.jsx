@@ -1,0 +1,38 @@
+import React, { useEffect, lazy, Suspense } from 'react'
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import Hub from './pages/Hub'
+
+const EarthDebunk = lazy(() => import('./pages/EarthDebunk'))
+const BookOfMormon = lazy(() => import('./pages/BookOfMormon'))
+const Evolution = lazy(() => import('./pages/Evolution'))
+
+function ScrollToTop() {
+  const { pathname } = useLocation()
+  useEffect(() => { window.scrollTo(0, 0) }, [pathname])
+  return null
+}
+
+function Loading() {
+  return (
+    <div style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', color: 'var(--muted)', fontFamily: 'var(--mono)', fontSize: 12, letterSpacing: '.2em' }}>
+      LOADING…
+    </div>
+  )
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <ScrollToTop />
+      <Suspense fallback={<Loading />}>
+        <Routes>
+          <Route path="/" element={<Hub />} />
+          <Route path="/earth" element={<EarthDebunk />} />
+          <Route path="/book-of-mormon" element={<BookOfMormon />} />
+          <Route path="/evolution" element={<Evolution />} />
+          <Route path="*" element={<Hub />} />
+        </Routes>
+      </Suspense>
+    </BrowserRouter>
+  )
+}
