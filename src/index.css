@@ -17,6 +17,7 @@
   --sun: #fb923c;
   --ivm: #f472b6;
   --vax: #60a5fa;
+  --measles: #fb7185;
   --accent: var(--earth);
   --display: 'Fraunces', Georgia, serif;
   --sans: 'Inter', system-ui, -apple-system, sans-serif;
@@ -118,6 +119,7 @@ svg text { font-family: var(--sans); }
 .page.sun { --accent: var(--sun); }
 .page.ivm { --accent: var(--ivm); }
 .page.vax { --accent: var(--vax); }
+.page.measles { --accent: var(--measles); }
 
 .topbar {
   position: sticky; top: 0; z-index: 50;

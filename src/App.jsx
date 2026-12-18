@@ -9,6 +9,7 @@ const MoonLanding = lazy(() => import('./pages/MoonLanding'))
 const Sunscreen = lazy(() => import('./pages/Sunscreen'))
 const Ivermectin = lazy(() => import('./pages/Ivermectin'))
 const Vaccines = lazy(() => import('./pages/Vaccines'))
+const Measles = lazy(() => import('./pages/Measles'))
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -38,6 +39,7 @@ export default function App() {
           <Route path="/sunscreen" element={<Sunscreen />} />
           <Route path="/ivermectin" element={<Ivermectin />} />
           <Route path="/vaccines" element={<Vaccines />} />
+          <Route path="/measles" element={<Measles />} />
           <Route path="*" element={<Hub />} />
         </Routes>
       </Suspense>

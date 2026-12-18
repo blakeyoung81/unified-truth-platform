@@ -73,4 +73,15 @@ export const claims = [
     verdictShort: '154 million lives in 50 years; the scare was a fraud.',
     isNew: true,
   },
+  {
+    key: 'measles',
+    path: '/measles',
+    color: 'var(--measles)',
+    label: 'Claim 08 · Virology',
+    quote: 'The measles virus has never been proven to exist.',
+    blurb: 'Cryo-EM atomic models, 1954 isolation with antibody controls, a 15,894-letter RNA genome rebuilt from scratch, immune amnesia, and the real German court ruling.',
+    cta: 'See the virus',
+    verdictShort: 'Photographed, sequenced, rebuilt, and stopped by its own 1954 isolate.',
+    isNew: true,
+  },
 ]

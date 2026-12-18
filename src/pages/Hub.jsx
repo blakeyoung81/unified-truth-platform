@@ -66,6 +66,25 @@ function Icon({ k }) {
         <path d="M12 14c6 0 6 8 12 8" stroke="var(--vax)" strokeWidth="2" strokeLinecap="round" opacity=".6" />
       </svg>
     )
+    case 'measles': return (
+      <svg {...common}>
+        <circle cx="32" cy="32" r="16" stroke="var(--measles)" strokeWidth="2.5" />
+        <path d="M23 30c3-5 6 5 9 0s6 5 9 0" stroke="var(--measles)" strokeWidth="2" strokeLinecap="round" opacity=".8" />
+        {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => {
+          const rad = (a * Math.PI) / 180
+          const x1 = 32 + 16 * Math.cos(rad)
+          const y1 = 32 + 16 * Math.sin(rad)
+          const x2 = 32 + 23 * Math.cos(rad)
+          const y2 = 32 + 23 * Math.sin(rad)
+          return (
+            <g key={a}>
+              <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="var(--measles)" strokeWidth="2" strokeLinecap="round" />
+              <circle cx={x2} cy={y2} r="2.2" fill="var(--measles)" />
+            </g>
+          )
+        })}
+      </svg>
+    )
     default: return null
   }
 }
