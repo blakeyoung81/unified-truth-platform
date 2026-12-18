@@ -44,6 +44,7 @@ export default function Measles() {
             <VirusScaleAndAnatomy />
           </Figure>
           <Explain>Visible light has wavelengths of 400–700 nm, so physics prevents a light microscope from resolving objects smaller than about 200 nm. That is why you can see a red blood cell or an <em>E. coli</em> bacterium in a high-school lab, while seeing a measles particle requires a transmission electron microscope (which uses an electron beam with a wavelength thousands of times shorter).</Explain>
+          <Explain>How do you know the sphere in the photo is the virus and not random cell debris? Two physical checks: first, spinning infected fluid at ~100,000× <em>g</em> through a density gradient separates particles by weight into a distinct infectious band of uniform spiked spheres; second, <b>immunogold labeling</b> attaches tiny gold nanoparticles to measles-specific antibodies — under the electron microscope, the gold dots stick exclusively to the H and F spikes of those spheres, never to background debris.</Explain>
           <Explain>Modern cryo-electron microscopy freezes purified measles particles in vitreous ice and reconstructs their proteins in 3D: the Hemagglutinin (H) spike that locks onto human SLAM (CD150) and Nectin-4 receptors, the Fusion (F) spike that merges membranes, the Matrix (M) shell, and the herringbone N-RNA core.</Explain>
         </Proof>
 
