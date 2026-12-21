@@ -1570,6 +1570,68 @@ body.dark .verdict-fit {
   }
 }
 
+/* End of Book Synopsis */
+.synopsis-section {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.synopsis-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.1rem;
+  margin-bottom: 1.15rem;
+}
+
+.synopsis-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.35rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.synopsis-card h4 {
+  margin: 0 0 0.7rem;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+
+.synopsis-card ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  display: grid;
+  gap: 0.55rem;
+}
+
+.synopsis-card li strong {
+  color: var(--text);
+}
+
+.synopsis-implication {
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.4rem;
+}
+
+.synopsis-implication h4 {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+}
+
+.synopsis-implication p {
+  margin: 0;
+  font-size: 0.93rem;
+  color: var(--text);
+}
+
 @media (max-width: 960px) {
   .split-workspace {
     grid-template-columns: 1fr;

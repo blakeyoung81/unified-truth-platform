@@ -98,7 +98,8 @@ const VERSE_ANALYSES = {
     assumed: "In Zedekiah's first year, Jerusalem was untouched and prosperous.",
     actual: "Nebuchadnezzar installed Zedekiah as a vassal king in 597 BCE—AFTER Babylon had already besieged Jerusalem, looted the Temple, and deported King Jehoiachin and the elite (2 Kings 24:10–17).",
     body: [
-      "Also note the 3-year math tension: Zedekiah's 1st year was 597 BCE, yet 1 Nephi 10:4 and 3 Nephi 1:1 place Jesus' birth 'six hundred years from the time that my father left Jerusalem.'"
+      "Also note the 3-year math tension: Zedekiah's 1st year was 597 BCE, yet 1 Nephi 10:4 and 3 Nephi 1:1 place Jesus' birth 'six hundred years from the time that my father left Jerusalem.'",
+      "<strong>Rebuttal & Rational View:</strong> Apologists propose Lehi left *before* the 597 BCE deportation or used a 360-day prophetic year. However, 2 Kings 24:10–17 explicitly states Nebuchadnezzar besieged Jerusalem and deported Jehoiachin *before* installing Zedekiah—so there is no untouched, prosperous Jerusalem in 'the first year of Zedekiah.'"
     ],
     tags: ["Historical Anchor: 597 BCE", "2 Kings 24:10–17"]
   },
@@ -107,7 +108,8 @@ const VERSE_ANALYSES = {
     assumed: "Lehi's vision is purely an ancient Israelite throne-room prophecy like Isaiah 6.",
     actual: "While borrowing Isaiah 6 / Ezekiel 1 imagery, the 'pillar of fire,' trembling, and 'One descending' closely parallel Joseph Smith's 1832/1838 First Vision narratives.",
     body: [
-      "Compare 'a pillar of fire' and brightness 'above that of the sun at noon-day' (v. 9) with Joseph Smith's 1820 grove vision accounts ('a pillar of light... above the brightness of the sun')."
+      "Compare 'a pillar of fire' and brightness 'above that of the sun at noon-day' (v. 9) with Joseph Smith's 1820 grove vision accounts ('a pillar of light... above the brightness of the sun').",
+      "<strong>JSP Factoid & Rational View:</strong> In Joseph Smith's 1832 history (his earliest handwritten account), he describes being filled with the Spirit and seeing 'the Lord' forgive his sins—matching Lehi's 1 Ne 1:14–15 reaction. Apologists say God repeats visionary patterns; parsimony points to Joseph projecting his own revivalist template onto 600 BCE."
     ],
     tags: ["Isaiah 6 / Ezekiel 1", "1832/1838 First Vision Parallel"]
   },
@@ -116,7 +118,8 @@ const VERSE_ANALYSES = {
     assumed: "Ancient Jews in 600 BCE knew about Jesus and twelve apostles.",
     actual: "A pre-incarnate Jesus accompanied by 'twelve others' is a distinctively New Testament concept—absent from 600 BCE Israelite religion.",
     body: [
-      "In 600 BCE Judah, 'Messiah' meant an anointed Davidic king, not a divine figure descending with twelve apostles. Critical scholars see 19th-century Christian theology projected backward."
+      "In 600 BCE Judah, 'Messiah' meant an anointed Davidic king, not a divine figure descending with twelve apostles.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue Lehi received a unique prophetic preview of Jesus' ministry. Yet the *entire* pre-Christian Book of Mormon (600–1 BCE) speaks fluent New Testament theology—while Old Testament prophets in Jerusalem (Jeremiah, Ezekiel) never mention the name 'Jesus Christ' or twelve apostles once."
     ],
     tags: ["Christological Anachronism", "600 BCE vs. 1st Century CE"]
   },
@@ -125,7 +128,7 @@ const VERSE_ANALYSES = {
     assumed: "This is an ancient Hebrew prayer translated into English.",
     actual: "'Great and marvelous are thy works, O Lord God Almighty!' matches Revelation 15:3 (KJV) word-for-word—written ~690 years later on Patmos.",
     body: [
-      "Neo-apologists invoke 'loose translation' (Joseph used familiar KJV phrasing). Critics note this happens dozens of times (e.g., Moroni 7 quoting 1 Cor 13), indicating a 19th-century author."
+      "<strong>Rebuttal & Rational View:</strong> Neo-apologists invoke 'loose translation' (Joseph used familiar KJV phrasing to express Lehi's thoughts). That fails on two counts: (1) eyewitnesses (Martin Harris, David Whitmer, Emma Smith) testified words appeared letter-for-letter on the seer stone ('tight' translation); (2) quoting a 95 CE Greek text (Revelation 15:3) verbatim in 597 BCE happens dozens of times across the book, pointing directly to a 19th-century English author."
     ],
     tags: ["Verbatim KJV: Revelation 15:3", "Tight vs. Loose Translation"]
   },
@@ -173,7 +176,8 @@ const VERSE_ANALYSES = {
     assumed: "Purely an ancient Hebrew poetic couplet.",
     actual: "While 'like a river' echoes Isaiah 48:18, the paired phrase 'steadfast, and immovable' matches 1 Corinthians 15:58 in the King James Bible ('Be ye stedfast, unmoveable').",
     body: [
-      "Weaving 17th-century KJV New Testament phrasing into 600 BCE speeches appears across 1 Nephi and fuels the 'loose translation' vs. '19th-century composition' debate."
+      "Phrases like 'like unto this river' (Isa 48:18) blend with 1 Cor 15:58 KJV ('Be ye stedfast, unmoveable').",
+      "<strong>Rebuttal & Rational View:</strong> While 'loose translation' tries to explain away KJV idioms, notice that 'steadfast, and immovable' is a *specifically Pauline* paired formula in 1 Cor 15:58—one more data point where 17th-century KJV New Testament cadence bleeds into 600 BCE speech."
     ],
     tags: ["1 Cor 15:58 (KJV)", "Isaiah 48:18 Echo"]
   },
@@ -335,7 +339,8 @@ const VERSE_ANALYSES = {
     assumed: "The Pentateuch (Genesis–Deuteronomy) existed as a single compiled metal book in 597 BCE.",
     actual: "Mainstream biblical scholarship (Documentary Hypothesis / JEDP) dates the final compilation of the Pentateuch to the post-exilic Persian period (~450 BCE), and Jeremiah 36:2–23 describes Jeremiah's prophecies on a perishable papyrus scroll—not a metal codex.",
     body: [
-      "Furthermore, Laban's brass plates also contain 'many prophecies which have been spoken by the mouth of Jeremiah' up to Zedekiah's 1st year (597 BCE), even though Jeremiah was still actively dictating scrolls in Jerusalem."
+      "Furthermore, Laban's brass plates contain 'many prophecies which have been spoken by the mouth of Jeremiah' up to 597 BCE.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists point to the Ketef Hinnom silver amulets (~600 BCE) to prove metal writing existed. Yet Ketef Hinnom is two tiny rolled charms with 3 verses from Numbers 6—not a multi-book bound brass library containing an entire Pentateuch that mainstream scholars date to the post-exilic Persian era (~450 BCE)."
     ],
     tags: ["1 Nephi 5:10–13", "Jeremiah 36 (Papyrus Scroll)", "Pentateuch Compilation"]
   },
@@ -386,7 +391,7 @@ const VERSE_ANALYSES = {
     assumed: "Lehi's Tree of Life vision originated solely in 600 BCE Arabia.",
     actual: "Lucy Mack Smith's memoir records that Joseph Smith Sr. had a nearly identical dream in 1811 in New Hampshire: a barren desolate world, a narrow path, a river/stream, a rope/rod along the bank, a tree with dazzling white fruit (the love of God), and a spacious building full of mockers.",
     body: [
-      "Critics conclude Joseph Smith Jr. adapted his father's famous family dream into 1 Nephi 8. Apologists argue Joseph Sr. had a preparatory prophetic dream—or that Lucy Mack Smith (writing in 1844–1845, published 1853) unconsciously colored her memory of the 1811 dream with Book of Mormon language."
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue Joseph Sr. had a preparatory prophetic dream—or that Lucy Mack Smith (dictating in 1844–45, published 1853) unconsciously absorbed Book of Mormon language. That fails to explain why the *narrative structure* (desolate field, guide, stream, rope/rod, white fruit, mocking building) matches 1 Nephi 8 element-for-element; it is far more parsimonious that Joseph Jr. adapted his father's well-known family dream."
     ],
     tags: ["Joseph Smith Sr. (1811 Dream)", "Lucy Mack Smith Memoir", "1 Nephi 8:5–34"]
   },
@@ -397,7 +402,8 @@ const VERSE_ANALYSES = {
     assumed: "Nephi was instructed in 600 BCE to keep two redundant sets of plates for a mysterious 'wise purpose.'",
     actual: "Textual historians note this chapter (only 6 verses) was dictated in 1829 to explain D&C 10's solution to the 116 lost pages: the Small Plates cover the same era as the lost Book of Lehi so critics couldn't compare a re-translation.",
     body: [
-      "In 1 Nephi 9:5, Nephi candidly writes: 'I know not' the wise purpose—mirroring Joseph Smith's own situation in 1829."
+      "In 1 Nephi 9:5, Nephi candidly writes: 'I know not' the wise purpose—mirroring Joseph Smith's own situation in 1829.",
+      "<strong>JSP Factoid & Rational View:</strong> Royal Skousen's Critical Text analysis of the Original Manuscript confirms Oliver Cowdery and the Whitmers wrote 1 Nephi *after* Moroni in late June 1829. Asking readers to believe a 600 BCE prophet engraved a duplicate 400-year record without knowing why—solely to solve an 1828 manuscript theft in New York—is classic post-hoc framing."
     ],
     tags: ["D&C 10", "116 Lost Pages", "1 Nephi 9:3–5"]
   },
@@ -417,7 +423,7 @@ const VERSE_ANALYSES = {
     assumed: "Lehi prophetically saw the exact town where John would baptize.",
     actual: "The earliest Greek manuscripts of John 1:28 actually read 'Bethany beyond Jordan'—the church father Origen (~230 CE) changed it to 'Bethabara' because he couldn't find a Bethany on the Jordan, and the 1611 KJV followed Origen! Lehi in 600 BCE uses Origen's 3rd-century CE textual variant.",
     body: [
-      "This is one of the sharpest textual clues in 1 Nephi: how could a 600 BCE prophet use a place-name correction introduced by Origen in ~230 CE and printed in the 1611 KJV?"
+      "<strong>Rebuttal & Rational View:</strong> Some apologists argue 'Bethabara' was an ancient local ford name independent of John 1:28. Yet 'beyond Jordan' + 'Bethabara' is an *exact* 1611 KJV rendering of Origen's ~230 CE textual emendation (earliest Greek MSS P66, P75, Sinaiticus all read 'Bethany'). A 600 BCE prophet could not independently reproduce a 3rd-century CE Greek scribal guess."
     ],
     tags: ["John 1:28 Variant", "Origen (~230 CE)", "1611 KJV"]
   },
@@ -437,7 +443,7 @@ const VERSE_ANALYSES = {
     assumed: "The Book of Mormon has always clearly separated God the Father and Jesus Christ.",
     actual: "Both the Original Manuscript and 1830 first edition read 'the mother of God' (11:18), 'the Lamb of God, yea, even the Eternal Father' (11:21), and 'the everlasting God was judged' (11:32). In 1837, Joseph Smith edited all four (including 13:40) to insert 'the Son of.'",
     body: [
-      "Critics note this reflects Joseph Smith's evolving theology—from 1829–1830 modalist/Trinitarian language toward his later 1835–1844 distinct-personages Godhead theology. LDS scholars view it as prophetic clarification."
+      "<strong>JSP Factoid & Rebuttal:</strong> LDS scholars call the 1837 changes 'prophetic clarifications.' Yet the Original Manuscript (1829) and 1830 edition consistently read 'mother of God' (11:18), 'Eternal Father' (11:21), and 'everlasting God' (11:32)—matching Joseph Smith's early modalist Lectures/Mosiah 15 theology before his 1835–1844 shift to three distinct physical personages."
     ],
     tags: ["1830 vs. 1837 Edition", "1 Nephi 11:18, 21, 32", "Godhead Evolution"]
   },
@@ -457,7 +463,8 @@ const VERSE_ANALYSES = {
     assumed: "Ancient Israelite prophets naturally spoke in Revelation's vocabulary.",
     actual: "1 Nephi 12:9–11 quotes Revelation 7:14 ('garments... made white in the blood of the Lamb') and describes twelve Nephite disciples judged by Jesus' twelve apostles—centuries before the New Testament existed.",
     body: [
-      "Also note verse 12's prediction of 'three generations' of peace (fulfilled in 4 Nephi 1:18–22)."
+      "Also note verse 12's prediction of 'three generations' of peace (fulfilled in 4 Nephi 1:18–22).",
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue God showed Nephi the exact future Christian vocabulary ('washed in the blood of the Lamb') and Joseph rendered it in familiar KJV words. That fails to explain why <em>Mosiah–Moroni</em> (written earlier in 1829) already established those exact 12-disciple scenes, or why a 600 BCE Hebrew prophet would quote Revelation 7:14 (~95 CE) verbatim while never using Hebrew sacrificial idioms."
     ],
     tags: ["Revelation 7:14 Echo", "1 Nephi 12:9–12"]
   },
@@ -466,7 +473,7 @@ const VERSE_ANALYSES = {
     assumed: "A neutral description of spiritual apostasy.",
     actual: "1 Nephi 12:23 ('became a dark, and loathsome, and a filthy people, full of idleness') reflects early 19th-century American racial stereotypes toward Indigenous peoples—connecting directly to the Mound Builder myth.",
     body: [
-      "Modern LDS Church leaders have disavowed past racial theories, yet the 1830 text itself explicitly links dark skin and 'loathsome' status to a divine curse (see 2 Nephi 5:21)."
+      "<strong>Rebuttal & Rational View:</strong> Modern LDS apologists reinterpret 'dark' and 'skin' as metaphorical ('dark countenance' or 'animal skins'). That collapses against 1 Nephi 12:23 + 2 Nephi 5:21 + Alma 3:6, which explicitly state it was a visible 'mark' and 'skin of blackness' so the two groups wouldn't intermarry—matching 1820s Mound Builder racialism."
     ],
     tags: ["19th-Century Mound Builder Myth", "2 Nephi 5:21"]
   },
@@ -477,7 +484,7 @@ const VERSE_ANALYSES = {
     assumed: "A timeless symbol for generic evil.",
     actual: "1 Nephi 13:5–9 ('gold, and silver, and silks, and scarlets, and fine-twined linen... harlots') borrows directly from Revelation 17–18, which 1820s Protestant preachers routinely applied to the Roman Catholic Church.",
     body: [
-      "Early LDS leaders (like Orson Pratt and Bruce R. McConkie) explicitly identified the 'great and abominable church' as the Catholic Church before later LDS apologists broadened it to 'all worldly institutions.'"
+      "<strong>Rebuttal & Rational View:</strong> Today, apologists broaden 'great and abominable church' to mean 'all worldly institutions.' Yet 1 Nephi 13:5–9 + 13:26–29 explicitly describe a single <em>historical institution</em> ('church' with gold, silks, scarlets, and harlots from Rev 17–18) that edited the Bible before the Reformation—reflecting 1820s Protestant anti-Catholicism, which early LDS apostles (Orson Pratt, Bruce R. McConkie) stated plainly."
     ],
     tags: ["Revelation 17–18 Echo", "1820s Protestant Polemics"]
   },
@@ -486,7 +493,7 @@ const VERSE_ANALYSES = {
     assumed: "A 600 BCE prophet foresaw 1492 and 1776 in detail.",
     actual: "1 Nephi 13:12–19 reads like an 1820s American patriotic sermon: 'a man among the Gentiles' (Columbus) inspired by the Spirit crosses 'many waters' to 'the seed of my brethren' (Native Americans), followed by Gentile 'multitudes' and the American Revolution ('mother Gentiles' vs. 'wrath of God').",
     body: [
-      "Critics note that Nephi's vision stops being specific right around 1830—classic *vaticinium ex eventu* (prophecy written after the events)."
+      "<strong>Rebuttal & Rational View:</strong> Apologists cite the accuracy of Columbus (v. 12) and the Revolutionary War (v. 16–19) as proof of prophecy. Notice the classic hallmark of <em>vaticinium ex eventu</em>: the 'prophecy' is hyper-specific for events *before* 1830 (Columbus, Pilgrims, 1776, Joseph Smith's translation) and turns completely vague immediately *after* 1830."
     ],
     tags: ["Vaticinium ex Eventu", "Columbus & 1776", "1 Nephi 13:12–19"]
   },
@@ -495,7 +502,7 @@ const VERSE_ANALYSES = {
     assumed: "Early Christian priests conspired to delete huge doctrines from the Bible.",
     actual: "We now possess ~5,800 Greek NT manuscripts (back to ~125 CE) and the Dead Sea Scrolls (~250 BCE–68 CE), proving the biblical text was NOT systematically purged of 'plain and precious' Mormon doctrines—and 1 Nephi 13:23 still describes the Bible as 'the record of the Jews' in 19th-century terms.",
     body: [
-      "While scribal variants exist (like John 8 and Mark 16:9–20), no ancient manuscript shows lost chapters about temple endowments, pre-mortal existence, or baptism for the dead."
+      "<strong>Rebuttal & Rational View:</strong> Apologists point to minor textual variants (like John 8 or Mark 16:9–20) as 'missing plain and precious things.' That misses the scale of 1 Nephi 13:26: with 5,800+ Greek NT manuscripts and the Dead Sea Scrolls (~250 BCE), we can verify that *no* ancient conspiracy deleted temple endowments, pre-mortal existence, or baptism for the dead from the Bible."
     ],
     tags: ["Dead Sea Scrolls", "5,800+ Greek NT MSS", "1 Nephi 13:26–29"]
   },
@@ -555,7 +562,7 @@ const VERSE_ANALYSES = {
     assumed: "Nephi hunted in Arabia with a steel bow until it snapped, then carved a wooden bow and arrow.",
     actual: "Three physical/historical tensions: (1) Steel bows did NOT exist in 600 BCE Judah (bows were wood or horn/sinew composite); (2) A composite bow doesn't 'break' cleanly like tempered steel, and desert shrubs/acacia in northwestern Arabia are poor bow-wood that requires months of seasoning (green wood warps and has almost no cast); (3) How did a single broken bow starve an entire caravan if they had provisions, flocks, or Laman/Lemuel's bows?",
     body: [
-      "Apologists suggest 'steel' meant bronze-reinforced wood (cf. 2 Sam 22:35 KJV 'bow of steel' = Hebrew *nechushat*, bronze). Critics note 'fine steel' breaking + 'wood' replacement reads like a 19th-century reader taking KJV 'bow of steel' literally."
+      "<strong>Rebuttal & Rational View:</strong> Apologists suggest 'steel' meant bronze-reinforced wood (cf. 2 Sam 22:35 KJV 'bow of steel' = Hebrew <em>nechushat</em>, bronze). Even if it were bronze, a wood-and-bronze composite bow doesn't snap cleanly like tempered steel, desert acacia requires months of seasoning before carving, and a single broken bow wouldn't starve an entire caravan if Laman, Lemuel, and Sam also carried hunting weapons."
     ],
     tags: ["2 Sam 22:35 (KJV 'Bow of Steel')", "Bowyer Physics", "1 Nephi 16:18–23"]
   },
@@ -564,7 +571,7 @@ const VERSE_ANALYSES = {
     assumed: "1 Nephi 16:34 is either 100% invented or 100% proves the Book of Mormon.",
     actual: "Balanced reality: German archaeologists excavating the Bar'an Temple near Marib, Yemen uncovered 7th–6th century BCE limestone altars bearing the Epigraphic South Arabian tribal consonants 'NHM' (Nihm)—right along the ancient incense route where a caravan turns east toward Oman. Apologists consider this the strongest external match in the Book of Mormon.",
     body: [
-      "Critical counterpoints: (1) 'Nihm' is a common Semitic root (*nhm* = 'to comfort/mourn,' matching Ishmael's burial) and appeared on 18th-century European maps of Arabia (e.g., Carsten Niebuhr); (2) Matching one regional tribal name doesn't resolve the missing camels, steel bow, Liahona, or pre-Columbian anachronisms."
+      "<strong>Rebuttal & Rational View:</strong> Nahom (*NHM*) is genuinely the strongest external geographic match in the Book of Mormon. However, 'Nihm' is a common Semitic root (*nhm* = 'to comfort/mourn,' matching Ishmael's burial) already printed on 18th-century European maps (Carsten Niebuhr, 1774). One regional tribal name cannot outweigh dozens of systematic anachronisms (missing camels, steel bow, Liahona, Pleistocene horses, Deutero-Isaiah)."
     ],
     tags: ["Bar'an Temple Altars (NHM)", "7th–6th Century BCE Yemen", "1 Nephi 16:34"]
   },
@@ -604,7 +611,7 @@ const VERSE_ANALYSES = {
     assumed: "North/South America had wild cows, oxen, horses, asses, and goats in 590 BCE.",
     actual: "Mainstream paleontology is unanimous: native American horses (*Equus*) and Pleistocene megafauna went extinct ~10,000–12,000 years ago, and domestic cows, oxen, asses, and goats did not exist in the Americas until Europeans arrived after 1492.",
     body: [
-      "LDS apologists propose 'loan-shifting' (e.g., 'horse' = tapir or deer; 'cow' = bison) or fringe Holocene survival pockets. Critics point out that 1 Nephi 18:25 explicitly lists six distinct Old World farm animals—matching 19th-century New York agriculture."
+      "<strong>Rebuttal & Rational View:</strong> Apologists invoke 'loan-shifting' (e.g. 'horse' = tapir/deer) or isolated post-Pleistocene survival pockets. Both fail together: (1) 1 Nephi 18:25 lists *six* specific Old World farm animals side-by-side (cow, ox, ass, horse, goat, wild goat), matching 19th-century New York farms; (2) mainstream paleontology finds zero domesticated horses or cattle in the Americas between ~10,000 BCE and 1493 CE."
     ],
     tags: ["Pleistocene Extinction (~10,000 BCE)", "Loan-Shifting Debate", "1 Nephi 18:25"]
   },
@@ -635,7 +642,7 @@ const VERSE_ANALYSES = {
     assumed: "All 66 chapters of Isaiah were written by the 8th-century BCE prophet Isaiah and were on Laban's brass plates in 597 BCE.",
     actual: "Overwhelming mainstream biblical scholarship divides Isaiah into First Isaiah (ch. 1–39, ~740–700 BCE) and Second/Deutero-Isaiah (ch. 40–55, ~540 BCE)—written during the Babylonian Exile, naming Persian King Cyrus (Isa 44:28–45:1) ~60 years AFTER Lehi left Jerusalem! Even more telling: 1 Nephi 20 quotes Isaiah 48 verbatim from the 1611 King James Version, including KJV italic words and translation artifacts.",
     body: [
-      "If Isaiah 48 was composed in Babylon around 540 BCE, it could not have been on Laban's brass plates in 597 BCE. LDS apologists argue for single-author Isaiah (8th-century prophecy naming Cyrus in advance) and 'loose translation' using KJV text."
+      "<strong>Rebuttal & Rational View:</strong> Apologists defend single-author Isaiah (8th-century prophecy naming Cyrus 150 years early) plus 'loose translation' using KJV text. That fails because Isaiah 40–55 *presupposes* Jerusalem is already destroyed and addresses Babylonian exiles in the present tense—and 1 Nephi 20–21 copies 1611 KJV translation artifacts where the Dead Sea Scrolls (1QIsa-a) actually read differently."
     ],
     tags: ["Deutero-Isaiah (~540 BCE)", "1611 KJV Verbatim", "1 Nephi 20 / Isa 48"]
   },
@@ -666,7 +673,7 @@ const VERSE_ANALYSES = {
     assumed: "Nephi is quoting Moses from the brass plates.",
     actual: "1 Nephi 22:20 ('A prophet shall the Lord your God raise up unto you, like unto me; him shall ye hear in all things whatsoever he shall say unto you. And it shall come to pass that all those who will not hear that prophet shall be cut off from among the people') matches Peter's New Testament paraphrase in Acts 3:22–23 (KJV) word-for-word—not the wording of Deuteronomy 18:15–19!",
     body: [
-      "This closes 1 Nephi with the same pattern seen in 1 Nephi 1:14 (Revelation 15:3): a 600 BCE prophet quoting a 1st-century CE New Testament text in 1611 KJV English."
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue Malachi and Nephi drew from a common lost source, or Joseph used KJV Acts 3:22 to render a similar prophecy. Yet Acts 3:22–23 is Peter's *unique Greek paraphrase* combining Deut 18:15–19 with Lev 23:29—so Nephi in 590 BCE quoting Peter's 1st-century CE synthesis word-for-word in KJV English is a textbook anachronism."
     ],
     tags: ["Acts 3:22–23 (KJV) vs. Deut 18", "1 Nephi 22:20–21"]
   },
