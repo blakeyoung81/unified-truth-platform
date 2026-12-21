@@ -992,7 +992,9 @@ function saveSpot() {
         view: currentView
       })
     );
-  } catch (_) {}
+  } catch {
+    // Ignore storage quota errors
+  }
 }
 
 function loadSpot() {
@@ -1008,7 +1010,9 @@ function loadSpot() {
       if (spot.view) currentView = spot.view;
       return true;
     }
-  } catch (_) {}
+  } catch {
+    // Ignore malformed saved spot
+  }
   return false;
 }
 
@@ -1085,6 +1089,7 @@ async function loadCorpora() {
     renderDrawerBooks();
     renderCurrentChapter(restored && Boolean(selectedVerse));
   } catch (err) {
+    console.error("Failed to load scripture corpora:", err);
     chapterTextPane.innerHTML = `<p style="color:var(--accent)">Could not load local scripture files. Ensure the local server is running in the project root.</p>`;
   }
 }
