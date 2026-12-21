@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scripture Unveiled — Critical Bible &amp; Book of Mormon Reader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=7" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">א/Ω</span>
+        <span class="brand-title">Scripture Unveiled</span>
+      </div>
+
+      <!-- Compact Standalone Reader Bar (shown on Reader view) -->
+      <div id="reader-bar" class="reader-bar">
+        <div class="ref-nav-group">
+          <button id="prev-chapter" class="icon-step-btn" title="Previous chapter" aria-label="Previous chapter">‹</button>
+          <button id="ref-picker-btn" class="ref-picker-btn" aria-expanded="false" aria-controls="ref-drawer">
+            <span id="current-ref-label">Mark 13</span>
+            <span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <button id="next-chapter" class="icon-step-btn" title="Next chapter" aria-label="Next chapter">›</button>
+        </div>
+
+        <div class="search-box-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            type="search"
+            id="scripture-search"
+            class="search-input"
+            placeholder="Jump to ref (1 Nephi 3, Alma 11) or search keyword..."
+            autocomplete="off"
+          />
+          <button id="clear-search" class="clear-search-btn" hidden aria-label="Clear search">✕</button>
+          <div id="search-results" class="search-results" hidden></div>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <nav class="main-nav" aria-label="Primary navigation">
+          <button class="nav-tab active" data-view="reader">Reader</button>
+          <button class="nav-tab" data-view="passages">Often Misread</button>
+          <button class="nav-tab" data-view="origins">Origins</button>
+        </nav>
+        <button id="theme-toggle" class="icon-btn" title="Toggle dark mode" aria-label="Toggle dark mode">
+          <span class="theme-icon">☾</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Sleek Book & Chapter Grid Drawer (YouVersion / Gospel Library style) -->
+    <div id="ref-drawer" class="ref-drawer" hidden>
+      <div class="ref-drawer-inner">
+        <div class="drawer-top">
+          <div class="volume-tabs" role="tablist" aria-label="Scripture volumes">
+            <button class="vol-tab active" data-vol-tab="ot">Old Testament</button>
+            <button class="vol-tab" data-vol-tab="nt">New Testament</button>
+            <button class="vol-tab" data-vol-tab="bom">Book of Mormon</button>
+          </div>
+          <div class="drawer-quick">
+            <span class="quick-label">Analyzed:</span>
+            <button class="quick-pill" data-jump-vol="bible" data-jump-book="Mark" data-jump-ch="13">Mark 13</button>
+            <button class="quick-pill" data-jump-vol="bom" data-jump-book="1 Nephi" data-jump-ch="1">1 Ne 1</button>
+            <button class="quick-pill" data-jump-vol="bom" data-jump-book="1 Nephi" data-jump-ch="2">1 Ne 2</button>
+            <button class="quick-pill" data-jump-vol="bom" data-jump-book="1 Nephi" data-jump-ch="3">1 Ne 3</button>
+            <button class="quick-pill" data-jump-vol="bom" data-jump-book="1 Nephi" data-jump-ch="4">1 Ne 4</button>
+          </div>
+        </div>
+        <div class="drawer-grid">
+          <div id="drawer-books" class="drawer-books" aria-label="Books list"></div>
+          <div class="drawer-chapters-wrap">
+            <div id="drawer-book-title" class="drawer-book-title">Mark</div>
+            <div id="drawer-chapters" class="drawer-chapters" aria-label="Chapters grid"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <!-- VIEW 1: CLEAN STANDALONE SCRIPTURE READER -->
+    <section id="view-reader" class="view active">
+      <div class="split-workspace">
+        <!-- Left Pane: Clean Scripture Text -->
+        <article class="scripture-pane" aria-label="Chapter Scripture Text">
+          <div class="pane-chapter-head">
+            <div>
+              <h1 id="chapter-heading" class="chapter-heading">Mark 13</h1>
+              <p id="chapter-subhead" class="chapter-subhead"></p>
+              <button id="chapter-timeline-pill" class="timeline-pill" type="button" title="See full manuscript & composition timeline"></button>
+            </div>
+            <label class="toggle-control" title="Highlight verses with curated critical notes">
+              <input type="checkbox" id="toggle-highlights" checked />
+              <span>Highlights</span>
+            </label>
+          </div>
+
+          <div id="chapter-text-pane" class="chapter-verses">
+            <div class="loading-state">Loading scriptures...</div>
+          </div>
+        </article>
+
+        <!-- Right Pane: Critical Context & Verse Breakdown -->
+        <aside class="notes-pane" aria-label="Critical Analysis and Context">
+          <div class="notes-header">
+            <span id="panel-badge" class="notes-badge">Critical Analysis</span>
+            <div class="note-nav-buttons">
+              <button id="prev-note" class="mini-btn" title="Previous highlighted verse">← Prev</button>
+              <span id="note-counter" class="note-counter">—</span>
+              <button id="next-note" class="mini-btn" title="Next highlighted verse">Next →</button>
+            </div>
+          </div>
+
+          <div id="analysis-detail" class="insight-detail">
+            <!-- Populated dynamically -->
+          </div>
+        </aside>
+      </div>
+
+      <!-- Book of Mormon Deep Framework (shown below when viewing Book of Mormon) -->
+      <div id="bom-framework" class="bom-deep-section" hidden>
+        <div class="section-header">
+          <h2>What You Have to Believe (If the Book of Mormon Narrative Is Literally True)</h2>
+          <p>
+            Unlike poetry or parable, the Book of Mormon makes concrete, falsifiable historical and physical claims.
+            Here is the chain of premises that <strong>must</strong> hold for its origin story to be literally true:
+          </p>
+        </div>
+
+        <div class="claims-chain">
+          <div class="claim-step">
+            <span class="claim-num">1</span>
+            <div>
+              <h4>600 BCE Jerusalem Departure (After Babylon's First Siege?)</h4>
+              <p>A wealthy family left Jerusalem in Zedekiah's 1st year (597 BCE)—despite Babylon having already conquered the city and deported its elite—carrying brass plates and a steel sword, and built a transoceanic ship to the Americas.</p>
+            </div>
+          </div>
+          <div class="claim-step">
+            <span class="claim-num">2</span>
+            <div>
+              <h4>"Reformed Egyptian" Metal Plates</h4>
+              <p>Hebrew prophets kept ~1,000 years of religious and civil records in a modified Egyptian script on gold/alloy plates—a practice otherwise unattested in ancient Israel or the ancient Americas.</p>
+            </div>
+          </div>
+          <div class="claim-step">
+            <span class="claim-num">3</span>
+            <div>
+              <h4>Pre-Christian Christianity &amp; KJV Intertextuality</h4>
+              <p>Nephites in 600–100 BCE knew the Greek title "Christ," practiced Christian baptism, and quoted New Testament books like Revelation 15:3 (1 Ne 1:14) and 1 Cor 13 (Moroni 7) centuries before they were written.</p>
+            </div>
+          </div>
+          <div class="claim-step">
+            <span class="claim-num">4</span>
+            <div>
+              <h4>Old World Animals, Metals &amp; Crops in Pre-Columbian America</h4>
+              <p>Horses, cattle, sheep, goats, swine, elephants, chariots, steel, silk, wheat, and barley existed in Nephite/Jaredite civilizations prior to 400 CE—or the English words don't mean what they say.</p>
+            </div>
+          </div>
+          <div class="claim-step">
+            <span class="claim-num">5</span>
+            <div>
+              <h4>The 1827–1830 Palmyra Translation</h4>
+              <p>An ancient resurrected prophet (Moroni) delivered physical plates to Joseph Smith in New York, who translated them using a seer stone in a hat (and Urim &amp; Thummim) without consulting the plates directly.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-header interp-section-head" style="margin-top: 2.25rem;">
+          <div>
+            <h2>How Different Mormon Observers &amp; Scholars Interpret This</h2>
+            <p>
+              Based on the textual, archaeological, genetic, and historical evidence above, camps incompatible with the data are crossed off:
+            </p>
+          </div>
+          <button id="replay-crossoff" class="mini-btn" type="button">↻ Replay Check</button>
+        </div>
+
+        <div id="interpreters-grid" class="interpreters-grid">
+          <article class="interpreter-card" data-compatible="false">
+            <div class="interp-card-top">
+              <div class="interp-badge">Camp 1 · Traditional / Hemispheric</div>
+              <span class="interp-verdict verdict-out">✕ Ruled Out</span>
+            </div>
+            <h3><span class="strike-title">Strict Literalists</span></h3>
+            <p class="interp-who">Classic LDS manuals, Joseph Fielding Smith, Bruce R. McConkie</p>
+            <ul>
+              <li><strong>What they believe:</strong> Every detail is literal history; Lehi's family populated North and South America.</li>
+              <li><strong>How they handle tensions:</strong> Missing archaeology will eventually be found; KJV NT quotes reflect God revealing identical truths.</li>
+            </ul>
+            <div class="interp-why">
+              <strong>Why crossed off:</strong> Falsified by <a class="ext-inline-link" href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-and-dna-studies?lang=eng" target="_blank" rel="noopener noreferrer">population genetics</a> (Indigenous Americans descend from ancient Northeast Asians ~15,000+ yrs ago with no 600 BCE Israelite DNA), Pleistocene horse/cattle extinction (~10,000 BCE), and verbatim 1611 KJV quotes of post-exilic/NT texts (Rev 15:3, Malachi 4, Acts 3:22, <a class="ext-inline-link" href="https://en.wikipedia.org/wiki/Deutero-Isaiah" target="_blank" rel="noopener noreferrer">Deutero-Isaiah</a>).
+            </div>
+          </article>
+
+          <article class="interpreter-card" data-compatible="false">
+            <div class="interp-card-top">
+              <div class="interp-badge">Camp 2 · Limited Geography</div>
+              <span class="interp-verdict verdict-out">✕ Contradicted</span>
+            </div>
+            <h3><span class="strike-title">Neo-Apologists / BYU Scholars</span></h3>
+            <p class="interp-who">FARMS, Interpreter Foundation, FairLDS, contemporary LDS academics</p>
+            <ul>
+              <li><strong>What they believe:</strong> Real ancient plates and 600 BCE Israelites, but in a <em>small</em> Mesoamerican region mixed with pre-existing Indigenous peoples.</li>
+              <li><strong>How they handle tensions:</strong> "Loose translation" (Joseph supplied KJV words) and "loan-shifting" ("horse" = tapir/deer).</li>
+            </ul>
+            <div class="interp-why">
+              <strong>Why crossed off:</strong> "Loose translation" directly contradicts <a class="ext-inline-link" href="https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-translation?lang=eng" target="_blank" rel="noopener noreferrer">eyewitnesses</a> (Harris, Whitmer, Emma Smith) who testified to a tight, letter-for-letter seer-stone translation, and the text itself claims the land was "kept from the knowledge of other nations" (2 Ne 1:8)—not full of pre-existing Mesoamericans.
+            </div>
+          </article>
+
+          <article class="interpreter-card" data-compatible="false">
+            <div class="interp-card-top">
+              <div class="interp-badge">Camp 3 · Inspired Non-Historical</div>
+              <span class="interp-verdict verdict-out">✕ Self-Contradictory</span>
+            </div>
+            <h3><span class="strike-title">Catalyst / Nuanced Believers</span></h3>
+            <p class="interp-who">Community of Christ (RLDS), progressive LDS thinkers, midrash readers</p>
+            <ul>
+              <li><strong>What they believe:</strong> 19th-century inspired scripture/parable, not a literal 600 BCE history of ancient America.</li>
+              <li><strong>How they handle tensions:</strong> Anachronisms and 1820s theology are expected because Joseph Smith authored it in his own era.</li>
+            </ul>
+            <div class="interp-why">
+              <strong>Why crossed off:</strong> Incompatible with the Book of Mormon's own foundational origin claims—if it isn't literal ancient history, then angel Moroni, the physical gold plates, and the signed Three &amp; Eight Witnesses testimonies cannot be literal either.
+            </div>
+          </article>
+
+          <article class="interpreter-card" data-compatible="true">
+            <div class="interp-card-top">
+              <div class="interp-badge">Camp 4 · Historical-Critical</div>
+              <span class="interp-verdict verdict-fit">✓ Consistent With Data</span>
+            </div>
+            <h3><span class="strike-title">Secular &amp; Mainstream Historians</span></h3>
+            <p class="interp-who">Mainstream biblical/archaeological scholars, Dan Vogel, Fawn Brodie</p>
+            <ul>
+              <li><strong>What they believe:</strong> An 1828–1829 literary composition by Joseph Smith reflecting his upstate New York environment.</li>
+              <li><strong>How they handle tensions:</strong> Zedekiah's chronology, KJV Rev 15:3, 1820s "Mound Builder" myths, and Joseph Sr.'s dreams fit 1820s America seamlessly.</li>
+            </ul>
+            <div class="interp-why interp-why-fit">
+              <strong>Why it fits:</strong> Explains every textual, linguistic, archaeological, and historical data point simultaneously without special pleading—including <a class="ext-inline-link" href="https://www.josephsmithpapers.org/paper-summary/book-of-mormon-1830/31" target="_blank" rel="noopener noreferrer">1830 KJV text</a>, <a class="ext-inline-link" href="https://en.wikipedia.org/wiki/Deutero-Isaiah" target="_blank" rel="noopener noreferrer">Deutero-Isaiah</a>, Malachi, <a class="ext-inline-link" href="https://www.josephsmithpapers.org/paper-summary/lucy-mack-smith-history-1844-1845/1" target="_blank" rel="noopener noreferrer">Joseph Sr.'s 1811 dream</a>, and the 1829 Mosiah Priority replacement of the 116 lost pages.
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Manuscript & Composition Timelines -->
+      <div class="timeline-section">
+        <div class="section-header interp-section-head">
+          <div>
+            <h2>Manuscript &amp; Composition Timelines (What Order Were They Actually Written?)</h2>
+            <p>
+              Canonical order in a printed book is often <strong>not</strong> the chronological order in which the manuscripts were actually written or dictated. Knowing the real timeline transforms how you read both texts.
+            </p>
+          </div>
+          <div class="volume-tabs" role="tablist" aria-label="Timeline selector">
+            <button class="tl-tab active" data-tl="bom">Book of Mormon (1828–1829)</button>
+            <button class="tl-tab" data-tl="bible">Bible Composition Order</button>
+          </div>
+        </div>
+
+        <div id="tl-bom" class="timeline-track active">
+          <div class="tl-item">
+            <div class="tl-date">Apr–Jun 1828</div>
+            <div class="tl-body">
+              <h4>1. The Lost 116 Pages ("Book of Lehi") — Harmony, PA</h4>
+              <p>Joseph Smith dictates the opening narrative (~600 BCE–130 BCE) to Martin Harris. Harris takes the manuscript to Palmyra, where it is lost/stolen and never recovered.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">Apr–Jun 1829</div>
+            <div class="tl-body">
+              <h4>2. Mosiah Through Moroni Dictated FIRST — Harmony &amp; Fayette</h4>
+              <p>When Oliver Cowdery arrives (Apr 7, 1829), Joseph does <strong>not</strong> start at 1 Nephi. They resume in Mosiah (notice <button type="button" class="scripture-link" data-vol="bom" data-book="Mosiah" data-ch="1" data-v="1">Mosiah 1:1</button> opens mid-story—the first two chapters of Mosiah were part of the lost pages!) and dictate all the way through Moroni 10. <a class="ext-inline-link" href="https://www.josephsmithpapers.org/paper-summary/original-manuscript-of-the-book-of-mormon-circa-12-april-1828-circa-1-july-1829/1" target="_blank" rel="noopener noreferrer">Original Manuscript (JSP) ↗</a></p>
+            </div>
+          </div>
+          <div class="tl-item tl-highlight">
+            <div class="tl-date">Late June 1829</div>
+            <div class="tl-body">
+              <h4>3. 1 Nephi → Words of Mormon Dictated LAST — Fayette, NY ("Mosiah Priority")</h4>
+              <p>Only <em>after</em> finishing Moroni do Joseph and Oliver (with John &amp; Christian Whitmer assisting as scribes on the Original Manuscript) circle back to dictate <strong>1 Nephi–Omni + Words of Mormon</strong>. Because 1 Nephi was written <em>last</em>, the author already knew the entire 1,000-year plot—explaining <button type="button" class="scripture-link" data-vol="bom" data-book="1 Nephi" data-ch="1" data-v="20">1 Nephi 1:20</button>'s thesis statement, <button type="button" class="scripture-link" data-vol="bom" data-book="1 Nephi" data-ch="6" data-v="3">1 Nephi 6</button> &amp; <button type="button" class="scripture-link" data-vol="bom" data-book="1 Nephi" data-ch="9" data-v="3">1 Nephi 9</button>'s "two sets of plates" bridge, and why 1 Nephi 11–14 previews the entire ending. <a class="ext-inline-link" href="https://en.wikipedia.org/wiki/Mosiah_priority" target="_blank" rel="noopener noreferrer">Mosiah Priority Scholarship ↗</a></p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">1830 → 1837 → 1879</div>
+            <div class="tl-body">
+              <h4>4. Printed Editions &amp; Later Chapter/Verse Divisions</h4>
+              <p>The <a class="ext-inline-link" href="https://www.josephsmithpapers.org/paper-summary/book-of-mormon-1830/31" target="_blank" rel="noopener noreferrer">1830 first edition</a> had no verse numbers and long chapters (1 Nephi had only 7 chapters!). In <strong>1837</strong>, Joseph Smith edited theological phrasing (e.g., <button type="button" class="scripture-link" data-vol="bom" data-book="1 Nephi" data-ch="11" data-v="18">1 Nephi 11:18</button> "mother of God" → "mother of the Son of God"). Current chapters and verses were added by Orson Pratt in <strong>1879</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="tl-bible" class="timeline-track">
+          <div class="tl-item">
+            <div class="tl-date">~8th–6th c. BCE</div>
+            <div class="tl-body">
+              <h4>1. Early Prophets &amp; Deuteronomic Core</h4>
+              <p>Early strands of Israelite prophecy (Amos, Hosea, First Isaiah 1–39, early Jeremiah scrolls) are composed before and during the 597/586 BCE Babylonian conquest.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">~540–450 BCE</div>
+            <div class="tl-body">
+              <h4>2. Exilic &amp; Post-Exilic Compilation (Deutero-Isaiah, Pentateuch, Malachi)</h4>
+              <p>During and after the Babylonian Exile, <a class="ext-inline-link" href="https://en.wikipedia.org/wiki/Deutero-Isaiah" target="_blank" rel="noopener noreferrer">Deutero-Isaiah (ch. 40–55)</a>, <a class="ext-inline-link" href="https://en.wikipedia.org/wiki/Documentary_hypothesis" target="_blank" rel="noopener noreferrer">the Pentateuch (JEDP)</a>, Chronicles, and Malachi reach their final form—meaning Isaiah 48–49 and Malachi post-date 597 BCE Lehi.</p>
+            </div>
+          </div>
+          <div class="tl-item tl-highlight">
+            <div class="tl-date">~50–62 CE</div>
+            <div class="tl-body">
+              <h4>3. Paul's Letters Written BEFORE Any Gospel!</h4>
+              <p>Most Christians assume the Gospels came first. In reality, 1 Thessalonians (~50 CE), Galatians, 1–2 Corinthians, and Romans (~57 CE) were written <strong>15–20 years before</strong> the earliest Gospel—meaning Paul never quotes a written Gospel!</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">~66–100 CE</div>
+            <div class="tl-body">
+              <h4>4. Mark (~66–70 CE) → Matthew &amp; Luke (~80–90 CE) → John (~90–100 CE)</h4>
+              <p><a class="ext-inline-link" href="https://netbible.org/bible/Mark+13" target="_blank" rel="noopener noreferrer">Mark</a> is the earliest Gospel, written around the Jewish-Roman War (66–70 CE). Matthew and Luke copy ~90% of Mark, smoothing his Greek and expanding scenes (e.g., Matt 24:3 vs. <button type="button" class="scripture-link" data-vol="bible" data-book="Mark" data-ch="13" data-v="4">Mark 13:4</button>).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: OFTEN MISREAD PASSAGES -->
+    <section id="view-passages" class="view">
+      <div class="section-header">
+        <h2>Passages Everyone Quotes — And What They Originally Meant</h2>
+        <p>
+          When verses are lifted out of their ancient letters, prophecies, and manuscripts onto coffee mugs and posters,
+          their original meaning often flips completely. Explore the backstory or jump straight into that chapter.
+        </p>
+        <div class="filter-bar" role="tablist" aria-label="Filter passages by category">
+          <button class="filter-pill active" data-filter="all">All Insights</button>
+          <button class="filter-pill" data-filter="context">Historical Context</button>
+          <button class="filter-pill" data-filter="language">Greek &amp; Hebrew</button>
+          <button class="filter-pill" data-filter="manuscripts">Manuscript History</button>
+          <button class="filter-pill" data-filter="culture">Ancient Worldview</button>
+        </div>
+      </div>
+
+      <div id="passages-grid" class="passages-grid"></div>
+    </section>
+
+    <!-- VIEW 3: HOW WE GOT THE TEXT -->
+    <section id="view-origins" class="view">
+      <div class="section-header">
+        <h2>How We Got the Text: 6 Things Most Readers Never Hear</h2>
+        <p>
+          Understanding the physical history of how biblical and Restoration texts were written, copied, divided, and translated
+          solves dozens of confusing verses overnight.
+        </p>
+      </div>
+
+      <div class="origins-grid">
+        <article class="origin-card">
+          <div class="origin-tag">01 · Formatting</div>
+          <h3>Chapters &amp; Verses Are Not Original</h3>
+          <p class="origin-lead">The original authors never wrote "Chapter 13, Verse 14."</p>
+          <p>
+            Ancient scrolls and letters had <strong>no chapter numbers, no verse numbers, no spaces between words, and almost no punctuation</strong>.
+            Chapter divisions were invented around <strong>1205 CE</strong> by Stephen Langton, and verse numbers were added in <strong>1551 CE</strong> by Robert Estienne. (The Book of Mormon's current chapters/verses were added by Orson Pratt in <strong>1879</strong>!)
+          </p>
+          <div class="origin-takeaway">
+            <strong>Why it matters:</strong> Chapter breaks sometimes chop a single thought in half (like Genesis 1 → 2:4, or Isaiah 52:13 → 53).
+          </div>
+        </article>
+
+        <article class="origin-card">
+          <div class="origin-tag">02 · Septuagint</div>
+          <h3>Jesus &amp; the Apostles Quoted the Greek OT (Septuagint)</h3>
+          <p class="origin-lead">Most New Testament quotes don't match your Hebrew-translated Old Testament.</p>
+          <p>
+            By the 1st century, Jews across the Mediterranean spoke Greek and used the <strong>Septuagint (LXX)</strong> (~250–150 BCE).
+            When Mark, Matthew, or Paul quote Isaiah or Psalms, they usually quote the Septuagint—which occasionally differs from the Hebrew Masoretic Text.
+          </p>
+          <div class="origin-takeaway">
+            <strong>Why it matters:</strong> NET Note 36 in Mark 13:25 specifically cites <em>"Isa 34:4 (LXX)"</em> because the Greek wording matches the Septuagint!
+          </div>
+        </article>
+
+        <article class="origin-card">
+          <div class="origin-tag">03 · Manuscripts</div>
+          <h3>Why Modern Bibles Have [Brackets] and Footnotes</h3>
+          <p class="origin-lead">We have ~5,800 Greek NT manuscripts—and no two are 100% identical.</p>
+          <p>
+            Before the printing press, scribes copied every Bible by hand. Later translations like the KJV (1611) relied on late medieval manuscripts, whereas modern translations use manuscripts <strong>hundreds of years older</strong> (P52, P66, Sinaiticus, Vaticanus, Dead Sea Scrolls).
+          </p>
+          <div class="origin-takeaway">
+            <strong>Why it matters:</strong> Passages in brackets—like John 7:53–8:11 or Mark 16:9–20—are absent from the earliest manuscripts.
+          </div>
+        </article>
+
+        <article class="origin-card">
+          <div class="origin-tag">04 · Language</div>
+          <h3>English Words Flatten Ancient Nuances</h3>
+          <p class="origin-lead">"You" in English hides whether Jesus spoke to one person or a crowd.</p>
+          <p>
+            In Greek and Hebrew, <strong>singular "you"</strong> and <strong>plural "you" (y'all)</strong> are different words.
+            In <strong>1 Corinthians 3:16</strong>, the Greek "you" is <strong>plural</strong>—Paul is saying the <em>community together</em> is God's temple!
+          </p>
+          <div class="origin-takeaway">
+            <strong>Why it matters:</strong> Checking singular vs. plural "you" transforms how we read promises and warnings across Scripture.
+          </div>
+        </article>
+
+        <article class="origin-card">
+          <div class="origin-tag">05 · Apocalyptic</div>
+          <h3>Apocalyptic Language Is Political Poetry, Not Literal Science</h3>
+          <p class="origin-lead">"Stars falling" and "sun darkened" was standard idiom for regime change.</p>
+          <p>
+            In Isaiah 13, 34, Ezekiel 32, and Joel 2, cosmic collapse imagery was how ancient poets described the fall of Babylon, Egypt, Edom, or Jerusalem—not literal astrophysics.
+          </p>
+          <div class="origin-takeaway">
+            <strong>Why it matters:</strong> Reading 1st-century Jewish apocalyptic poetry as 21st-century literal journalism is the #1 cause of end-times confusion.
+          </div>
+        </article>
+
+        <article class="origin-card">
+          <div class="origin-tag">06 · Audience</div>
+          <h3>Written FOR Us, Not TO Us</h3>
+          <p class="origin-lead">Every book was addressed to a real, specific historical moment.</p>
+          <p>
+            Mark wrote during the Jewish-Roman War (66–70 CE); Paul wrote to specific house churches; the Book of Mormon emerged in 1828–1830 upstate New York.
+          </p>
+          <div class="origin-takeaway">
+            <strong>4-Step Context Check:</strong> 1) Genre? 2) Original audience? 3) OT/intertextual echoes? 4) Original language &amp; manuscripts?
+          </div>
+        </article>
+      </div>
+
+      <!-- Manuscript & Composition Timelines -->
+      <div class="timeline-section">
+        <div class="section-header interp-section-head">
+          <div>
+            <h2>Manuscript &amp; Composition Timelines (What Order Were They Actually Written?)</h2>
+            <p>
+              Canonical order in a printed book is often <strong>not</strong> the chronological order in which the manuscripts were actually written or dictated. Knowing the real timeline transforms how you read both texts.
+            </p>
+          </div>
+          <div class="volume-tabs" role="tablist" aria-label="Timeline selector">
+            <button class="tl-tab active" data-tl="bom">Book of Mormon (1828–1829)</button>
+            <button class="tl-tab" data-tl="bible">Bible Composition Order</button>
+          </div>
+        </div>
+
+        <div id="tl-bom" class="timeline-track active">
+          <div class="tl-item">
+            <div class="tl-date">Apr–Jun 1828</div>
+            <div class="tl-body">
+              <h4>1. The Lost 116 Pages ("Book of Lehi") — Harmony, PA</h4>
+              <p>Joseph Smith dictates the opening narrative (~600 BCE–130 BCE) to Martin Harris. Harris takes the manuscript to Palmyra, where it is lost/stolen and never recovered.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">Apr–Jun 1829</div>
+            <div class="tl-body">
+              <h4>2. Mosiah Through Moroni Dictated FIRST — Harmony &amp; Fayette</h4>
+              <p>When Oliver Cowdery arrives (Apr 7, 1829), Joseph does <strong>not</strong> start at 1 Nephi. They resume in Mosiah (notice <button type="button" class="scripture-link" data-vol="bom" data-book="Mosiah" data-ch="1" data-v="1">Mosiah 1:1</button> opens mid-story—the first two chapters of Mosiah were part of the lost pages!) and dictate all the way through Moroni 10. <a class="ext-inline-link" href="https://www.josephsmithpapers.org/paper-summary/original-manuscript-of-the-book-of-mormon-circa-12-april-1828-circa-1-july-1829/1" target="_blank" rel="noopener noreferrer">Original Manuscript (JSP) ↗</a></p>
+            </div>
+          </div>
+          <div class="tl-item tl-highlight">
+            <div class="tl-date">Late June 1829</div>
+            <div class="tl-body">
+              <h4>3. 1 Nephi → Words of Mormon Dictated LAST — Fayette, NY ("Mosiah Priority")</h4>
+              <p>Only <em>after</em> finishing Moroni do Joseph and Oliver (with John &amp; Christian Whitmer assisting as scribes on the Original Manuscript) circle back to dictate <strong>1 Nephi–Omni + Words of Mormon</strong>. Because 1 Nephi was written <em>last</em>, the author already knew the entire 1,000-year plot—explaining <button type="button" class="scripture-link" data-vol="bom" data-book="1 Nephi" data-ch="1" data-v="20">1 Nephi 1:20</button>'s thesis statement, <button type="button" class="scripture-link" data-vol="bom" data-book="1 Nephi" data-ch="6" data-v="3">1 Nephi 6</button> &amp; <button type="button" class="scripture-link" data-vol="bom" data-book="1 Nephi" data-ch="9" data-v="3">1 Nephi 9</button>'s "two sets of plates" bridge, and why 1 Nephi 11–14 previews the entire ending. <a class="ext-inline-link" href="https://en.wikipedia.org/wiki/Mosiah_priority" target="_blank" rel="noopener noreferrer">Mosiah Priority Scholarship ↗</a></p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">1830 → 1837 → 1879</div>
+            <div class="tl-body">
+              <h4>4. Printed Editions &amp; Later Chapter/Verse Divisions</h4>
+              <p>The <a class="ext-inline-link" href="https://www.josephsmithpapers.org/paper-summary/book-of-mormon-1830/31" target="_blank" rel="noopener noreferrer">1830 first edition</a> had no verse numbers and long chapters (1 Nephi had only 7 chapters!). In <strong>1837</strong>, Joseph Smith edited theological phrasing (e.g., <button type="button" class="scripture-link" data-vol="bom" data-book="1 Nephi" data-ch="11" data-v="18">1 Nephi 11:18</button> "mother of God" → "mother of the Son of God"). Current chapters and verses were added by Orson Pratt in <strong>1879</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="tl-bible" class="timeline-track">
+          <div class="tl-item">
+            <div class="tl-date">~8th–6th c. BCE</div>
+            <div class="tl-body">
+              <h4>1. Early Prophets &amp; Deuteronomic Core</h4>
+              <p>Early strands of Israelite prophecy (Amos, Hosea, First Isaiah 1–39, early Jeremiah scrolls) are composed before and during the 597/586 BCE Babylonian conquest.</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">~540–450 BCE</div>
+            <div class="tl-body">
+              <h4>2. Exilic &amp; Post-Exilic Compilation (Deutero-Isaiah, Pentateuch, Malachi)</h4>
+              <p>During and after the Babylonian Exile, <a class="ext-inline-link" href="https://en.wikipedia.org/wiki/Deutero-Isaiah" target="_blank" rel="noopener noreferrer">Deutero-Isaiah (ch. 40–55)</a>, <a class="ext-inline-link" href="https://en.wikipedia.org/wiki/Documentary_hypothesis" target="_blank" rel="noopener noreferrer">the Pentateuch (JEDP)</a>, Chronicles, and Malachi reach their final form—meaning Isaiah 48–49 and Malachi post-date 597 BCE Lehi.</p>
+            </div>
+          </div>
+          <div class="tl-item tl-highlight">
+            <div class="tl-date">~50–62 CE</div>
+            <div class="tl-body">
+              <h4>3. Paul's Letters Written BEFORE Any Gospel!</h4>
+              <p>Most Christians assume the Gospels came first. In reality, 1 Thessalonians (~50 CE), Galatians, 1–2 Corinthians, and Romans (~57 CE) were written <strong>15–20 years before</strong> the earliest Gospel—meaning Paul never quotes a written Gospel!</p>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">~66–100 CE</div>
+            <div class="tl-body">
+              <h4>4. Mark (~66–70 CE) → Matthew &amp; Luke (~80–90 CE) → John (~90–100 CE)</h4>
+              <p><a class="ext-inline-link" href="https://netbible.org/bible/Mark+13" target="_blank" rel="noopener noreferrer">Mark</a> is the earliest Gospel, written around the Jewish-Roman War (66–70 CE). Matthew and Luke copy ~90% of Mark, smoothing his Greek and expanding scenes (e.g., Matt 24:3 vs. <button type="button" class="scripture-link" data-vol="bible" data-book="Mark" data-ch="13" data-v="4">Mark 13:4</button>).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        <strong>Scripture Unveiled</strong> — Full-text Bible (KJV) &amp; Book of Mormon local reader with critical textual &amp; historical analysis.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Modal for Often Misread cards -->
+  <div id="passage-modal" class="modal" hidden aria-modal="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button id="modal-close" class="modal-close" aria-label="Close modal">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Hover Verse Preview Popover -->
+  <div id="verse-popover" class="verse-popover" hidden role="tooltip"></div>
+
+  <script src="app.js?v=7"></script>
+</body>
+</html>
