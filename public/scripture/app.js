@@ -678,6 +678,341 @@ const VERSE_ANALYSES = {
     tags: ["Acts 3:22–23 (KJV) vs. Deut 18", "1 Nephi 22:20–21"]
   },
 
+  // 2 NEPHI 1–33 (FULL BOOK COVERAGE)
+  "2 Nephi 1:8": {
+    title: "\"Kept as Yet From the Knowledge of Other Nations\" — Contradicts Limited Geography",
+    assumed: "The Americas were empty of other nations until Lehi arrived, or the verse only meant 'hidden from Europe.'",
+    actual: "2 Nephi 1:8–9 explicitly states God 'kept [this land] as yet from the knowledge of other nations' so Lehi's seed could 'possess it unto themselves.' This directly contradicts Neo-Apologist Limited Geography models claiming millions of pre-existing Indigenous peoples lived alongside Lehi.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Camp 2 apologists argue 'other nations' only meant *Old World* nations, not Indigenous Americans already there. Yet verse 9 says if they keep the commandments 'none other nation shall possess this land'—a hemispheric, empty-continent premise that matches 1820s Mound Builder beliefs, not pre-Columbian Mesoamerica."
+    ],
+    tags: ["2 Nephi 1:8–11", "Limited Geography Tension"]
+  },
+  "2 Nephi 1:14": {
+    title: "\"Cold and Silent Grave, From Whence No Traveler Can Return\" — Echoes Shakespeare's Hamlet",
+    assumed: "Ancient Hebrew poetry about death.",
+    actual: "Lehi's dying speech in 580 BCE ('from whence no traveler can return') closely echoes Hamlet Act III, Scene 1 ('The undiscovered country from whose bourn no traveller returns')—written by William Shakespeare ~1600 CE.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Apologists cite Job 10:21 ('I shall not return... land of darkness') as an ancient parallel. Yet Job never uses the phrase 'from whence no traveler can return'—that exact idiom is distinctively Elizabethan English from *Hamlet*, surfacing via 'loose translation' or 19th-century composition."
+    ],
+    tags: ["Shakespeare: Hamlet 3.1", "Job 10:21 Comparison", "2 Nephi 1:14"]
+  },
+  "2 Nephi 2:11": {
+    title: "\"Opposition in All Things\" & 1820s Free-Will Theology",
+    assumed: "A timeless 600 BCE Hebrew philosophical doctrine.",
+    actual: "2 Nephi 2:11–16 ('opposition in all things,' 'free to choose liberty and eternal life') uses systematic 19th-century Arminian vs. Calvinist philosophical vocabulary—completely foreign to pre-exilic Israelite thought.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> While Deuteronomic covenant blessings/curses (Deut 30:15–19) offer a moral choice, abstract metaphysical dualism ('no God, no creation, no existence' without opposition) belongs to 18th/19th-century Enlightenment and Methodist free-will debates."
+    ],
+    tags: ["Arminian vs. Calvinist Debates", "Deut 30:15–19", "2 Nephi 2:11–27"]
+  },
+  "2 Nephi 2:17": {
+    title: "Lucifer as a Fallen Angel in Eden — Post-Exilic & Miltonic Development",
+    assumed: "Ancient Israelites in 600 BCE knew the Eden serpent was a fallen angel named Lucifer.",
+    actual: "In Genesis 3, the serpent is simply 'more subtil than any beast of the field'—never called Satan or a fallen angel. Identifying the Eden serpent as a fallen angel ('Lucifer' / 'devil') developed centuries later in intertestamental Judaism, Revelation 12:9, and Milton's *Paradise Lost* (1667).",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Apologists assume Adam/Lehi had 'restored' knowledge lost from Genesis. Yet no pre-exilic Hebrew text connects 'Lucifer' (Isa 14:12, actually mocking Babylon's king) with Genesis 3's serpent—making 2 Nephi 2:17–18 a textbook post-biblical synthesis."
+    ],
+    tags: ["Genesis 3 vs. Rev 12:9", "Paradise Lost (1667)", "2 Nephi 2:17–18"]
+  },
+  "2 Nephi 3:15": {
+    title: "Prophesying 'Joseph' Son of 'Joseph' — Classic Vaticinium ex Eventu",
+    assumed: "Joseph of Egypt accurately foresaw Joseph Smith Jr. by name 3,500 years in advance.",
+    actual: "2 Nephi 3:15 ('his name shall be called after me; and it shall be after the name of his father') inserts an explicit prophecy of Joseph Smith Jr., son of Joseph Smith Sr., into a speech attributed to Joseph of Egypt—completely absent from Genesis 37–50.",
+    body: [
+      "<strong>JSP Factoid & Rational View:</strong> Dictated in late June 1829, Joseph Smith literally wrote himself into ancient scripture as a 'choice seer' greater than Moses (v. 9–11). In historical-critical scholarship, self-naming prophecies written *during* the subject's lifetime are the clearest signature of *vaticinium ex eventu*."
+    ],
+    tags: ["Vaticinium ex Eventu", "Genesis 37–50", "2 Nephi 3:6–15"]
+  },
+  "2 Nephi 4:17": {
+    title: "\"O Wretched Man That I Am!\" — Verbatim Romans 7:24 in ~570 BCE",
+    assumed: "Nephi's psalm naturally expressed personal guilt in Hebrew.",
+    actual: "2 Nephi 4:17 ('O wretched man that I am! Yea, my heart sorroweth because of my flesh') quotes Paul's famous anguish in Romans 7:24 KJV ('O wretched man that I am! who shall deliver me from the body of this death?') word-for-word ~625 years before Paul wrote Romans.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Even under 'loose translation,' Paul's flesh-vs.-spirit struggle in Romans 7 is distinctively Hellenistic-Jewish/Christian theology—not pre-exilic Psalm vocabulary."
+    ],
+    tags: ["Romans 7:24 (KJV)", "2 Nephi 4:17–25"]
+  },
+  "2 Nephi 5:15": {
+    title: "Abundant Iron, Brass & Steel in 570 BCE Americas",
+    assumed: "Nephi mined and smelted iron, brass, and steel in abundance right after landing.",
+    actual: "Pre-Columbian Mesoamerica and North America had no iron-smelting metallurgy, no zinc-alloy brass, and no steel in 570 BCE (pre-Columbian metalworking was primarily cold-hammered native copper, gold, and silver centuries later).",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Apologists suggest 'iron' and 'steel' were rare meteorite iron or loan-shifted terms for obsidian. Yet 2 Nephi 5:15 lists 'iron, and copper, and brass, and steel, and gold, and silver, and precious ores, which were in great abundance'—leaving zero archaeological trace."
+    ],
+    tags: ["Pre-Columbian Metallurgy", "2 Nephi 5:15–16"]
+  },
+  "2 Nephi 5:21": {
+    title: "The 'Skin of Blackness' Curse & 1820s Racial Theology",
+    assumed: "Modern apologetics often claim 'skin of blackness' was just a spiritual metaphor or animal-skin clothing.",
+    actual: "2 Nephi 5:21 explicitly states God 'caused the cursing to come upon them... a skin of blackness' so they 'might not be enticing unto my people.' Later Book of Mormon verses (Alma 3:6; 3 Nephi 2:15) confirm it was a physical skin-color mark.",
+    body: [
+      "<strong>JSP Factoid & Rational View:</strong> While the modern LDS Church disavowed past racial explanations in 2013, the 1830 text itself cannot be separated from 1820s American Mound Builder mythology, which attributed ancient ruins to a 'white' civilized race wiped out by 'dark, loathsome' peoples."
+    ],
+    tags: ["1820s Mound Builder Myth", "Alma 3:6", "2 Nephi 5:21–24"]
+  },
+  "2 Nephi 6:7": {
+    title: "Jacob Quotes Deutero-Isaiah (Isaiah 49:22–26) ~540 BCE",
+    assumed: "Jacob read Isaiah 49–52 from 600 BCE brass plates.",
+    actual: "2 Nephi 6–8 quotes Isaiah 49:22–26, Isaiah 50, and Isaiah 51–52:2—all part of Deutero-Isaiah (ch. 40–55), composed in Babylon ~540 BCE decades *after* Lehi left Jerusalem, reproduced verbatim from the 1611 KJV.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Notice 2 Nephi 6:7–18 splices Isaiah 49:22–23 into Jacob's sermon with KJV italics intact—the same chronological barrier as 1 Nephi 20–21."
+    ],
+    tags: ["Deutero-Isaiah (~540 BCE)", "2 Nephi 6–8"]
+  },
+  "2 Nephi 7:1": {
+    title: "Isaiah 50 Verbatim From 1611 KJV (Deutero-Isaiah)",
+    assumed: "Ancient Israelite scripture preserved on brass plates.",
+    actual: "2 Nephi 7 reproduces Isaiah 50 (composed during the Babylonian Exile ~540 BCE) word-for-word from the 1611 King James Bible.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Even where the Dead Sea Scrolls (1QIsa-a) or modern Hebrew scholarship correct KJV renderings, 2 Nephi 7 follows the 1611 KJV."
+    ],
+    tags: ["Deutero-Isaiah (~540 BCE)", "Isaiah 50 (KJV)"]
+  },
+  "2 Nephi 8:1": {
+    title: "Isaiah 51–52:2 Verbatim From 1611 KJV (Deutero-Isaiah)",
+    assumed: "Ancient pre-exilic prophecy.",
+    actual: "2 Nephi 8 quotes Isaiah 51:1–52:2 (~540 BCE Babylonian Exile) verbatim in 1611 KJV English—even before Cyrus freed the exiles.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Chapters 6–8 form a continuous Deutero-Isaiah block that mainstream biblical scholarship dates decades after Lehi's 597 BCE departure."
+    ],
+    tags: ["Deutero-Isaiah (~540 BCE)", "Isaiah 51–52 (KJV)"]
+  },
+  "2 Nephi 9:39": {
+    title: "\"To Be Carnally-Minded Is Death\" — Verbatim Romans 8:6 & 1820s Revivalism",
+    assumed: "Jacob preached an ancient Hebrew sermon in ~550 BCE.",
+    actual: "2 Nephi 9 blends 19th-century Methodist atonement theory ('infinite atonement,' v. 7), Revelation 20:10 ('lake of fire and brimstone,' v. 16), and a word-for-word quote of Paul's Romans 8:6 KJV ('to be carnally-minded is death, and to be spiritually-minded is life eternal,' v. 39).",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> 'Carnally-minded' (Greek *phronēma tēs sarkos*) is Paul's signature theological vocabulary in Romans 8—impossible to explain as a coincidence 600 years earlier."
+    ],
+    tags: ["Romans 8:6 (KJV)", "Revelation 20:10", "2 Nephi 9:7–39"]
+  },
+  "2 Nephi 10:3": {
+    title: "An Angel Reveals the Greek Title 'Christ' in ~550 BCE",
+    assumed: "Ancient Israelites used the name 'Christ' before Greek influence.",
+    actual: "Jacob announces an angel told him 'last night' that the Messiah's name would be 'Christ'—a *Greek* translation (*Christos*) of Hebrew *Mashiach*, which didn't enter Jewish usage until centuries after Alexander the Great (332 BCE).",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue Joseph Smith translated the Hebrew word for 'Anointed One' into English as 'Christ.' Yet 2 Nephi 10:3 treats 'Christ' as a *newly revealed proper name* given by an angel 'last night'—and 2 Nephi 25:19 gives 'Jesus Christ' as his explicit name."
+    ],
+    tags: ["Greek: Christos", "2 Nephi 10:3", "2 Nephi 25:19"]
+  },
+  "2 Nephi 10:11": {
+    title: "\"No Kings Upon the Land\" — 1820s American Anti-Monarchy Sentiment",
+    assumed: "A 550 BCE prophecy about America.",
+    actual: "2 Nephi 10:11 promises 'there shall be no kings upon the land'—reflecting 1820s Jacksonian American republicanism, even though **Nephi himself** was just crowned king in 2 Nephi 5:18 and later Nephites were ruled by King Mosiah and King Benjamin!",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Notice the internal tension: Jacob declares 'no kings' on the promised land just five chapters after Nephi became king—because 2 Nephi 10:10–14 is addressing 1820s American Gentile readers."
+    ],
+    tags: ["2 Nephi 5:18 vs. 10:11", "1820s Republicanism"]
+  },
+  "2 Nephi 11:2": {
+    title: "Bridging Into 13 Straight Chapters of KJV Isaiah (2 Nephi 12–24)",
+    assumed: "Nephi copied Isaiah 2–14 because it was central to his people's records.",
+    actual: "In 2 Nephi 11, Nephi introduces 13 consecutive chapters of Isaiah (2 Nephi 12–24 = Isaiah 2–14)—composed in late June 1829 while dictating the final stretch of the Small Plates replacement.",
+    body: [
+      "<strong>JSP Factoid & Rational View:</strong> Critical scholars note that copying 13 chapters of KJV Isaiah (over 300 verses) dramatically padded the word count of the 1829 Small Plates replacement after the 116 lost pages."
+    ],
+    tags: ["Isaiah 2–14 Block", "Mosiah Priority (1829)"]
+  },
+  "2 Nephi 12:16": {
+    title: "2 Nephi 12–24 Copies 1611 KJV Isaiah—Including KJV Translation Artifacts",
+    assumed: "Nephi translated Isaiah directly from 600 BCE brass plates.",
+    actual: "2 Nephi 12–24 reproduces Isaiah 2–14 from the 1611 King James Bible—retaining KJV italic additions and translation choices. In 2 Nephi 12:16 (Isa 2:16), the text keeps BOTH the Greek Septuagint reading ('ships of the sea') AND the KJV reading ('pleasant pictures').",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Apologists cite 2 Nephi 12:16's dual phrasing as evidence of a 'superior' ancient brass-plate text. Yet across all 13 chapters, 2 Nephi preserves unique 1611 KJV errors and italicized filler words (words *not* in the Hebrew text) verbatim."
+    ],
+    tags: ["1611 KJV Italics", "Septuagint vs. Masoretic", "2 Nephi 12–24"]
+  },
+  "2 Nephi 13:1": {
+    title: "Isaiah 3 Copied Verbatim From 1611 KJV",
+    assumed: "Independent ancient translation.",
+    actual: "2 Nephi 13 reproduces Isaiah 3 verbatim from the 1611 King James Version—including obscure Elizabethan terms like 'wimples, and the crisping pins' (v. 22).",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Even where the Dead Sea Scrolls (1QIsa-a) clarify Isaiah 3's Hebrew, 2 Nephi 13 follows the 1611 KJV English."
+    ],
+    tags: ["Isaiah 3 (KJV)", "1QIsa-a Comparison"]
+  },
+  "2 Nephi 14:1": {
+    title: "Isaiah 4 Copied Verbatim From 1611 KJV",
+    assumed: "Independent ancient translation.",
+    actual: "2 Nephi 14 reproduces Isaiah 4 word-for-word from the 1611 KJV.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Part of the continuous 13-chapter Isaiah 2–14 KJV block."
+    ],
+    tags: ["Isaiah 4 (KJV)", "2 Nephi 12–24"]
+  },
+  "2 Nephi 15:1": {
+    title: "Isaiah 5 (Song of the Vineyard) Verbatim From 1611 KJV",
+    assumed: "Independent ancient translation.",
+    actual: "2 Nephi 15 reproduces Isaiah 5 verbatim from the 1611 KJV.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Compare with Jacob 5's olive-tree allegory, which expands Isaiah 5 + Romans 11."
+    ],
+    tags: ["Isaiah 5 (KJV)", "Jacob 5"]
+  },
+  "2 Nephi 16:1": {
+    title: "Isaiah 6 (Throne Vision) Verbatim From 1611 KJV",
+    assumed: "Independent ancient translation.",
+    actual: "2 Nephi 16 reproduces Isaiah 6 verbatim from the 1611 KJV—notice how Lehi's throne vision in 1 Nephi 1:8–14 already borrowed directly from this chapter.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Reading 2 Nephi 16 alongside 1 Nephi 1 highlights how heavily the 1829 Small Plates draw on KJV Isaiah 6."
+    ],
+    tags: ["Isaiah 6 (KJV)", "1 Nephi 1:8"]
+  },
+  "2 Nephi 17:14": {
+    title: "Isaiah 7:14 — Hebrew 'Young Woman' (Almah) vs. Greek 'Virgin' (Parthenos)",
+    assumed: "Isaiah 7:14 was originally a direct prophecy of Mary's virgin birth.",
+    actual: "In 735 BCE Hebrew, Isaiah 7:14 uses *almah* ('young woman of marriageable age'), referring to a child born during King Ahaz's Syro-Ephraimite crisis (v. 15–16). It only became 'virgin' centuries later in the Greek Septuagint (*parthenos*) and Matthew 1:23.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Because 2 Nephi 17:14 copies 1611 KJV 'virgin,' it reads Matthew's later Christian interpretation back into 600 BCE brass plates."
+    ],
+    tags: ["Hebrew: עַלְמָה (almah)", "Septuagint: parthenos", "Isaiah 7:14"]
+  },
+  "2 Nephi 18:1": {
+    title: "Isaiah 8 Copied Verbatim From 1611 KJV",
+    assumed: "Independent ancient translation.",
+    actual: "2 Nephi 18 reproduces Isaiah 8 verbatim from the 1611 KJV.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Retains KJV italic words added by 17th-century English translators."
+    ],
+    tags: ["Isaiah 8 (KJV)", "2 Nephi 12–24"]
+  },
+  "2 Nephi 19:1": {
+    title: "Isaiah 9 Copied Verbatim From 1611 KJV",
+    assumed: "Independent ancient translation.",
+    actual: "2 Nephi 19 reproduces Isaiah 9 verbatim from the 1611 KJV.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Even famous KJV renderings like 'Wonderful, Counsellor, The mighty God' (v. 6) appear verbatim."
+    ],
+    tags: ["Isaiah 9 (KJV)", "2 Nephi 12–24"]
+  },
+  "2 Nephi 20:1": {
+    title: "Isaiah 10 Copied Verbatim From 1611 KJV",
+    assumed: "Independent ancient translation.",
+    actual: "2 Nephi 20 reproduces Isaiah 10 verbatim from the 1611 KJV.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Retains 1611 KJV punctuation and phrasing."
+    ],
+    tags: ["Isaiah 10 (KJV)", "2 Nephi 12–24"]
+  },
+  "2 Nephi 21:1": {
+    title: "Isaiah 11 Copied Verbatim From 1611 KJV",
+    assumed: "Independent ancient translation.",
+    actual: "2 Nephi 21 reproduces Isaiah 11 verbatim from the 1611 KJV.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Notice 2 Nephi 30:12–15 later quotes Isaiah 11 again verbatim."
+    ],
+    tags: ["Isaiah 11 (KJV)", "2 Nephi 30:12"]
+  },
+  "2 Nephi 22:1": {
+    title: "Isaiah 12 Copied Verbatim From 1611 KJV",
+    assumed: "Independent ancient translation.",
+    actual: "2 Nephi 22 reproduces Isaiah 12 (6 verses) verbatim from the 1611 KJV.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Identical to the 1611 King James Bible."
+    ],
+    tags: ["Isaiah 12 (KJV)", "2 Nephi 12–24"]
+  },
+  "2 Nephi 23:1": {
+    title: "Isaiah 13 (Babylon Oracle) Verbatim From 1611 KJV",
+    assumed: "Independent ancient translation.",
+    actual: "2 Nephi 23 reproduces Isaiah 13—the classic apocalyptic oracle against Babylon ('stars... sun darkened,' v. 10, which Jesus later echoed in Mark 13:24!)—verbatim from the 1611 KJV.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Notice how Isaiah 13:10's 'sun darkened' was originally poetic imagery for Babylon's fall in 539 BCE, not literal end-times astronomy."
+    ],
+    tags: ["Isaiah 13:10", "Mark 13:24 Echo"]
+  },
+  "2 Nephi 24:12": {
+    title: "\"O Lucifer, Son of the Morning!\" — A Latin Vulgate Mistranslation About Babylon's King",
+    assumed: "Isaiah 14:12 is about the fall of Satan ('Lucifer').",
+    actual: "In Hebrew, Isaiah 14:12 reads *helel ben shachar* ('shining one / morning star / Venus'), part of a political taunt against the **King of Babylon** (v. 4). Jerome's 4th-century Latin Vulgate translated 'morning star' as *lucifer* ('light-bearer'), and the 1611 KJV capitalized it as 'Lucifer.'",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> A 600 BCE brass-plate text could not contain a 4th-century CE Latin Vulgate proper noun ('Lucifer') capitalized by 1611 English translators."
+    ],
+    tags: ["Latin Vulgate: Lucifer", "Isaiah 14:4–12", "1611 KJV"]
+  },
+  "2 Nephi 25:19": {
+    title: "Explicitly Naming 'Jesus Christ' in ~550 BCE",
+    assumed: "Pre-Christian prophets knew the exact name 'Jesus Christ.'",
+    actual: "2 Nephi 25:19 declares 'his name shall be Jesus Christ, the Son of God.' 'Jesus' (*Iēsous*) is the Greek transliteration of Hebrew *Yeshua*, and 'Christ' (*Christos*) is Greek for *Mashiach*—a bilingual Greek hybrid name unknown in 550 BCE Judah.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Invoking 'loose translation' fails here because the verse explicitly claims the *name itself* ('his name shall be Jesus Christ') was revealed to Nephi."
+    ],
+    tags: ["Greek Hybrid: Jesus Christ", "2 Nephi 25:19"]
+  },
+  "2 Nephi 26:33": {
+    title: "\"Black and White, Bond and Free\" — Galatians 3:28 + 1820s Equality",
+    assumed: "A universal 550 BCE statement.",
+    actual: "2 Nephi 26:33 ('black and white, bond and free, male and female') echoes Paul's Galatians 3:28 ('neither bond nor free, there is neither male nor female') while adding 'black and white' from 1820s American slavery/abolition debates—contradicting 2 Nephi 5:21's divine skin-color curse.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Notice the tension inside the same book: 2 Nephi 5:21 institutes a 'skin of blackness' curse, while 2 Nephi 26:33 echoes 1820s universalist equality."
+    ],
+    tags: ["Galatians 3:28", "2 Nephi 5:21 Tension", "2 Nephi 26:33"]
+  },
+  "2 Nephi 27:15": {
+    title: "Reenacting Martin Harris & Charles Anthon (1828) Inside Isaiah 29",
+    assumed: "Isaiah 29:11–12 predicted Martin Harris taking characters to Professor Charles Anthon.",
+    actual: "2 Nephi 27:12–20 rewrites Isaiah 29:11–12 to insert the Three Witnesses (v. 12) and Martin Harris's 1828 visit to Columbia professor Charles Anthon ('I cannot read a sealed book,' v. 15–18)—written in June 1829 *after* the event occurred.",
+    body: [
+      "<strong>JSP Factoid & Rational View:</strong> In Isaiah 29, 'the vision of all is become unto you as the words of a book that is sealed' was Isaiah's metaphor for 8th-century BCE spiritual blindness in Jerusalem—not a 19th-century New York professor inspecting 'reformed Egyptian' characters."
+    ],
+    tags: ["Charles Anthon (1828)", "Isaiah 29:11–12", "2 Nephi 27:12–20"]
+  },
+  "2 Nephi 28:8": {
+    title: "1820s Anti-Universalist & Camp-Meeting Polemics",
+    assumed: "A 550 BCE prophecy about distant churches.",
+    actual: "2 Nephi 28:8–22 attacks 'Eat, drink, and be merry' (1 Cor 15:32 / Luke 12:19) and 'there is no hell' (v. 22)—directly targeting 1820s New York Universalists, Methodists, and rival denominations ('built up to get gain').",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Pre-exilic Israelite religion had no doctrine of eternal hellfire (the dead went to *Sheol*)—so 'there is no hell' was an 1820s Protestant theological debate, not a 550 BCE Nephite heresy."
+    ],
+    tags: ["1820s Universalism", "1 Cor 15:32", "2 Nephi 28:8–22"]
+  },
+  "2 Nephi 29:3": {
+    title: "\"A Bible! A Bible! We Have Got a Bible\" — Answering 1829 Palmyra Critics",
+    assumed: "Nephi foresaw modern Christians rejecting the Book of Mormon.",
+    actual: "2 Nephi 29:3–10 directly answers the #1 objection Joseph Smith heard in Palmyra in 1828–1829 ('We have got a Bible, and there cannot be any more Bible').",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Notice the word 'Bible' (from Greek *ta biblia*, 'the books')—a post-biblical term that didn't exist in 550 BCE."
+    ],
+    tags: ["1829 Palmyra Objections", "Greek: ta biblia", "2 Nephi 29:3–10"]
+  },
+  "2 Nephi 30:6": {
+    title: "1830 'White and Delightsome' → 1840 'Pure' → 1920 'White' → 1981 'Pure'",
+    assumed: "2 Nephi 30:6 always meant 'pure and delightsome.'",
+    actual: "The 1830 first edition read 'they shall be a **white** and a delightsome people' (matching 2 Nephi 5:21's skin-color curse). Joseph Smith changed it to 'pure' in 1840, later LDS editions reverted it to 'white' in 1920, and the Church changed it back to 'pure' in 1981.",
+    body: [
+      "<strong>JSP Factoid & Rational View:</strong> This documented textual edit proves the 1830 Book of Mormon originally taught literal skin-color whitening upon conversion—before modern racial sensibilities prompted the 1981 change."
+    ],
+    tags: ["1830 vs. 1981 Edition", "2 Nephi 5:21", "2 Nephi 30:6"]
+  },
+  "2 Nephi 31:13": {
+    title: "Christian Baptism & 'Strait and Narrow Path' (Matthew 7:14) in 550 BCE",
+    assumed: "Ancient Israelites practiced Christian baptism in the name of the Son.",
+    actual: "2 Nephi 31:7–20 teaches Christian baptism 'in the name of my Beloved Son,' 'baptism of fire and of the Holy Ghost' (Matt 3:11), and 'strait and narrow path' (Matt 7:14)—centuries before John the Baptist or Christian baptism existed.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> In 550 BCE Judah, ritual washings (*mikveh*) were for Levitical purity, not one-time Christian initiation into Jesus' name."
+    ],
+    tags: ["Matthew 3:11 & 7:14", "2 Nephi 31:7–20"]
+  },
+  "2 Nephi 32:3": {
+    title: "\"Speak With the Tongue of Angels\" — Verbatim 1 Corinthians 13:1",
+    assumed: "An ancient Nephite phrase.",
+    actual: "2 Nephi 32:2–3 ('speak with the tongue of angels') quotes Paul's famous phrasing in 1 Corinthians 13:1 KJV ('Though I speak with the tongues of men and of angels') ~600 years early.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Paired with 2 Nephi 4:17 (Rom 7:24) and 9:39 (Rom 8:6), Nephi and Jacob repeatedly speak in Paul's 1st-century Greek-letter idioms."
+    ],
+    tags: ["1 Corinthians 13:1 (KJV)", "2 Nephi 32:2–3"]
+  },
+  "2 Nephi 33:14": {
+    title: "\"Pleasing Bar of the Great Jehovah\" — Closing 2 Nephi With KJV & Jacob 6:13",
+    assumed: "Nephi's independent 550 BCE farewell.",
+    actual: "2 Nephi 33:14–15 closes with 'the pleasing bar of the great Jehovah'—echoing Jacob 6:13 (which was dictated *earlier* in 1829 on the Small Plates!) and using 'Jehovah,' an early-modern European hybrid misreading of the Hebrew Tetragrammaton (YHWH).",
+    body: [
+      "<strong>JSP Factoid & Rational View:</strong> 'Jehovah' was coined by medieval/Renaissance Christian scholars combining YHWH's consonants with *Adonai*'s vowels—a pronunciation never used in 550 BCE Israel."
+    ],
+    tags: ["Tetragrammaton (YHWH)", "Jacob 6:13", "2 Nephi 33:14–15"]
+  },
+
   // OTHER KEY CHAPTERS LINKED FROM "OFTEN MISREAD"
   "Genesis 1:6": {
     title: "The 'Firmament' (Raqia) & Ancient Near Eastern 3-Tier Cosmology",
@@ -850,7 +1185,40 @@ const CHAPTER_BANNERS = {
   "1 Nephi 22": {
     title: "1 Nephi 22: Quoting Malachi (~450 BCE) & Peter's Acts 3 Paraphrase",
     summary: "Closing 1 Nephi with verbatim KJV quotes of Malachi 4:1–2 and Acts 3:22–23."
-  }
+  },
+  "2 Nephi 1": { title: "2 Nephi 1: Empty-Continent Claim & Shakespeare's Hamlet", summary: "2 Nephi 1:8 contradicts Limited Geography; 1:14 echoes Hamlet 3.1." },
+  "2 Nephi 2": { title: "2 Nephi 2: 1820s Free-Will Theology & Fallen Angel in Eden", summary: "Arminian/Calvinist 'opposition in all things' and post-biblical Lucifer theology." },
+  "2 Nephi 3": { title: "2 Nephi 3: Joseph Smith Prophesying Himself (Vaticinium ex Eventu)", summary: "Joseph of Egypt naming 'Joseph' son of 'Joseph' in 2 Nephi 3:15." },
+  "2 Nephi 4": { title: "2 Nephi 4: Nephi's Psalm Quoting Romans 7:24 Verbatim", summary: "'O wretched man that I am!' (~570 BCE vs. Paul ~57 CE)." },
+  "2 Nephi 5": { title: "2 Nephi 5: Pre-Columbian Steel, Solomon's Temple & Skin Curse", summary: "570 BCE metallurgy anachronisms and 2 Nephi 5:21's racial curse." },
+  "2 Nephi 6": { title: "2 Nephi 6: Jacob Quoting Deutero-Isaiah (Isaiah 49)", summary: "Exilic ~540 BCE Isaiah quoted verbatim from the 1611 KJV." },
+  "2 Nephi 7": { title: "2 Nephi 7: Deutero-Isaiah (Isaiah 50) Verbatim KJV", summary: "Babylonian-exile Isaiah (~540 BCE) in 1611 King James English." },
+  "2 Nephi 8": { title: "2 Nephi 8: Deutero-Isaiah (Isaiah 51–52) Verbatim KJV", summary: "Continuous exilic Isaiah block with KJV translation artifacts." },
+  "2 Nephi 9": { title: "2 Nephi 9: 'Infinite Atonement' & Verbatim Romans 8:6", summary: "19th-century atonement theology and Paul's 'carnally-minded is death.'" },
+  "2 Nephi 10": { title: "2 Nephi 10: Greek Title 'Christ' & 'No Kings' Contradiction", summary: "Greek 'Christos' in 550 BCE and 'no kings' right after Nephi became king." },
+  "2 Nephi 11": { title: "2 Nephi 11: Introducing the 13-Chapter KJV Isaiah Block", summary: "Bridging into Isaiah 2–14 during the June 1829 Small Plates dictation." },
+  "2 Nephi 12": { title: "2 Nephi 12: 1611 KJV Isaiah 2 & Translation Artifacts", summary: "Retains KJV italics and combines Septuagint + KJV in 12:16." },
+  "2 Nephi 13": { title: "2 Nephi 13: Isaiah 3 Verbatim From 1611 KJV", summary: "Follows 1611 KJV phrasing over Dead Sea Scrolls (1QIsa-a) variants." },
+  "2 Nephi 14": { title: "2 Nephi 14: Isaiah 4 Verbatim From 1611 KJV", summary: "Part of the continuous 13-chapter Isaiah 2–14 KJV block." },
+  "2 Nephi 15": { title: "2 Nephi 15: Isaiah 5 (Vineyard) Verbatim From 1611 KJV", summary: "1611 KJV Song of the Vineyard." },
+  "2 Nephi 16": { title: "2 Nephi 16: Isaiah 6 (Throne Vision) Verbatim KJV", summary: "Source of Lehi's throne vision in 1 Nephi 1." },
+  "2 Nephi 17": { title: "2 Nephi 17: Isaiah 7:14 ('Young Woman' vs. Greek 'Virgin')", summary: "Reads Matthew's Septuagint 'virgin' back into 600 BCE Hebrew almah." },
+  "2 Nephi 18": { title: "2 Nephi 18: Isaiah 8 Verbatim From 1611 KJV", summary: "Retains 1611 KJV italic additions." },
+  "2 Nephi 19": { title: "2 Nephi 19: Isaiah 9 Verbatim From 1611 KJV", summary: "Follows 1611 KJV wording verbatim." },
+  "2 Nephi 20": { title: "2 Nephi 20: Isaiah 10 Verbatim From 1611 KJV", summary: "Follows 1611 KJV wording verbatim." },
+  "2 Nephi 21": { title: "2 Nephi 21: Isaiah 11 Verbatim From 1611 KJV", summary: "Quoted again later in 2 Nephi 30:12–15." },
+  "2 Nephi 22": { title: "2 Nephi 22: Isaiah 12 Verbatim From 1611 KJV", summary: "6-verse KJV Isaiah hymn." },
+  "2 Nephi 23": { title: "2 Nephi 23: Isaiah 13 (Babylon Oracle) Verbatim KJV", summary: "Poetic 'sun darkened' idiom for Babylon's 539 BCE fall." },
+  "2 Nephi 24": { title: "2 Nephi 24: 'Lucifer' — Latin Vulgate Mistranslation in 600 BCE", summary: "4th-c. Latin 'lucifer' for Babylon's king capitalized via 1611 KJV." },
+  "2 Nephi 25": { title: "2 Nephi 25: Explicitly Naming 'Jesus Christ' in 550 BCE", summary: "Hebrew-Greek hybrid name 'Jesus Christ' centuries before Greek Judea." },
+  "2 Nephi 26": { title: "2 Nephi 26: Galatians 3:28 & 'Black and White' Equality", summary: "1820s equality phrasing clashing with 2 Nephi 5:21's skin curse." },
+  "2 Nephi 27": { title: "2 Nephi 27: Martin Harris & Charles Anthon (1828) in Isaiah 29", summary: "Reenacts the 1828 Anthon episode as prophecy in June 1829." },
+  "2 Nephi 28": { title: "2 Nephi 28: 1820s Anti-Universalist & Camp-Meeting Polemics", summary: "'There is no hell' (1820s Universalism) and 1 Cor 15:32." },
+  "2 Nephi 29": { title: "2 Nephi 29: Answering 1829 Palmyra 'A Bible!' Critics", summary: "Addresses 1829 New York objections using post-biblical term 'Bible.'" },
+  "2 Nephi 30": { title: "2 Nephi 30: 1830 'White and Delightsome' → 1981 'Pure'", summary: "Documented textual edit from 1830 'white' to 1981 'pure.'" },
+  "2 Nephi 31": { title: "2 Nephi 31: Christian Baptism & Matthew 7:14 in 550 BCE", summary: "New Testament baptismal theology centuries before John the Baptist." },
+  "2 Nephi 32": { title: "2 Nephi 32: 'Tongue of Angels' (Verbatim 1 Cor 13:1)", summary: "Paul's 1st-century Greek idiom spoken in 550 BCE." },
+  "2 Nephi 33": { title: "2 Nephi 33: 'Great Jehovah' & Closing 2 Nephi", summary: "Medieval/Renaissance hybrid 'Jehovah' and Jacob 6:13 echo." }
 };
 
 const MISREAD_PASSAGES = [
@@ -1231,6 +1599,12 @@ function renderCurrentChapter(scrollToSelected = false) {
 
   // Book of Mormon Framework visibility
   bomFramework.hidden = currentVolume !== "bom";
+  const syn1 = document.getElementById("nephi1-synopsis");
+  const syn2 = document.getElementById("nephi2-synopsis");
+  if (syn1 && syn2) {
+    syn2.hidden = currentBook !== "2 Nephi";
+    syn1.hidden = currentBook === "2 Nephi";
+  }
 
   // Default selected verse: explicit verse -> first analyzed verse -> verse 1
   if (!selectedVerse || !chObj.verses.some((v) => v.verse === selectedVerse)) {
