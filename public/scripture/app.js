@@ -1013,6 +1013,107 @@ const VERSE_ANALYSES = {
     tags: ["Tetragrammaton (YHWH)", "Jacob 6:13", "2 Nephi 33:14–15"]
   },
 
+  // JACOB 1–7, ENOS, JAROM, OMNI, WORDS OF MORMON (COMPLETING SMALL PLATES)
+  "Jacob 1:11": {
+    title: "Dynastic 'Second Nephi, Third Nephi' Kings vs. 2 Nephi 10:11 ('No Kings')",
+    assumed: "Nephites naturally named kings after Nephi.",
+    actual: "Jacob 1:11 institutes a hereditary Nephite monarchy ('Second Nephi, Third Nephi')—directly contradicting Jacob's own sermon five chapters earlier in 2 Nephi 10:11 ('there shall be no kings upon the land'), and consecrating Jacob and Joseph as priests despite being from Manasseh (Alma 10:3), not Levi.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue 2 Nephi 10:11 only meant *Gentile* kings in the modern US. Yet 2 Nephi 10:10–14 explicitly refers to 'this land' broadly—and the shift between 2 Nephi 10 (1820s American anti-monarchy) and Jacob 1 (Israelite-style kings) reflects shifting 1829 narrative framing."
+    ],
+    tags: ["2 Nephi 10:11 vs. Jacob 1:11", "Alma 10:3 (Manasseh)"]
+  },
+  "Jacob 2:24": {
+    title: "Condemning David & Solomon's Polygamy — Direct Contradiction With D&C 132",
+    assumed: "Jacob 2:30 leaves an open door for Joseph Smith's later polygamy revelation (D&C 132).",
+    actual: "Jacob 2:24 explicitly declares David and Solomon's many wives and concubines 'abominable before me, saith the Lord,' and v. 27 commands 'there shall not any man among you have save it be one wife; and concubines he shall have none.' Yet D&C 132:38–39 (1843) states God *gave* David and Solomon their wives and concubines and they did *not* sin (except Uriah).",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Apologists cite Jacob 2:30 ('if I will... raise up seed unto me, I will command my people'). That fails on two counts: (1) Jacob 2:24–27 calls David and Solomon's polygamy an *uncommanded abomination*, which D&C 132:39 flatly reverses; (2) in 1829, Joseph Smith condemned polygamy alongside 1820s Protestant norms, before adopting plural marriage in Nauvoo (1841–1843)."
+    ],
+    tags: ["Jacob 2:24–30 vs. D&C 132", "1829 vs. 1843 Theology"]
+  },
+  "Jacob 3:5": {
+    title: "\"Their Skins Will Be Whiter Than Yours\" — Confirms Literal Skin-Color Curse",
+    assumed: "Book of Mormon 'dark skin' verses were merely metaphorical.",
+    actual: "Jacob 3:5–9 warns Nephites that unless they repent, the Lamanites' 'skins will be whiter than yours' (v. 8) and commands 'revile no more against them because of the darkness of their skins' (v. 9)—proving 2 Nephi 5:21 was understood literally as physical skin pigmentation.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Attempts to read 'skin' as 'animal-skin garments' fail completely in Jacob 3:8–9 ('darkness of their skins... filthiness came because of their fathers'), which uses 'skin' in the exact 1820s racial sense."
+    ],
+    tags: ["2 Nephi 5:21", "Jacob 3:5–9", "1820s Racial Theology"]
+  },
+  "Jacob 4:4": {
+    title: "Explaining Away Why 600 BCE Jerusalem Jews Never Knew 'Christ'",
+    assumed: "Ancient Israelites kept the Law of Moses while openly worshipping Christ.",
+    actual: "Jacob 4:4–5 claims Nephites 'knew of Christ... hundreds of years before his coming,' while v. 14 ('looking beyond the mark') explains why historical Jews in Jerusalem didn't recognize Jesus.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> In historical 6th-century BCE Judaism, there is zero evidence of 'keeping the law of Moses' while teaching Christian baptism, the Trinity/Godhead, or the name 'Christ'—a retrojection of 19th-century Christian supersessionism."
+    ],
+    tags: ["Jacob 4:4–14", "Christian Supersessionism"]
+  },
+  "Jacob 5:1": {
+    title: "Zenos's 77-Verse Olive Tree Allegory: Unattested Prophet + Romans 11",
+    assumed: "Zenos was an ancient Old Testament prophet whose olive allegory was on the brass plates.",
+    actual: "Zenos appears nowhere in the Hebrew Bible, Dead Sea Scrolls, Septuagint, or Apocrypha. Meanwhile, Jacob 5 (77 verses) systematically expands Paul's Romans 11:17–24 allegory (grafting 'wild' Gentile branches into the 'tame' Israelite olive tree) combined with Isaiah 5.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Notice Jacob 5:1 assumes the Nephite congregation had 'read the words of Zenos'—requiring widespread literacy in 'reformed Egyptian' brass plates—while repeating Paul's distinctively 1st-century CE Gentile-grafting theology."
+    ],
+    tags: ["Romans 11:17–24", "Isaiah 5", "Unattested Prophet Zenos"]
+  },
+  "Jacob 6:13": {
+    title: "\"Pleasing Bar of the Great Jehovah\" — Oral Dictation Signature",
+    assumed: "An ancient Nephite courtroom idiom.",
+    actual: "Jacob 6:13 ('meet you before the pleasing bar of the great Jehovah, the Eternal Judge') uses the exact closing formula later echoed in 2 Nephi 33:14 and Moroni 10:34—alongside the Renaissance hybrid name 'Jehovah.'",
+    body: [
+      "<strong>JSP Factoid & Rational View:</strong> In Royal Skousen's Original Manuscript analysis, repeated formulaic closings across supposedly different authors separated by 1,000 years (Jacob, Nephi, Moroni) are a classic signature of a single 1829 oral dictator."
+    ],
+    tags: ["2 Nephi 33:14", "Moroni 10:34", "Oral Dictation Signature"]
+  },
+  "Jacob 7:27": {
+    title: "Sherem the 1820s Skeptic & Closing With French 'Adieu'",
+    assumed: "Sherem was a typical 500 BCE Jewish legalist, and 'adieu' is just a translation choice.",
+    actual: "Three tensions in Jacob 7: (1) Sherem argues 'no man knoweth of things to come' (v. 7)—sounding like an 1820s Deist/skeptic rather than an ancient Jew; (2) Sherem speaks 'perfect knowledge of the language of the people' (v. 4), implying outside populations despite 2 Nephi 1:8; (3) Jacob ends with the French word 'adieu' (v. 27).",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Apologists note 'adieu' was common in 1820s English ('to God'). Even granting 'loose translation,' it proves the English text reflects 1829 American diction rather than a tight letter-for-letter seer-stone readout."
+    ],
+    tags: ["French 'Adieu'", "1820s Deism", "Jacob 7:4–27"]
+  },
+  "Enos 1:4": {
+    title: "Enos's Frontier Revivalist Conversion & 420 BCE Livestock",
+    assumed: "A 5th-century BCE Israelite hunting prayer.",
+    actual: "Enos 1:2–8 ('wrestling... my soul hungered... thy sins are forgiven thee') mirrors an 1820s Second Great Awakening camp-meeting conversion, while Enos 1:20–21 claims Nephites raised 'all manner of grain... cattle of every kind, and goats, and wild goats, and also many horses' in ~420 BCE Americas.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Repeating the 1 Nephi 18:25 horse/cattle anachronism alongside 19th-century evangelical conversion language ('thy faith hath made thee whole,' Luke 17:19) anchors Enos firmly in 1829 New York."
+    ],
+    tags: ["Second Great Awakening", "Luke 17:19", "Enos 1:2–21"]
+  },
+  "Jarom 1:8": {
+    title: "Abundant Iron, Brass, Steel & 'Machinery' in 400 BCE Americas",
+    assumed: "Nephites had advanced metalworking and machinery by 400 BCE.",
+    actual: "Jarom 1:8 claims Nephites were 'exceedingly rich... in fine workmanship of wood, in buildings, and in machinery, and also in iron and copper, and brass and steel' in ~400–361 BCE—when pre-Columbian Americas had zero iron smelting, brass, steel, or mechanical machinery.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> 'Machinery' + 'iron, brass, steel' in 400 BCE Americas has zero archaeological support; 'loan-shifting' cannot turn 'machinery' and 'steel' into stone tools."
+    ],
+    tags: ["Pre-Columbian Metallurgy", "Jarom 1:8"]
+  },
+  "Omni 1:14": {
+    title: "230 Years Compressed Into 30 Verses + Mulekites & Coriantumr",
+    assumed: "Five generations of Nephite scribes simply wrote very brief entries.",
+    actual: "Omni rushes through 230+ years (~361–130 BCE) across five scribes in 30 verses to catch up to Mosiah 1 (already dictated in April 1829!). It also introduces the 'Mulekites' (contradicting 2 Nephi 1:8's empty continent) and a stone engraved by Coriantumr (previewing Ether, dictated earlier in 1829).",
+    body: [
+      "<strong>JSP Factoid & Rational View:</strong> Omni 1:17 claims Mulekites' language 'had become corrupted' because they lacked brass plates—yet King Mosiah miraculously translates Coriantumr's unknown Jaredite stone 'by the gift and power of God' (v. 20), echoing Joseph Smith's own 1829 seer-stone phrasing."
+    ],
+    tags: ["Mosiah Priority (1829)", "2 Nephi 1:8 Tension", "Omni 1:14–22"]
+  },
+  "Words of Mormon 1:7": {
+    title: "The Literal 1829 Stitch Connecting Omni to Mosiah 1",
+    assumed: "Mormon inserted this ~385 CE bridge before delivering the plates.",
+    actual: "Dictated last of all (~July 1, 1829), Words of Mormon 1:3–7 repeats 1 Nephi 9:5's 'wise purpose' explanation for the Small Plates (solving the 116 lost pages) and abruptly summarizes King Benjamin's wars (v. 12–18) so the story flows into Mosiah 1:1 ('And now there was no more contention...').",
+    body: [
+      "<strong>JSP Factoid & Rational View:</strong> Notice how Mosiah 1:1 begins mid-sentence with 'And now there was no more contention'—because the original Mosiah chapters 1–2 were lost or merged when Joseph resumed in April 1829, and Words of Mormon 1:12–18 was stitched in at the end of June 1829 to smooth the seam."
+    ],
+    tags: ["Mosiah Priority (1829)", "116 Lost Pages", "Words of Mormon 1:3–18"]
+  },
+
   // OTHER KEY CHAPTERS LINKED FROM "OFTEN MISREAD"
   "Genesis 1:6": {
     title: "The 'Firmament' (Raqia) & Ancient Near Eastern 3-Tier Cosmology",
@@ -1218,7 +1319,18 @@ const CHAPTER_BANNERS = {
   "2 Nephi 30": { title: "2 Nephi 30: 1830 'White and Delightsome' → 1981 'Pure'", summary: "Documented textual edit from 1830 'white' to 1981 'pure.'" },
   "2 Nephi 31": { title: "2 Nephi 31: Christian Baptism & Matthew 7:14 in 550 BCE", summary: "New Testament baptismal theology centuries before John the Baptist." },
   "2 Nephi 32": { title: "2 Nephi 32: 'Tongue of Angels' (Verbatim 1 Cor 13:1)", summary: "Paul's 1st-century Greek idiom spoken in 550 BCE." },
-  "2 Nephi 33": { title: "2 Nephi 33: 'Great Jehovah' & Closing 2 Nephi", summary: "Medieval/Renaissance hybrid 'Jehovah' and Jacob 6:13 echo." }
+  "2 Nephi 33": { title: "2 Nephi 33: 'Great Jehovah' & Closing 2 Nephi", summary: "Medieval/Renaissance hybrid 'Jehovah' and Jacob 6:13 echo." },
+  "Jacob 1": { title: "Jacob 1: Dynastic Kings vs. 2 Nephi 10:11 ('No Kings')", summary: "Hereditary 'Second/Third Nephi' kings and non-Levitical priests." },
+  "Jacob 2": { title: "Jacob 2: Condemning David & Solomon's Polygamy vs. D&C 132", summary: "Jacob 2:24–27 calls polygamy abominable; D&C 132:38–39 says God gave it." },
+  "Jacob 3": { title: "Jacob 3: 'Skins Will Be Whiter Than Yours'", summary: "Confirms physical skin pigmentation in 2 Nephi 5:21's curse." },
+  "Jacob 4": { title: "Jacob 4: Pre-Christian Christology & 'Looking Beyond the Mark'", summary: "Retrojecting Christian supersessionism into 500 BCE Judaism." },
+  "Jacob 5": { title: "Jacob 5: Zenos's 77-Verse Olive Allegory & Romans 11", summary: "Unattested prophet Zenos expanding Paul's wild/tame olive grafting." },
+  "Jacob 6": { title: "Jacob 6: 'Pleasing Bar of the Great Jehovah' Signature", summary: "Identical closing formula across Jacob, 2 Nephi 33, and Moroni 10." },
+  "Jacob 7": { title: "Jacob 7: Sherem the 1820s Skeptic & French 'Adieu'", summary: "1820s Deist arguments, outside populations, and French 'adieu' in 500 BCE." },
+  "Enos 1": { title: "Enos 1: Frontier Revival Conversion & 420 BCE Livestock", summary: "Second Great Awakening conversion + Old World horses and cattle." },
+  "Jarom 1": { title: "Jarom 1: Iron, Brass, Steel & 'Machinery' in 400 BCE Americas", summary: "Zero pre-Columbian archaeological trace of iron/steel or machinery." },
+  "Omni 1": { title: "Omni 1: 230 Years in 30 Verses + Mulekites & Coriantumr", summary: "Rushed June 1829 catch-up to Mosiah 1 + contradicting empty continent." },
+  "Words of Mormon 1": { title: "Words of Mormon 1: The July 1829 Stitch Into Mosiah 1", summary: "Repeating 'wise purpose' (1 Ne 9:5) to bridge the 116 lost pages." }
 };
 
 const MISREAD_PASSAGES = [
@@ -1601,9 +1713,12 @@ function renderCurrentChapter(scrollToSelected = false) {
   bomFramework.hidden = currentVolume !== "bom";
   const syn1 = document.getElementById("nephi1-synopsis");
   const syn2 = document.getElementById("nephi2-synopsis");
-  if (syn1 && syn2) {
+  const synSp = document.getElementById("smallplates-synopsis");
+  if (syn1 && syn2 && synSp) {
+    const isSmall = ["Jacob", "Enos", "Jarom", "Omni", "Words of Mormon"].includes(currentBook);
     syn2.hidden = currentBook !== "2 Nephi";
-    syn1.hidden = currentBook === "2 Nephi";
+    synSp.hidden = !isSmall;
+    syn1.hidden = currentBook === "2 Nephi" || isSmall;
   }
 
   // Default selected verse: explicit verse -> first analyzed verse -> verse 1
