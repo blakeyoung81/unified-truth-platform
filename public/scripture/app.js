@@ -588,14 +588,14 @@ const VERSE_ANALYSES = {
 
   // 1 NEPHI 17
   "1 Nephi 17:8": {
-    title: "Building a Transoceanic Ship From Ore in the Omani Desert",
-    assumed: "With God's help, Nephi mined ore, smelted iron tools, felled timber, and built an ocean-crossing ship in Bountiful.",
-    actual: "Even at Khor Kharfot / Wadi Sayq (Oman), building an ocean-going wooden vessel capable of crossing the Indian and Pacific Oceans (~15,000+ miles) with ~20–30 people, livestock, and provisions requires: seasoned timber, drydock/slipway, caulking pitch/tar, rope/rigging, woven sails, iron nails/fittings, and experienced shipwrights—all built by a handful of landlocked Judeans with zero maritime background.",
+    title: "Building a Transoceanic Ship From Ore & Animal Skins in the Omani Desert",
+    assumed: "With God's help, Nephi mined ore, made bellows from animal skins, smelted iron tools, felled timber, and built an ocean-crossing ship in Bountiful.",
+    actual: "Even at Khor Kharfot / Wadi Sayq (Oman), building an ocean-going ~15,000+ mile ship from raw nature requires solving four brutal materials-science bottlenecks: (1) Animal-skin bellows physics (1 Nephi 17:11): raw untanned hide shrinks, stiffens, cracks, and rots—functional forge bellows require weeks of vegetable tanning in bark tannins, tallow/beeswax waterproofing, one-way flap valves so air doesn't draw back hot embers, and a fired clay tuyere nozzle so the leather doesn't char against a >1,200 °C furnace; (2) Charcoal & bloomery thermodynamics: raw wood cannot reach iron-smelting temperatures (1,200–1,500 °C)—you must first run an oxygen-starved charcoal kiln for days, then smelt crushed hematite/magnetite into a spongy iron bloom mixed with silicate slag, and repeatedly forge-weld it at ~1,100 °C (which already requires an anvil, tongs, and hammers); (3) Timber seasoning & shipwrighting: green coastal wood warps, splits, and leaks—planks need 1–2+ years of air-seasoning (or steam-bending), thousands of iron nails/trunnels, pine pitch/bitumen caulking, and spun hemp/flax rigging and sails; (4) Marine biology: unprotected wooden hulls crossing warm Indian/Pacific waters are riddled within months by Teredo navalis (shipworms).",
     body: [
-      "Notice also 1 Nephi 17:11: 'I did make a bellows wherewith to blow the fire, of the skins of beasts'—smelting iron ore requires temperatures >1,200–1,500 °C, charcoal kilns, and refractory crucibles.",
-      "<strong>Rebuttal & Rational View:</strong> Apologists point to Khor Kharfot in southern Oman (timber, freshwater, iron ore deposits) as a plausible 'Bountiful' and note Nephi says God 'did show me' how to build it (v. 10). Even with a lush coastal wadi, a handful of inexperienced landlocked Judeans mining ore, smelting tools, felling/seasoning hull planks, weaving sails, twisting rigging, and launching a 15,000-mile ocean-worthy ship without a shipyard stretches physical plausibility—and still requires ignoring the non-existent Old World livestock they later find in America."
+      "<strong>The Bootstrap Paradox (1 Nephi 17:11):</strong> Nephi says he 'did make a bellows wherewith to blow the fire, of the skins of beasts' and struck two stones to make fire. Yet in historical metallurgy, you cannot go straight from flint sparks + raw animal hides to shipwright's axes, saws, augers, and thousands of nails. Every step depends on upstream tooling: ceramic tuyeres, hardwood charcoal, bloomery slag separation, quench-hardened steel edges, and seasoned timber.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists point to Khor Kharfot in southern Oman (seasonal timber, freshwater, iron-ore deposits) as a plausible 'Bountiful' and note Nephi says the Lord 'did show me' how to build the ship (v. 10). Even with a fertile coastal wadi and divine blueprints, a handful of landlocked Judeans with zero maritime or blacksmithing guilds compressing years of tanning, charcoal burning, bloomery smelting, tool forging, timber seasoning, ropewalk weaving, and hull caulking—without leaving a single slag heap or kiln trace—stretches physical plausibility, and still leaves them landing in 1 Nephi 18:25 to find Old World cows, oxen, asses, horses, and goats that did not exist in the Americas."
     ],
-    tags: ["Khor Kharfot (Oman)", "Shipbuilding Logistics", "1 Nephi 17:8–16"]
+    tags: ["Bloomery Smelting (>1,200 °C)", "Animal-Skin Bellows & Tuyere", "Teredo navalis", "Khor Kharfot (Oman)"]
   },
   "1 Nephi 17:45": {
     title: "\"Past Feeling\" — Verbatim KJV Ephesians 4:19 in 600 BCE",
@@ -2594,6 +2594,36 @@ const INLINE_SOURCE_LINKS = [
     title: "LDS Gospel Topics: Book of Mormon & DNA Studies",
     summary: "Population genetics shows Indigenous Americans descend primarily from ancient Northeast Asians (~15,000+ yrs ago), not 600 BCE Israelites.",
     url: "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-and-dna-studies?lang=eng"
+  },
+  {
+    pattern: /\b(?:vegetable tanning|bark tannins)\b/gi,
+    title: "Vegetable Tanning Chemistry (Hides → Leather)",
+    summary: "Raw animal skin putrefies or cracks when heated; converting hide into durable bellows leather requires weeks/months of soaking in plant-bark tannins.",
+    url: "https://en.wikipedia.org/wiki/Tanning_(leather)#Vegetable_tanning"
+  },
+  {
+    pattern: /\b(?:clay tuyere|tuyere)\b/gi,
+    title: "Refractory Clay Tuyeres in Ancient Smelting",
+    summary: "A heat-resistant ceramic nozzle (tuyere) is required between leather bellows and a >1,200 °C furnace so the skins don't char or melt.",
+    url: "https://en.wikipedia.org/wiki/Tuyere"
+  },
+  {
+    pattern: /\b(?:bloomery|iron bloom|slag)\b/gi,
+    title: "Bloomery Iron Smelting & Forge Welding",
+    summary: "Early iron furnaces reduce ore at ~1,200 °C into a spongy iron-and-slag 'bloom' that must be hammered repeatedly at ~1,100 °C to expel slag.",
+    url: "https://en.wikipedia.org/wiki/Bloomery"
+  },
+  {
+    pattern: /\bcharcoal kiln\b/gi,
+    title: "Pyrolysis & Hardwood Charcoal Kilns",
+    summary: "Raw wood burns too cool (~600–800 °C) for iron smelting; slow oxygen-starved pyrolysis in a kiln is required first to produce high-energy charcoal.",
+    url: "https://en.wikipedia.org/wiki/Charcoal#Production"
+  },
+  {
+    pattern: /\bTeredo navalis\b/gi,
+    title: "Teredo navalis (Marine Shipworms)",
+    summary: "Wood-boring saltwater clams in warm Indian/Pacific waters rapidly honeycomb unprotected wooden hulls unless sheathed or sealed with pitch/copper.",
+    url: "https://en.wikipedia.org/wiki/Teredo_navalis"
   }
 ];
 
