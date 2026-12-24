@@ -2917,7 +2917,7 @@ function openOriginsTimeline() {
   document.querySelectorAll(".timeline-track").forEach((tr) => tr.classList.toggle("active", tr.id === `tl-${targetTl}`));
   switchView("origins", false, true);
   requestAnimationFrame(() => {
-    document.querySelector(".timeline-section")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    document.querySelector("#view-origins .timeline-section")?.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 }
 if (chapterMetaStrip) {
