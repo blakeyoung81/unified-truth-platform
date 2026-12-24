@@ -233,11 +233,26 @@ export default function BookOfMormon() {
             <div className="mini"><div className="big">Isaiah</div><h4>Quoting chapters not yet written</h4><p>Lehi leaves Jerusalem in 600 BC carrying scripture on brass plates. His descendants then quote Isaiah 48–54 — the “Second Isaiah” chapters written during the Babylonian exile, c. 540 BC — in the King James wording.</p></div>
           </div>
         </Proof>
+
+        <Proof n={10} title="Chapter-by-chapter textual findings (1 Nephi – Enos)"
+          lede={<>A brief summary of what emerges when reading 1 Nephi, 2 Nephi, Jacob, and Enos line by line against primary manuscripts, archaeology, and 1820s history.</>}
+          sources={<>Full verse-by-verse breakdown in the <Src href="/scripture/">Critical Scripture Reader</Src>; primary manuscripts at <Src href="https://www.josephsmithpapers.org/paper-summary/original-manuscript-of-the-book-of-mormon-circa-12-april-1828-circa-1-july-1829/1">Joseph Smith Papers</Src>.</>}
+        >
+          <div className="mini-grid">
+            <div className="mini"><div className="big">1829</div><h4>Dictated last (Mosiah Priority)</h4><p>1 Nephi–Enos were dictated in late June 1829 <em>after</em> Mosiah–Moroni to replace the lost 116 pages—explaining 1 Nephi 1:20’s thesis, ch. 6 &amp; 9’s “two sets of plates,” and 2 Nephi 27’s reenactment of Martin Harris’s 1828 visit to Charles Anthon.</p></div>
+            <div className="mini"><div className="big">KJV</div><h4>1611 text &amp; post-exilic quotes</h4><p>600–420 BCE prophets quote post-exilic Deutero-Isaiah (1 Ne 20–21; 2 Ne 6–8), Malachi 4:1 (1 Ne 22:15), Origen’s ~230 CE “Bethabara” variant (1 Ne 10:9), <em>Hamlet</em> (2 Ne 1:14), Latin “Lucifer” (2 Ne 24:12), Romans 7–8, Revelation 15:3, Luke 17:19 (Enos 1:8), and French “adieu” (Jacob 7:27).</p></div>
+            <div className="mini"><div className="big">1830→</div><h4>Theological &amp; racial edits</h4><p>The 1830 edition read “mother of God” (1 Ne 11:18, edited to “Son of God” in 1837) and “white and delightsome” (2 Ne 30:6, changed to “pure” in 1840/1981), while Jacob 2:24–27 condemns David &amp; Solomon’s polygamy—directly contradicting D&amp;C 132:38–39 (1843).</p></div>
+          </div>
+          <p className="fig-note" style={{ marginTop: 12 }}>
+            <strong>Bottom line across 1 Nephi – Enos:</strong> USARIEM desert-march physiology (8–12 L water/day without camels), pre-Columbian horses/cattle/steel (1 Ne 18:25; Enos 1:21), and 1820s revivalist conversions (Joseph Sr.’s 1811 dream in 1 Ne 8; Enos 1:4) all converge on a single 1829 New York composition. <a href="/scripture/" style={{ color: 'var(--accent)', fontWeight: 600 }}>Explore every chapter &amp; verse in the Critical Reader →</a>
+          </p>
+        </Proof>
       </div>
 
       <Verdict title="Verdict: written in 1829, in New York, in Joseph Smith’s voice."
         links={<>
           <a className="btn primary" href="/stylometric/index.html">Open the full 20-test dashboard</a>
+          <a className="btn" href="/scripture/">Open Critical Scripture Reader →</a>
           <Link className="btn" to="/">← All claims</Link>
         </>}
       >

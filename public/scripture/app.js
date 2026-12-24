@@ -1078,13 +1078,31 @@ const VERSE_ANALYSES = {
     tags: ["French 'Adieu'", "1820s Deism", "Jacob 7:4–27"]
   },
   "Enos 1:4": {
-    title: "Enos's Frontier Revivalist Conversion & 420 BCE Livestock",
+    title: "Enos's Frontier Revivalist 'Wrestling' Conversion (1820s Template)",
     assumed: "A 5th-century BCE Israelite hunting prayer.",
-    actual: "Enos 1:2–8 ('wrestling... my soul hungered... thy sins are forgiven thee') mirrors an 1820s Second Great Awakening camp-meeting conversion, while Enos 1:20–21 claims Nephites raised 'all manner of grain... cattle of every kind, and goats, and wild goats, and also many horses' in ~420 BCE Americas.",
+    actual: "Enos 1:2–6 ('wrestling... my soul hungered... kneeled down before my Maker... thy sins are forgiven thee') mirrors an 1820s Second Great Awakening camp-meeting conversion, not 5th-century BCE Levitical Torah piety.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Repeating the 1 Nephi 18:25 horse/cattle anachronism alongside 19th-century evangelical conversion language ('thy faith hath made thee whole,' Luke 17:19) anchors Enos firmly in 1829 New York."
+      "<strong>Rebuttal & Rational View:</strong> Notice Enos doesn't offer a Temple/altar sin offering (as Leviticus 4–5 requires for forgiveness); instead, he experiences a classic 19th-century evangelical guilt-and-conversion cry."
     ],
-    tags: ["Second Great Awakening", "Luke 17:19", "Enos 1:2–21"]
+    tags: ["Second Great Awakening", "Leviticus 4–5", "Enos 1:2–6"]
+  },
+  "Enos 1:8": {
+    title: "\"Thy Faith Hath Made Thee Whole\" — Verbatim Luke 17:19 & 1820s Christology",
+    assumed: "An independent 420 BCE revelation.",
+    actual: "The voice speaks to Enos in verbatim 1611 KJV New Testament English: 'Because of thy faith in Christ, whom thou hast never before heard nor seen... thy faith hath made thee whole' (Luke 17:19 KJV; Matt 9:22; Mark 5:34).",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Even under 'loose translation,' having God speak to a 420 BCE Israelite using Jesus' exact 1st-century CE Gospel healing formula ('thy faith hath made thee whole') plus the Greek title 'Christ' points directly to 1829 composition."
+    ],
+    tags: ["Luke 17:19 (KJV)", "Mark 5:34", "Enos 1:8"]
+  },
+  "Enos 1:21": {
+    title: "Raising Grain, Cattle, Goats & 'Many Horses' in 420 BCE Americas",
+    assumed: "Nephites farmed Old World grains and herded horses and cattle in 420 BCE America.",
+    actual: "Enos 1:20–21 claims Nephites raised 'all manner of grain... flocks of all manner of cattle of every kind, and goats, and wild goats, and also many horses'—even though native American horses went extinct ~10,000 BCE and domestic cattle/goats arrived with Europeans after 1492.",
+    body: [
+      "<strong>Rebuttal & Rational View:</strong> Apologists invoke 'loan-shifting' (e.g., 'horse' = tapir/deer). Yet Enos 1:21 lists *four* distinct Old World domesticates plus 'all manner of grain' (before European wheat/barley), matching 19th-century New York farming."
+    ],
+    tags: ["Pleistocene Extinction (~10,000 BCE)", "Loan-Shifting Debate", "Enos 1:20–21"]
   },
   "Jarom 1:8": {
     title: "Abundant Iron, Brass, Steel & 'Machinery' in 400 BCE Americas",
