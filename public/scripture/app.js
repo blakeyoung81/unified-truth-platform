@@ -2487,11 +2487,114 @@ function renderSourcesRow(ref, analysis) {
 }
 
 const INLINE_SOURCE_LINKS = [
-  { pattern: /\bLucy Mack Smith(?:'s memoir)?/gi, url: "https://www.josephsmithpapers.org/paper-summary/lucy-mack-smith-history-1844-1845/1" },
-  { pattern: /\bJoseph Smith(?:'s)? 1832 history/gi, url: "https://www.josephsmithpapers.org/paper-summary/history-circa-summer-1832/1" },
-  { pattern: /\b1830 (?:first )?edition\b/gi, url: "https://www.josephsmithpapers.org/paper-summary/book-of-mormon-1830/31" },
-  { pattern: /\bUSARIEM\b/g, url: "https://pubmed.ncbi.nlm.nih.gov/?term=USARIEM+desert+march+water+requirement" },
-  { pattern: /\bNET Note \d+(?:–\d+)?/g, url: "https://netbible.org/bible/Mark+13" }
+  {
+    pattern: /\bLucy Mack Smith(?:'s memoir)?/gi,
+    title: "Joseph Smith Papers: Lucy Mack Smith History (1844–1845)",
+    summary: "Primary memoir documenting Joseph Smith Sr.'s 1811 dream of a barren field, stream, iron-like rod/rope, white fruit, and spacious building.",
+    url: "https://www.josephsmithpapers.org/paper-summary/lucy-mack-smith-history-1844-1845/1"
+  },
+  {
+    pattern: /\bJoseph Smith(?:'s)? 1832 history/gi,
+    title: "Joseph Smith Papers: 1832 History",
+    summary: "Earliest handwritten First Vision account in Joseph Smith's own hand (~1832), differing in key details from the 1838 canonical version.",
+    url: "https://www.josephsmithpapers.org/paper-summary/history-circa-summer-1832/1"
+  },
+  {
+    pattern: /\b(?:1830 (?:first )?edition|Original Manuscript|Royal Skousen)\b/gi,
+    title: "Joseph Smith Papers: 1830 Book of Mormon & Manuscripts",
+    summary: "Original & Printer's Manuscripts plus the 1830 Palmyra first edition (e.g., 'mother of God' in 1 Ne 11:18 before 1837 edits; late June 1829 Fayette dictation).",
+    url: "https://www.josephsmithpapers.org/paper-summary/book-of-mormon-1830/31"
+  },
+  {
+    pattern: /\bUSARIEM\b/g,
+    title: "PubMed: USARIEM Desert Hydration Studies",
+    summary: "U.S. Army Research Institute of Environmental Medicine physiology data: desert marches require ~8–12+ liters of water per person per day.",
+    url: "https://pubmed.ncbi.nlm.nih.gov/?term=USARIEM+desert+march+water+requirement"
+  },
+  {
+    pattern: /\bNET Note \d+(?:–\d+)?/g,
+    title: "NET Bible: Mark 13 Critical Study Notes",
+    summary: "Translators' & textual-criticism notes on Mark 13 (Olivet Discourse, 70 CE Temple context, and manuscript variants).",
+    url: "https://netbible.org/bible/Mark+13"
+  },
+  {
+    pattern: /\b(?:Steel bows?|steel bow|composite bow|bow-wood|nechushat)\b/gi,
+    title: "Ancient Near Eastern Archery & Metallurgy (2 Sam 22:35)",
+    summary: "600 BCE Judah used wood or horn/sinew composite bows—never tempered steel. KJV 'bow of steel' (2 Sam 22:35) translates Hebrew nechushat ('bronze').",
+    url: "https://en.wikipedia.org/wiki/Composite_bow#History"
+  },
+  {
+    pattern: /\b(?:Nazareth(?:'s)?|Galilean Jewish)\b/gi,
+    title: "Nazareth Archaeology (1st Century CE)",
+    summary: "Excavations show 1st-century Nazareth was an unwalled ~200–400 person agrarian hamlet; it is absent from the Old Testament, Josephus, and the Talmud.",
+    url: "https://en.wikipedia.org/wiki/Nazareth#Archaeology"
+  },
+  {
+    pattern: /\b(?:Nahom|Bar'an Temple|Carsten Niebuhr|\bNHM\b)\b/gi,
+    title: "Nahom / Bar'an Temple Altars (Marib, Yemen)",
+    summary: "7th–6th c. BCE Sabaean limestone altars bearing tribal consonants NHM (Nihm); 'Nehhm' also appeared on Carsten Niebuhr's 1774 European map.",
+    url: "https://en.wikipedia.org/wiki/Nahom"
+  },
+  {
+    pattern: /\bKhor Kharfot\b/gi,
+    title: "Khor Kharfot / Wadi Sayq (Southern Oman)",
+    summary: "Coastal wadi in Dhofar, Oman with seasonal timber, freshwater, and iron-bearing rock—proposed by LDS explorers as 'Bountiful.'",
+    url: "https://en.wikipedia.org/wiki/Khor_Kharfot"
+  },
+  {
+    pattern: /\bKetef Hinnom\b/gi,
+    title: "Ketef Hinnom Silver Scrolls (~600 BCE)",
+    summary: "Two tiny rolled silver amulets (~600 BCE) inscribed with the Priestly Blessing (Num 6:24–26)—not a multi-book metal Pentateuch codex.",
+    url: "https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls"
+  },
+  {
+    pattern: /\b(?:Dead Sea Scrolls|1QIsa-a)\b/gi,
+    title: "Israel Antiquities Authority: Dead Sea Scrolls",
+    summary: "Qumran manuscripts (~250 BCE–68 CE), including the Great Isaiah Scroll (1QIsa-a), confirming the Bible was not purged of Mormon doctrines.",
+    url: "https://www.deadseascrolls.org.il/"
+  },
+  {
+    pattern: /\b(?:5,800\+?|P66|P75|Sinaiticus)\b/gi,
+    title: "CSNTM / NT Manuscript Tradition (~5,800+ Greek MSS)",
+    summary: "Over 5,800 Greek New Testament manuscripts (e.g., P66, P75, Codex Sinaiticus) preserve the early text back to the 2nd century CE.",
+    url: "https://www.csntm.org/"
+  },
+  {
+    pattern: /\bOrigen(?:'s)?\b/gi,
+    title: "Origen (~230 CE): Commentary on John 6.40",
+    summary: "Origen couldn't locate 'Bethany beyond Jordan' and conjectured 'Bethabara' (~230 CE); the 1611 KJV followed Origen's emendation in John 1:28.",
+    url: "https://en.wikipedia.org/wiki/Al-Maghtas#Bethabara_vs._Bethany"
+  },
+  {
+    pattern: /\bBabylonian Chronicles\b/gi,
+    title: "British Museum: Babylonian Chronicle (ABC 5)",
+    summary: "Contemporary cuneiform chronicle dating Nebuchadnezzar's capture of Jerusalem and Zedekiah's installation to 597 BCE (not 600 BCE).",
+    url: "https://en.wikipedia.org/wiki/Babylonian_Chronicles#Jerusalem_Chronicle_(ABC_5)"
+  },
+  {
+    pattern: /\b(?:Herod the Great|Herod's death)\b/gi,
+    title: "Josephus (Ant. 17.8.1): Herod's Death in 4 BCE",
+    summary: "Josephus dates Herod's death between a lunar eclipse and Passover—universally dated by historians to 4 BCE.",
+    url: "https://en.wikipedia.org/wiki/Herod_the_Great#Death"
+  },
+  {
+    pattern: /\bPleistocene\b/gi,
+    title: "North American Pleistocene Megafauna Extinction",
+    summary: "Radiocarbon & paleontological consensus: native Equus (horses) went extinct in the Americas ~10,000–12,000 years ago until 1493 CE.",
+    url: "https://en.wikipedia.org/wiki/Quaternary_extinction_event#North_America"
+  },
+  {
+    pattern: /\bMound Builder\b/gi,
+    title: "19th-Century 'Mound Builder' Myth",
+    summary: "1820s American trope attributing Indigenous earthworks to a vanished white/Israelite race destroyed by 'dark' ancestors.",
+    url: "https://en.wikipedia.org/wiki/Mound_Builders#Myth_of_a_lost_race"
+  },
+  {
+    pattern: /\b(?:population genetics|Indigenous Americans)\b/gi,
+    title: "LDS Gospel Topics: Book of Mormon & DNA Studies",
+    summary: "Population genetics shows Indigenous Americans descend primarily from ancient Northeast Asians (~15,000+ yrs ago), not 600 BCE Israelites.",
+    url: "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-and-dna-studies?lang=eng"
+  }
 ];
 
 function linkifyInlineSources(html) {
@@ -2500,12 +2603,13 @@ function linkifyInlineSources(html) {
     .map((part) => {
       if (part.startsWith("<")) return part;
       let out = part;
-      for (const item of INLINE_SOURCE_LINKS) {
+      INLINE_SOURCE_LINKS.forEach((item, idx) => {
         out = out.replace(
           item.pattern,
-          (m) => `<a class="ext-inline-link" href="${item.url}" target="_blank" rel="noopener noreferrer">${m}</a>`
+          (m) =>
+            `<a class="ext-inline-link source-ref-link" href="${item.url}" target="_blank" rel="noopener noreferrer" data-src-idx="${idx}">${m}</a>`
         );
-      }
+      });
       return out;
     })
     .join("");
@@ -2602,6 +2706,30 @@ function showTermPopover(termEl) {
   positionPopover(termEl);
 }
 
+function showSourcePopover(srcEl) {
+  const idx = Number(srcEl.dataset.srcIdx);
+  const item = INLINE_SOURCE_LINKS[idx];
+  if (!item) return;
+
+  let domain = "";
+  try {
+    domain = new URL(item.url).hostname.replace(/^www\./, "");
+  } catch {
+    domain = "External reference";
+  }
+
+  versePopover.innerHTML = `
+    <div class="popover-head">
+      <span class="popover-ref">${escapeHtml(item.title)}</span>
+      <span class="popover-hint">Click to visit ↗</span>
+    </div>
+    <p class="popover-def">${escapeHtml(item.summary)}</p>
+    <div class="popover-source-url">${escapeHtml(domain)}</div>
+  `;
+  versePopover.hidden = false;
+  positionPopover(srcEl);
+}
+
 function hideVersePopover() {
   versePopover.hidden = true;
 }
@@ -2611,10 +2739,12 @@ document.addEventListener("mouseover", (e) => {
   if (link) return showVersePopover(link);
   const term = e.target.closest(".term-link");
   if (term) return showTermPopover(term);
+  const src = e.target.closest(".source-ref-link");
+  if (src) return showSourcePopover(src);
 });
 
 document.addEventListener("mouseout", (e) => {
-  if (e.target.closest(".scripture-link, .term-link")) hideVersePopover();
+  if (e.target.closest(".scripture-link, .term-link, .source-ref-link")) hideVersePopover();
 });
 
 document.addEventListener("focusin", (e) => {
@@ -2622,10 +2752,12 @@ document.addEventListener("focusin", (e) => {
   if (link) return showVersePopover(link);
   const term = e.target.closest(".term-link");
   if (term) return showTermPopover(term);
+  const src = e.target.closest(".source-ref-link");
+  if (src) return showSourcePopover(src);
 });
 
 document.addEventListener("focusout", (e) => {
-  if (e.target.closest(".scripture-link, .term-link")) hideVersePopover();
+  if (e.target.closest(".scripture-link, .term-link, .source-ref-link")) hideVersePopover();
 });
 
 document.addEventListener("click", (e) => {

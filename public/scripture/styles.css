@@ -1537,6 +1537,20 @@ body.dark .verdict-fit {
   margin: 0;
 }
 
+.popover-source-url {
+  margin-top: 0.45rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent);
+}
+
+.source-ref-link {
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+}
+
 /* Chapter Metadata Strip & Origins Timeline */
 .chapter-meta-strip {
   margin-top: 0.55rem;
