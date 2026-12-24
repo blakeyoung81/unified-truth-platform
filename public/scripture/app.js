@@ -349,7 +349,8 @@ const VERSE_ANALYSES = {
     assumed: "Lehi always knew he was from the tribe of Joseph/Manasseh.",
     actual: "1 Nephi 5:14 states Lehi 'discovered' his genealogy back to Joseph on the brass plates—raising the question of how a wealthy Jerusalemite didn't know his own tribe, and why a private military captain (Laban) owned Lehi's family genealogy.",
     body: [
-      "Notice also 1 Nephi 5:16: Laban and Lehi share the same distant ancestor (Joseph), yet had no prior knowledge of each other's shared lineage."
+      "Notice also 1 Nephi 5:16: Laban and Lehi share the same distant ancestor (Joseph), yet had no prior knowledge of each other's shared lineage.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists suggest Lehi knew his tribe generally but discovered the exact multi-generational pedigree on the plates. Even so, it strains plausibility that a private military commander in Jerusalem happened to hold the exclusive genealogical archive of another wealthy Jerusalemite family—and that Lehi had never consulted it before fleeing into the desert."
     ],
     tags: ["1 Nephi 5:14–16", "Genealogical Archive"]
   },
@@ -360,7 +361,8 @@ const VERSE_ANALYSES = {
     assumed: "Nephi naturally paused to explain his record-keeping philosophy.",
     actual: "1 Nephi 6 (only 6 verses) and 1 Nephi 9 were dictated in mid-1829 AFTER the 116-page Book of Lehi was lost—to justify why Joseph Smith's replacement opening focuses on 'spiritual' things instead of secular history.",
     body: [
-      "Notice 1 Nephi 6:4: 'For the fulness of mine intent is that I may persuade men to come unto the God of Abraham...'—explicitly framing the 1829 replacement narrative."
+      "Notice 1 Nephi 6:4: 'For the fulness of mine intent is that I may persuade men to come unto the God of Abraham...'—explicitly framing the 1829 replacement narrative.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists treat Chapter 6 as Nephi's natural editorial aside when starting a second set of plates. Yet 1 Nephi 6 + 1 Nephi 9 + Words of Mormon 1 all solve the exact same 1828–1829 crisis (D&C 10's replacement of the stolen 116 pages), and Skousen's Original Manuscript evidence confirms this entire block was dictated last in late June 1829."
     ],
     tags: ["116 Lost Pages (1828)", "Mosiah Priority"]
   },
@@ -371,7 +373,8 @@ const VERSE_ANALYSES = {
     assumed: "Nephi and his brothers easily walked back to Jerusalem a second time to recruit Ishmael's family.",
     actual: "Under USARIEM desert-march physiology (8–12+ L water/day per walker), two ~450–500 mile round trips across the Negev/Arabah without pack animals or Nabatean-style well tolls—plus convincing an entire household (Ishmael, wife, 2 sons, 5 daughters) to abandon Jerusalem overnight—strains historical logistics.",
     body: [
-      "Notice also: 1 Nephi 7:1–2 never mentions why Lehi didn't invite Ishmael's family before leaving Jerusalem in Chapter 2."
+      "Notice also: 1 Nephi 7:1–2 never mentions why Lehi didn't invite Ishmael's family before leaving Jerusalem in Chapter 2.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists suggest Lehi's camp at the Red Sea (usually placed near Aqaba, ~180–250 miles from Jerusalem) was reachable on foot in ~8–10 days each way. Even at 200 miles each way, four young men walking 400+ miles across arid terrain, persuading a large family to abandon all property overnight, and marching 10+ women, children, and elderly parents back without mention of camels or water stations reads like an author telescoping distance."
     ],
     tags: ["USARIEM: 8–12 L/day", "~450–500 mi Round Trip", "1 Nephi 7:1–5"]
   },
@@ -380,7 +383,8 @@ const VERSE_ANALYSES = {
     assumed: "An ordinary Old Testament deliverance miracle.",
     actual: "Nephi's prayer ('O Lord, according to my faith which is in thee, wilt thou deliver me from the hands of my brethren; yea, even give me strength that I may burst these bands') echoes Samson (Judges 15:14) while repeating the pattern of miracles resetting Laman and Lemuel's rebellion.",
     body: [
-      "Also note verse 14's warning echoing Acts 7:51 ('stiffnecked' / 'resist the Holy Ghost') and Jeremiah."
+      "Also note verse 14's warning echoing Acts 7:51 ('stiffnecked' / 'resist the Holy Ghost') and Jeremiah.",
+      "<strong>Rebuttal & Rational View:</strong> While apologists compare Nephi's deliverance to Samson (Judg 15:14), the surrounding speech in v. 14–15 ('stiffnecked... resist the Spirit') directly mirrors Stephen's 1st-century CE martyrdom speech in Acts 7:51 (KJV) and repeats a narrative loop where Laman and Lemuel witness miraculous power and then immediately rebel again."
     ],
     tags: ["Judges 15:14 (Samson)", "1 Nephi 7:16–19"]
   },
@@ -414,7 +418,8 @@ const VERSE_ANALYSES = {
     assumed: "Lehi precisely predicted Jesus' birth 600 years after leaving Jerusalem.",
     actual: "Zedekiah's 1st year was 597 BCE (not 600 BCE), and Herod the Great—who ruled when Jesus was born (Matt 2:1)—died in 4 BCE. That leaves ~593 years (or requires a 360-day prophetic year).",
     body: [
-      "Notice also 1 Nephi 10:4 uses the Greek title 'Messiah' / 'Savior of the world' (John 4:42) and 'Redeemer' centuries before Greek became Jerusalem's lingua franca."
+      "Notice also 1 Nephi 10:4 uses the Greek-derived title 'Messiah' / 'Savior of the world' (John 4:42) and 'Redeemer' centuries before Greek became Jerusalem's lingua franca.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists propose a 360-day prophetic year (600 × 360 = ~591.4 solar years, landing near 5–4 BCE from 597 BCE) or argue Zedekiah's 'first year' was actually 600 BCE. Yet 3 Nephi 1:1–13 and 2 Nephi 25:19 treat the 'six hundred years' as ordinary calendar years—and neither a 360-day calendar nor a 600 BCE accession date reconciles with Herod's death in 4 BCE and mainstream Babylonian Chronicles dating Zedekiah's accession to 597 BCE."
     ],
     tags: ["597 BCE vs. 4 BCE", "3 Nephi 1:1", "Greek 'Christ'"]
   },
@@ -430,13 +435,14 @@ const VERSE_ANALYSES = {
 
   // 1 NEPHI 11
   "1 Nephi 11:13": {
-    title: "Nazareth in 600 BCE & Mary's Virginity",
-    assumed: "Nazareth was a well-known city in 600 BCE.",
-    actual: "Archaeology shows Nazareth was a tiny, obscure agrarian hamlet (~200–400 people) in the 1st century CE and is never mentioned anywhere in the Old Testament, Josephus, or the Talmud—yet Nephi calls it 'the city of Nazareth' in 600 BCE.",
+    title: "Nazareth in 600 BCE & 19th-Century \"Fair and White\" Aesthetic Ideals",
+    assumed: "Nazareth was a well-known city in 600 BCE, and Mary's appearance is described neutrally.",
+    actual: "Two distinct anachronisms converge in 1 Nephi 11:13–18: (1) Archaeology shows 1st-century Nazareth was an obscure, unwalled agrarian hamlet of ~200–400 people—never mentioned in the Old Testament, Josephus, or the Talmud—yet Nephi calls it 'the city of Nazareth' in 600 BCE; (2) Describing Mary as 'exceedingly fair and white' (v. 13) and 'most beautiful and fair above all other virgins' (v. 15) projects 19th-century Euro-American romantic and racial beauty ideals onto a 1st-century Levantine Jewish peasant girl.",
     body: [
-      "Notice also the phrasing in v. 18 ('virgin... exceeding fair and white') reflecting 19th-century aesthetic ideals."
+      "<strong>19th-Century Aesthetic & Racial Coding:</strong> In early 1800s America, literary and religious culture routinely equated pale, European 'fair and white' skin with moral purity, nobility, and divine favor (mirroring the Book of Mormon's own contrast in 1 Nephi 12:23 and 2 Nephi 5:21, where wickedness is marked by 'dark' skin and righteousness by 'white and delightsome'). A historical 1st-century Galilean Jewish woman would have had a Middle Eastern olive/brown complexion, not 19th-century Anglo-American 'exceedingly white' features.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue 'city' simply translates a generic Hebrew word for settlement (<em>ir</em>) and that 'fair and white' refers to radiant garments or spiritual purity rather than race. However, v. 13–15 uses 'fair and white' for Mary's physical appearance <em>before</em> the angel speaks of garments, and pairs directly with the Book of Mormon's consistent skin-color polarity ('white' = pure/chosen vs. 'dark' = cursed). Combined with Nazareth's total absence from pre-Christian records, the passage reads naturally as an 1829 author visualizing the Gospel story through KJV ('city of Nazareth', Luke 1:26) and 19th-century European depictions of Mary."
     ],
-    tags: ["1 Nephi 11:13–15", "Nazareth Archaeology"]
+    tags: ["1 Nephi 11:13–15", "Nazareth Archaeology", "19th-Century Aesthetics"]
   },
   "1 Nephi 11:18": {
     title: "1830 Edition: \"Mother of God\" → Changed in 1837 to \"Mother of the Son of God\"",
@@ -452,7 +458,7 @@ const VERSE_ANALYSES = {
     assumed: "A standard reference to Jesus as the Son.",
     actual: "Like 11:18, the 1830 edition explicitly equated the Lamb with 'the Eternal Father'—a modalist phrasing also seen in Mosiah 15:1–4 ('Father and the Son').",
     body: [
-      "In 1837, 'the Son of' was added before 'the Eternal Father' in 11:21 and 13:40, though Mosiah 15 remained unchanged."
+      "<strong>JSP Factoid & Rebuttal:</strong> In 1837, Joseph Smith personally inserted 'the Son of' before 'the Eternal Father' in 11:21 and 13:40 (as well as 'the Son of' in 11:18 and 11:32), while leaving Mosiah 15:1–4 unchanged. Apologists call these 'clarifications,' yet the 1829 Original Manuscript and 1830 printings consistently reflect early 19th-century modalism (Jesus and the Father as one person) before Smith's 1835–1844 Nauvoo shift to three distinct physical gods."
     ],
     tags: ["1830 Textual Variant", "Modalism vs. Distinct Godhead"]
   },
@@ -513,7 +519,8 @@ const VERSE_ANALYSES = {
     assumed: "An ancient Israelite worldview.",
     actual: "'Save it be two churches only; the one is the church of the Lamb of God, and the other is the church of the devil' reflects 1820s frontier revivalism and the Second Great Awakening's urgent 'true church vs. apostate Babylon' rhetoric.",
     body: [
-      "Notice how 1 Nephi 14:10 leaves zero room for nuanced middle ground—mirroring Joseph Smith's First Vision account ('all their creeds were an abomination')."
+      "Notice how 1 Nephi 14:10 leaves zero room for nuanced middle ground—mirroring Joseph Smith's First Vision account ('all their creeds were an abomination') and 1820s burned-over-district revivalist polemics.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists read 'two churches' metaphorically as two spiritual allegiances (righteousness vs. evil) rather than literal denominations. Yet vv. 11–17 describe the 'mother of abominations' sitting upon 'many waters' with political 'dominions upon the earth'—an explicit adaptation of Revelation 17–18's anti-imperial/anti-Catholic polemic that makes little sense in a 600 BCE pre-Christian Judahite context."
     ],
     tags: ["1 Nephi 14:10", "Second Great Awakening"]
   },
@@ -522,7 +529,7 @@ const VERSE_ANALYSES = {
     assumed: "Nephi wasn't allowed to write the rest of the vision because John would write it later.",
     actual: "1 Nephi 14:18–27 explicitly names 'one of the twelve apostles of the Lamb... his name was John' writing the Book of Revelation—and even borrows Revelation's 'seven thunders' / sealing motif.",
     body: [
-      "Critical scholars note this conveniently explains why Nephi doesn't write an actual Apocalypse of his own: the KJV Book of Revelation already exists."
+      "<strong>Rebuttal & Rational View:</strong> Apologists treat this as a genuine prophetic preview explaining why Nephi's vision stops short. Critically, however, 1 Nephi 14:20–27 solves a literary problem for an 1829 author: instead of having to invent a full apocalypse from scratch, Nephi declares that John of Patmos will write it later—and then borrows Revelation's own 'seven thunders' / sealed-scroll motif (Rev 10:4) to close the scene."
     ],
     tags: ["1 Nephi 14:18–27", "Book of Revelation"]
   },
@@ -533,7 +540,8 @@ const VERSE_ANALYSES = {
     assumed: "Purely an Old Testament metaphor.",
     actual: "Nephi's explanation of grafting 'natural branches' and 'wild olive' (15:12–16) echoes Paul's allegory in Romans 11:17–24 (written ~57 CE)—including the exact Gentile-grafting theology.",
     body: [
-      "Notice also 1 Nephi 15:24 ('fiery darts of the adversary'), quoting Ephesians 6:16 verbatim in KJV English."
+      "Notice also 1 Nephi 15:24 ('fiery darts of the adversary'), quoting Ephesians 6:16 verbatim in KJV English.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists point out that Isaiah 5 and Jeremiah 11 also use olive-tree imagery. While the tree metaphor is Old Testament, the specific mechanics of grafting <em>Gentile</em> 'wild olive branches' into Israel's 'natural branches' (15:12–16) is uniquely Pauline theology from Romans 11:17–24 (~57 CE)—paired immediately with KJV Ephesians 6:16 ('fiery darts')."
     ],
     tags: ["Romans 11:17–24", "Ephesians 6:16 ('Fiery Darts')"]
   },
@@ -542,7 +550,8 @@ const VERSE_ANALYSES = {
     assumed: "600 BCE Jews believed in a Christian heaven/hell final judgment.",
     actual: "In 600 BCE Israel, the dead went to <em>Sheol</em> (a shadowy underworld for everyone)—not an eternal lake of fire. 1 Nephi 15:30–36 ('awful hell,' 'endless torment,' 'eternal gulf') reflects 19th-century Methodist vs. Universalist debates.",
     body: [
-      "Notice how Nephi's brothers ask him to explain spiritual/literal hell (v. 31) in terms straight out of an 1820s camp meeting."
+      "Notice how Nephi's brothers ask him to explain spiritual vs. literal torment (v. 31) using the exact vocabulary of 1820s Methodist-Universalist camp-meeting debates.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue God revealed fuller post-mortal doctrine to Lehi's family than survived in the Old Testament. Yet 1 Nephi 15:30–36 doesn't just add detail—it imports 19th-century Protestant 'endless torment / awful gulf' (Luke 16:26) rhetoric while completely lacking 6th-century BCE Judahite concepts of <em>Sheol</em>."
     ],
     tags: ["Sheol vs. Hellfire", "19th-Century Universalism Debate"]
   },
@@ -553,7 +562,8 @@ const VERSE_ANALYSES = {
     assumed: "God gave Lehi a miraculous brass ball with two spindles that worked like a compass.",
     actual: "Magnetic compasses were not invented until Han/Song China (centuries later) and didn't reach the Near East until ~1200 CE. Calling it a 'compass' (16:10; 18:12) and 'spindles' reflects 19th-century nautical/exploratory imagination.",
     body: [
-      "Even as a 'divine instrument,' the Liahona functions narratively as a magical GPS whose written messages update dynamically (v. 26–29)—unlike anything in ancient Near Eastern archaeology."
+      "Even as a 'divine instrument,' the Liahona functions narratively as a magical GPS whose written messages update dynamically (v. 26–29)—unlike anything in ancient Near Eastern archaeology.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists note that Alma 37:38 explains 'our fathers called it Liahona, which is, being interpreted, a compass,' arguing Joseph only used 'compass' as the closest English word for a round brass director. Even granting a non-magnetic 'director,' a precision-machined brass sphere with internal moving 'spindles' and dynamically appearing text has zero precedent in 600 BCE Near Eastern metallurgy and reads like an 1820s wonder-tale device."
     ],
     tags: ["1 Nephi 16:10, 26–29", "History of the Compass"]
   },
@@ -582,7 +592,8 @@ const VERSE_ANALYSES = {
     assumed: "With God's help, Nephi mined ore, smelted iron tools, felled timber, and built an ocean-crossing ship in Bountiful.",
     actual: "Even at Khor Kharfot / Wadi Sayq (Oman), building an ocean-going wooden vessel capable of crossing the Indian and Pacific Oceans (~15,000+ miles) with ~20–30 people, livestock, and provisions requires: seasoned timber, drydock/slipway, caulking pitch/tar, rope/rigging, woven sails, iron nails/fittings, and experienced shipwrights—all built by a handful of landlocked Judeans with zero maritime background.",
     body: [
-      "Notice also 1 Nephi 17:11: 'I did make a bellows wherewith to blow the fire, of the skins of beasts'—smelting iron ore requires temperatures >1,200–1,500 °C, charcoal kilns, and refractory crucibles."
+      "Notice also 1 Nephi 17:11: 'I did make a bellows wherewith to blow the fire, of the skins of beasts'—smelting iron ore requires temperatures >1,200–1,500 °C, charcoal kilns, and refractory crucibles.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists point to Khor Kharfot in southern Oman (timber, freshwater, iron ore deposits) as a plausible 'Bountiful' and note Nephi says God 'did show me' how to build it (v. 10). Even with a lush coastal wadi, a handful of inexperienced landlocked Judeans mining ore, smelting tools, felling/seasoning hull planks, weaving sails, twisting rigging, and launching a 15,000-mile ocean-worthy ship without a shipyard stretches physical plausibility—and still requires ignoring the non-existent Old World livestock they later find in America."
     ],
     tags: ["Khor Kharfot (Oman)", "Shipbuilding Logistics", "1 Nephi 17:8–16"]
   },
@@ -591,7 +602,8 @@ const VERSE_ANALYSES = {
     assumed: "Nephi rebuked his brothers using ancient Hebrew idioms.",
     actual: "1 Nephi 17:45 ('ye are swift to do iniquity... ye were past feeling, that ye could not feel his words') quotes Ephesians 4:19 KJV ('Who being past feeling...')—written ~660 years later—while also repeating the Exodus/wilderness motif of Moses striking rock (v. 29).",
     body: [
-      "Notice also v. 48–55: Nephi threatens to shock his brothers with 'the power of God' so they 'wither even as a dried reed'—echoing Exodus 4/7."
+      "Notice also v. 48–55: Nephi threatens to shock his brothers with 'the power of God' so they 'wither even as a dried reed'—echoing Moses/Exodus miracles.",
+      "<strong>Rebuttal & Rational View:</strong> Under a 'loose translation' model, apologists say Joseph Smith borrowed the KJV idiom 'past feeling' (Eph 4:19) to express a Hebrew idea. Yet 'past feeling' is a distinctively 1611 KJV translation of Greek <em>apelgekotes</em> ('having become callous'), and it appears alongside multiple other verbatim KJV New Testament phrases throughout 1 Nephi 15–17."
     ],
     tags: ["Ephesians 4:19 (KJV)", "1 Nephi 17:45"]
   },
@@ -602,7 +614,8 @@ const VERSE_ANALYSES = {
     assumed: "Lehi's family sailed across the ocean to the Americas under divine guidance.",
     actual: "A ~15,000–17,000 mile voyage from Oman across the Indian and Pacific Oceans in a wooden vessel takes ~1–2+ years—requiring thousands of gallons of fresh water, preserved food, Vitamin C (scurvy), and celestial/maritime navigation. In v. 12–13, the Liahona stops working for 4 days during a storm while Nephi is tied up.",
     body: [
-      "Compare with Polynesian/Phoenician voyaging: ancient mariners rarely crossed the open Pacific in a single non-stop family ship with seeds and livestock."
+      "Compare with Polynesian/Phoenician voyaging: ancient mariners crossed island chains in stages with specialized outriggers, never in a single non-stop 15,000-mile family ship carrying Old World livestock and seeds.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists invoke divine preservation (comparing it to Noah's Ark or Jaredite barges) and suggest an Indian Ocean-to-Pacific route aided by monsoon winds. Appealing to continuous miracles explains away logistics, but it cannot explain why the landing party immediately steps ashore in 1 Nephi 18:25 to find wild cows, oxen, asses, horses, and goats that did not exist in the Americas."
     ],
     tags: ["Transoceanic Voyage (~15,000+ mi)", "1 Nephi 18:6–23"]
   },
@@ -622,7 +635,8 @@ const VERSE_ANALYSES = {
     assumed: "These were famous Old Testament prophets whose books were lost from the Bible.",
     actual: "Zenos, Zenock, and Neum appear NOWHERE in the Hebrew Bible, Dead Sea Scrolls, Septuagint, Apocrypha, or Josephus—yet Nephi quotes them predicting Jesus' crucifixion, 3 days of darkness, and earthquakes in the Americas.",
     body: [
-      "Critics note that inventing 'lost' ancient prophets lets the narrative introduce explicit New Testament crucifixion theology into 600 BCE without contradicting existing OT books."
+      "Critics note that inventing 'lost' ancient prophets lets the narrative introduce explicit New Testament crucifixion theology into 600 BCE without contradicting existing OT books.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue the Old Testament itself mentions lost books (like the Book of Jasher) and that Zenos/Zenock were northern Israelite prophets omitted by Judahite editors. However, Zenos's olive-tree allegory (Jacob 5) and 1 Nephi 19:10–12's prophecies use distinctive New Testament Christian vocabulary (crucifixion, three days of darkness, 'God of Abraham, Isaac, and Jacob' yielding up the ghost) completely absent from any genuine pre-exilic Israelite text."
     ],
     tags: ["Unattested Prophets", "1 Nephi 19:10–12"]
   },
@@ -631,7 +645,8 @@ const VERSE_ANALYSES = {
     assumed: "Crucifixion was a known method of execution in 600 BCE Jerusalem.",
     actual: "In 600 BCE Judah, execution was by stoning or the sword—crucifixion was later developed by Persians/Carthaginians and perfected by Rome. Yet 1 Nephi 19:10, 13 explicitly predicts the God of Israel will be 'crucified' and 'scourged.'",
     body: [
-      "Note: 1 Nephi 19:10 ('lifted up upon the cross') uses the exact language of the Greek New Testament."
+      "Note: 1 Nephi 19:10 ('lifted up upon the cross') uses the exact language of the Greek New Testament (John 3:14 / 12:32).",
+      "<strong>Rebuttal & Rational View:</strong> Apologists note that Deuteronomy 21:22–23 mentions hanging a corpse on a tree and that Assyrians/Persians practiced impalement. Yet 'crucified' and 'lifted up upon the cross' are specific Roman-era Christian terms—neither Assyrians nor 600 BCE Judeans practiced Roman crucifixion, and no pre-exilic Hebrew prophet ever predicted a 'crucified' Messiah."
     ],
     tags: ["History of Crucifixion", "1 Nephi 19:10, 13"]
   },
@@ -653,7 +668,8 @@ const VERSE_ANALYSES = {
     assumed: "Nephi copied Isaiah 49 directly from 600 BCE brass plates.",
     actual: "Like Chapter 20, 1 Nephi 21 reproduces Isaiah 49 (Deutero-Isaiah, ~540 BCE) in 1611 King James English—preserving KJV translation choices where modern Hebrew/Dead Sea Scrolls scholarship (1QIsa-a) differs.",
     body: [
-      "For example, 1 Nephi 21:16 adds 'upon the palms of my hands' directly matching KJV Isaiah 49:16."
+      "For example, 1 Nephi 21:16 adds 'upon the palms of my hands' directly matching KJV Isaiah 49:16—a KJV interpretive flourish not identically worded in the Hebrew.",
+      "<strong>Rebuttal & Rational View:</strong> Just like 1 Nephi 20 (Isaiah 48), 1 Nephi 21 reproduces post-540 BCE Deutero-Isaiah in 1611 KJV English, including italic translator-supplied words. Even if Joseph consulted a KJV Bible during dictation, the text still presupposes Isaiah 49 was on brass plates in 597 BCE—decades before Isaiah 40–55 was composed in Babylon."
     ],
     tags: ["Deutero-Isaiah (~540 BCE)", "1QIsa-a vs. KJV", "1 Nephi 21 / Isa 49"]
   },
@@ -664,7 +680,8 @@ const VERSE_ANALYSES = {
     assumed: "Nephi is simply summarizing Isaiah 48–49.",
     actual: "1 Nephi 22:15 ('all the proud, yea, and all they that do wickedly, shall be as stubble; and the day cometh that they must be burned') is a nearly verbatim quote of Malachi 4:1 (KJV)—a post-exilic prophet who lived ~450 BCE, 150 years AFTER Lehi left Jerusalem!",
     body: [
-      "Notice also 1 Nephi 22:24 ('calves of the stall'), which quotes Malachi 4:2 KJV verbatim."
+      "Notice also 1 Nephi 22:24 ('calves of the stall'), which quotes Malachi 4:2 KJV verbatim.",
+      "<strong>Rebuttal & Rational View:</strong> Apologists suggest Nephi saw Malachi's future words in vision or that both drew on an older lost source. Yet 1 Nephi 22:15 reproduces Malachi 4:1's <em>exact 1611 KJV phrasing</em> ('all the proud, yea, and all they that do wickedly, shall be as stubble; and the day cometh that they must be burned')—the same Malachi 3–4 passage Jesus later 'gives' to the Nephites in 3 Nephi 24–25 because they didn't have it on the brass plates!"
     ],
     tags: ["Malachi 4:1–2 (~450 BCE)", "1 Nephi 22:15, 24"]
   },
@@ -1559,13 +1576,13 @@ const modalBody = document.getElementById("modal-body");
 const modalClose = document.getElementById("modal-close");
 
 // Navigation
-function switchView(viewName, skipSave = false) {
+function switchView(viewName, skipSave = false, skipScroll = false) {
   currentView = viewName;
   navTabs.forEach((t) => t.classList.toggle("active", t.dataset.view === viewName));
   views.forEach((v) => v.classList.toggle("active", v.id === `view-${viewName}`));
   readerBar.classList.toggle("hidden-bar", viewName !== "reader");
   if (viewName !== "reader") closeDrawer();
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  if (!skipScroll) window.scrollTo({ top: 0, behavior: "smooth" });
   if (!skipSave) saveSpot();
 }
 
@@ -1722,9 +1739,16 @@ function renderCurrentChapter(scrollToSelected = false) {
     ? bannerMeta.summary
     : `${currentVolume === "bible" ? "Bible (KJV)" : "Book of Mormon"} · ${chObj.verses.length} verses · Click any verse to inspect`;
 
-  const tlPill = document.getElementById("chapter-timeline-pill");
-  if (tlPill) {
-    tlPill.textContent = getChapterTimelineLabel(currentVolume, currentBook, currentChapter);
+  const metaStrip = document.getElementById("chapter-meta-strip");
+  if (metaStrip) {
+    const meta = getChapterMetaTokens(currentVolume, currentBook, currentChapter);
+    metaStrip.innerHTML = [
+      `<span class="meta-token meta-time" title="Estimated composition/dictation date">${escapeHtml(meta.time)}</span>`,
+      `<span class="meta-token meta-loc" title="Location of composition/dictation">${escapeHtml(meta.location)}</span>`,
+      `<span class="meta-token meta-mode" title="How this text was produced">${escapeHtml(meta.mode)}</span>`,
+      meta.extra ? `<span class="meta-extra">${escapeHtml(meta.extra)}</span>` : "",
+      `<span class="meta-more">Timeline ↗</span>`
+    ].join("");
   }
 
   // Book of Mormon Framework visibility
@@ -1791,14 +1815,39 @@ function renderCurrentChapterSelectionOnly() {
   saveSpot();
 }
 
+function formatNumberedText(rawText, book, chapter) {
+  if (!/\(1\)\s/.test(rawText) || !/\(2\)\s/.test(rawText)) {
+    return annotateText(rawText, book, chapter);
+  }
+  const firstIdx = rawText.search(/\(1\)\s/);
+  const intro = rawText.slice(0, firstIdx).trim();
+  const listPart = rawText.slice(firstIdx);
+  const parts = listPart.split(/\(\d+\)\s+/).filter(Boolean);
+  if (parts.length < 2) {
+    return annotateText(rawText, book, chapter);
+  }
+  const itemsHtml = parts
+    .map((part) => {
+      const cleaned = part.trim().replace(/;\s*(?:and\s+)?$/, ".");
+      return `<li>${annotateText(cleaned, book, chapter)}</li>`;
+    })
+    .join("");
+  const introHtml = intro ? `<p class="num-list-intro">${annotateText(intro, book, chapter)}</p>` : "";
+  return `${introHtml}<ol class="inline-num-list">${itemsHtml}</ol>`;
+}
+
 function formatBodyParagraph(p, book, chapter) {
   const match = p.match(/^<strong>([^<]+):<\/strong>\s*(.*)$/);
   if (match) {
     const label = match[1];
-    const rest = annotateText(match[2], book, chapter);
+    const rest = formatNumberedText(match[2], book, chapter);
     return `<div class="rebuttal-box"><span class="compare-label">${label}</span>${rest}</div>`;
   }
-  return `<p>${annotateText(p, book, chapter)}</p>`;
+  const formatted = formatNumberedText(p, book, chapter);
+  if (formatted.includes('<ol class="inline-num-list">')) {
+    return `<div class="num-list-block">${formatted}</div>`;
+  }
+  return `<p>${formatted}</p>`;
 }
 
 function renderRightPanel(chObj, analyzedVerses) {
@@ -1828,11 +1877,11 @@ function renderRightPanel(chObj, analyzedVerses) {
       <div class="compare-box">
         <div class="compare-item compare-assumed">
           <span class="compare-label">${currentVolume === "bom" ? "Traditional Narrative Claim" : "What People Often Assume"}</span>
-          ${annotateText(analysis.assumed, currentBook, currentChapter)}
+          ${formatNumberedText(analysis.assumed, currentBook, currentChapter)}
         </div>
         <div class="compare-item compare-actual">
           <span class="compare-label">${currentVolume === "bom" ? "Textual & Historical Tension" : "What Context & Origin Reveal"}</span>
-          ${annotateText(analysis.actual, currentBook, currentChapter)}
+          ${formatNumberedText(analysis.actual, currentBook, currentChapter)}
         </div>
       </div>
       <div class="insight-body">
@@ -2625,37 +2674,127 @@ if (replayCrossOffBtn) {
   replayCrossOffBtn.addEventListener("click", triggerCrossOffAnimation);
 }
 
-function getChapterTimelineLabel(vol, book, ch) {
+function getChapterMetaTokens(vol, book, ch) {
   if (vol === "bom") {
     const smallPlates = ["1 Nephi", "2 Nephi", "Jacob", "Enos", "Jarom", "Omni", "Words of Mormon"];
     if (smallPlates.includes(book)) {
-      return "📅 Dictated LAST: Late June 1829 (Fayette, NY · after Moroni)";
+      return {
+        time: "Late June 1829",
+        location: "Fayette, NY",
+        mode: "Dictated aloud · Seer stone in hat",
+        extra: "Dictated LAST (after Moroni) to replace 116 lost pages"
+      };
     }
-    return "📅 Dictated Apr–Jun 1829 (Mosiah Priority · Harmony/Fayette)";
+    return {
+      time: "Apr–Jun 1829",
+      location: "Harmony, PA / Fayette, NY",
+      mode: "Dictated aloud · Seer stone in hat",
+      extra: "Mosiah Priority · Scribe: Oliver Cowdery"
+    };
   }
-  const pauline = ["Romans", "1 Corinthians", "2 Corinthians", "Galatians", "Ephesians", "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians", "1 Timothy", "2 Timothy", "Titus", "Philemon"];
-  if (book === "Mark") return "📅 Written ~66–70 CE (Earliest Gospel · ~15 yrs after Paul)";
-  if (book === "Matthew" || book === "Luke") return "📅 Written ~80–90 CE (Uses Mark as primary source)";
-  if (book === "John") return "📅 Written ~90–100 CE (Latest Gospel)";
-  if (book === "Revelation") return "📅 Written ~95 CE (Patmos · Domitian/Nero context)";
-  if (pauline.includes(book)) return "📅 Written ~50–62 CE (15–20 yrs BEFORE the Gospels)";
-  if (book === "Isaiah" && ch >= 40) return "📅 Exilic/Post-Exilic (~540–500 BCE · Deutero/Trito-Isaiah)";
+  const pauline = [
+    "Romans", "1 Corinthians", "2 Corinthians", "Galatians", "Ephesians",
+    "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians",
+    "1 Timothy", "2 Timothy", "Titus", "Philemon"
+  ];
+  if (book === "Mark") {
+    return {
+      time: "~66–70 CE",
+      location: "Rome or Syria",
+      mode: "Written in Koine Greek",
+      extra: "Earliest Gospel · ~15 yrs after Paul · Anonymous"
+    };
+  }
+  if (book === "Matthew") {
+    return {
+      time: "~80–90 CE",
+      location: "Antioch / Syria",
+      mode: "Written in Koine Greek",
+      extra: "Expands Mark + Q sayings source · Anonymous"
+    };
+  }
+  if (book === "Luke") {
+    return {
+      time: "~80–90 CE",
+      location: "Aegean / Greece",
+      mode: "Written in Koine Greek",
+      extra: "Uses Mark + Q · Same author as Acts · Anonymous"
+    };
+  }
+  if (book === "John") {
+    return {
+      time: "~90–100 CE",
+      location: "Ephesus (Asia Minor)",
+      mode: "Written in Koine Greek",
+      extra: "Latest Gospel · High Christology · Anonymous"
+    };
+  }
+  if (book === "Revelation") {
+    return {
+      time: "~95 CE",
+      location: "Patmos (Aegean Sea)",
+      mode: "Written in Koine Greek",
+      extra: "Apocalyptic vision under Roman rule"
+    };
+  }
+  if (pauline.includes(book)) {
+    const disputed = ["Ephesians", "Colossians", "2 Thessalonians", "1 Timothy", "2 Timothy", "Titus"].includes(book);
+    return {
+      time: disputed ? "~60–110 CE" : "~50–62 CE",
+      location: "Mediterranean / Prison",
+      mode: "Dictated Greek epistle to scribe",
+      extra: disputed ? "Authorship debated by scholars" : "15–20 yrs BEFORE the Gospels"
+    };
+  }
+  if (book === "Isaiah" && ch >= 40) {
+    return {
+      time: "~540–500 BCE",
+      location: "Babylon / Post-Exilic Judah",
+      mode: "Written Hebrew scroll",
+      extra: ch >= 56 ? "Trito-Isaiah (after return)" : "Deutero-Isaiah (Babylonian Exile)"
+    };
+  }
+  if (book === "Isaiah") {
+    return {
+      time: "~740–700 BCE",
+      location: "Jerusalem (Judah)",
+      mode: "Written Hebrew scroll",
+      extra: "Proto-Isaiah (pre-exilic core + later edits)"
+    };
+  }
   if (["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy"].includes(book)) {
-    return "📅 Compiled Post-Exilic (~450 BCE from earlier JEDP strands)";
+    return {
+      time: "~450 BCE (compiled)",
+      location: "Persian-era Yehud / Babylon",
+      mode: "Edited Hebrew scrolls (JEDP)",
+      extra: "Synthesizes multiple earlier oral/written traditions"
+    };
   }
-  return "📅 See Manuscript & Composition Timeline →";
+  return {
+    time: "Ancient Compilation",
+    location: "Levant / Mediterranean",
+    mode: "Copied & redacted manuscripts",
+    extra: "See full composition timeline"
+  };
 }
 
-const chapterTimelinePill = document.getElementById("chapter-timeline-pill");
-if (chapterTimelinePill) {
-  chapterTimelinePill.addEventListener("click", () => {
-    const targetTl = currentVolume === "bom" ? "bom" : "bible";
-    document.querySelectorAll(".tl-tab").forEach((t) => t.classList.toggle("active", t.dataset.tl === targetTl));
-    document.querySelectorAll(".timeline-track").forEach((tr) => tr.classList.toggle("active", tr.id === `tl-${targetTl}`));
-    switchView("origins");
-    setTimeout(() => {
-      document.querySelector(".timeline-section")?.scrollIntoView({ behavior: "smooth", block: "start" });
-    }, 80);
+const chapterMetaStrip = document.getElementById("chapter-meta-strip");
+function openOriginsTimeline() {
+  const targetTl = currentVolume === "bom" ? "bom" : "bible";
+  document.querySelectorAll(".tl-tab").forEach((t) => t.classList.toggle("active", t.dataset.tl === targetTl));
+  document.querySelectorAll(".timeline-track").forEach((tr) => tr.classList.toggle("active", tr.id === `tl-${targetTl}`));
+  switchView("origins", false, true);
+  requestAnimationFrame(() => {
+    document.querySelector(".timeline-section")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+}
+if (chapterMetaStrip) {
+  chapterMetaStrip.addEventListener("click", openOriginsTimeline);
+  chapterMetaStrip.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      openOriginsTimeline();
+    }
   });
 }
 
