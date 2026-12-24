@@ -99,7 +99,7 @@ const VERSE_ANALYSES = {
     actual: "Nebuchadnezzar installed Zedekiah as a vassal king in 597 BCE—AFTER Babylon had already besieged Jerusalem, looted the Temple, and deported King Jehoiachin and the elite (2 Kings 24:10–17).",
     body: [
       "Also note the 3-year math tension: Zedekiah's 1st year was 597 BCE, yet 1 Nephi 10:4 and 3 Nephi 1:1 place Jesus' birth 'six hundred years from the time that my father left Jerusalem.'",
-      "<strong>Rebuttal & Rational View:</strong> Apologists propose Lehi left *before* the 597 BCE deportation or used a 360-day prophetic year. However, 2 Kings 24:10–17 explicitly states Nebuchadnezzar besieged Jerusalem and deported Jehoiachin *before* installing Zedekiah—so there is no untouched, prosperous Jerusalem in 'the first year of Zedekiah.'"
+      "<strong>Rebuttal & Rational View:</strong> Apologists propose Lehi left <em>before</em> the 597 BCE deportation or used a 360-day prophetic year. However, 2 Kings 24:10–17 explicitly states Nebuchadnezzar besieged Jerusalem and deported Jehoiachin <em>before</em> installing Zedekiah—so there is no untouched, prosperous Jerusalem in 'the first year of Zedekiah.'"
     ],
     tags: ["Historical Anchor: 597 BCE", "2 Kings 24:10–17"]
   },
@@ -119,7 +119,7 @@ const VERSE_ANALYSES = {
     actual: "A pre-incarnate Jesus accompanied by 'twelve others' is a distinctively New Testament concept—absent from 600 BCE Israelite religion.",
     body: [
       "In 600 BCE Judah, 'Messiah' meant an anointed Davidic king, not a divine figure descending with twelve apostles.",
-      "<strong>Rebuttal & Rational View:</strong> Apologists argue Lehi received a unique prophetic preview of Jesus' ministry. Yet the *entire* pre-Christian Book of Mormon (600–1 BCE) speaks fluent New Testament theology—while Old Testament prophets in Jerusalem (Jeremiah, Ezekiel) never mention the name 'Jesus Christ' or twelve apostles once."
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue Lehi received a unique prophetic preview of Jesus' ministry. Yet the <em>entire</em> pre-Christian Book of Mormon (600–1 BCE) speaks fluent New Testament theology—while Old Testament prophets in Jerusalem (Jeremiah, Ezekiel) never mention the name 'Jesus Christ' or twelve apostles once."
     ],
     tags: ["Christological Anachronism", "600 BCE vs. 1st Century CE"]
   },
@@ -158,7 +158,7 @@ const VERSE_ANALYSES = {
     actual: "First, northwestern Arabia has NO perennial river emptying into the Red Sea (only dry seasonal wadis). Second, USARIEM/PubMed desert-march physiology shows heavy marching in desert heat requires 8–12+ liters of water per person per day (1–2 L/hr sweat rate)—making a ~200+ mile Arabah trek on foot without camels or controlled well tolls physiologically unfeasible.",
     body: [
       "Jerusalem to the Gulf of Aqaba via the ancient Arabah Road or King's Highway is ~200 miles (320 km), plus 3 days south (~250+ miles total). Military physiology studies (USARIEM; E.F. Adolph's desert research) establish that humans draw fluid loss disproportionately from blood plasma, hitting severe heat incapacitation within days when water is restricted—meaning each walker needs ~18–26 lbs of water per day.",
-      "Historically, long-distance desert crossings depended on dromedary camels (carrying 300–400 lbs each at 20–25 miles/day) and paying steep tolls at state/tribe-controlled desert wells. Yet 1 Nephi 2–7 never mentions camels or well tolls—even while Nephi and his brothers make two ~450–500 mile round trips back to Jerusalem! (Apologists note camels *could* be implied under 'provisions,' and cite Wadi Tayyib al-Ism ~75 mi south of Aqaba, though its small spring sinks into sand before reaching the sea.)"
+      "Historically, long-distance desert crossings depended on dromedary camels (carrying 300–400 lbs each at 20–25 miles/day) and paying steep tolls at state/tribe-controlled desert wells. Yet 1 Nephi 2–7 never mentions camels or well tolls—even while Nephi and his brothers make two ~450–500 mile round trips back to Jerusalem! (Apologists note camels <em>could</em> be implied under 'provisions,' and cite Wadi Tayyib al-Ism ~75 mi south of Aqaba, though its small spring sinks into sand before reaching the sea.)"
     ],
     tags: ["USARIEM / PubMed: 8–12 L/day", "~200 mi Arabah Route", "Camel Logistics (300–400 lbs)"]
   },
@@ -177,7 +177,7 @@ const VERSE_ANALYSES = {
     actual: "While 'like a river' echoes Isaiah 48:18, the paired phrase 'steadfast, and immovable' matches 1 Corinthians 15:58 in the King James Bible ('Be ye stedfast, unmoveable').",
     body: [
       "Phrases like 'like unto this river' (Isa 48:18) blend with 1 Cor 15:58 KJV ('Be ye stedfast, unmoveable').",
-      "<strong>Rebuttal & Rational View:</strong> While 'loose translation' tries to explain away KJV idioms, notice that 'steadfast, and immovable' is a *specifically Pauline* paired formula in 1 Cor 15:58—one more data point where 17th-century KJV New Testament cadence bleeds into 600 BCE speech."
+      "<strong>Rebuttal & Rational View:</strong> While 'loose translation' tries to explain away KJV idioms, notice that 'steadfast, and immovable' is a <em>specifically Pauline</em> paired formula in 1 Cor 15:58—one more data point where 17th-century KJV New Testament cadence bleeds into 600 BCE speech."
     ],
     tags: ["1 Cor 15:58 (KJV)", "Isaiah 48:18 Echo"]
   },
@@ -215,7 +215,7 @@ const VERSE_ANALYSES = {
     assumed: "A private military leader in Jerusalem kept a metal-plate copy of the entire Hebrew Torah plus Lehi's tribal genealogy back to Egypt.",
     actual: "In 600 BCE Judah, genealogical and Temple records were kept on papyrus/parchment in priestly archives (Ezra 2:62; Neh 7:64)—not on a private citizen's brass plates.",
     body: [
-      "Notice also: Lehi only learns he is a descendant of Joseph (Manasseh, Alma 10:3) *after* reading Laban's brass plates in 1 Nephi 5:14—meaning his family didn't even know their own tribal lineage until retrieving Laban's archive."
+      "Notice also: Lehi only learns he is a descendant of Joseph (Manasseh, Alma 10:3) <em>after</em> reading Laban's brass plates in 1 Nephi 5:14—meaning his family didn't even know their own tribal lineage until retrieving Laban's archive."
     ],
     tags: ["1 Nephi 3:1–3", "1 Nephi 5:14 (Lineage)", "Ezra 2:62"]
   },
@@ -224,7 +224,7 @@ const VERSE_ANALYSES = {
     assumed: "God naturally commanded Lehi to send his sons back for the brass plates after they reached the Valley of Lemuel.",
     actual: "Sending four young men ~200–250 miles back across the Negev/Arabah desert (an ~8–10 day trek each way, requiring 8–12 L/day of water per person) into a city Lehi just fled for his life (1 Ne 1:20; 2:1) creates a major logistical and narrative puzzle.",
     body: [
-      "Why didn't God instruct Lehi to obtain the records *before* leaving Jerusalem? Instead, Lehi's sons make a ~450–500 mile round trip back to Jerusalem with no camels, pack animals, or Nabatean/Edomite well-toll negotiations mentioned (1 Ne 3:4–9).",
+      "Why didn't God instruct Lehi to obtain the records <em>before</em> leaving Jerusalem? Instead, Lehi's sons make a ~450–500 mile round trip back to Jerusalem with no camels, pack animals, or Nabatean/Edomite well-toll negotiations mentioned (1 Ne 3:4–9).",
       "Faithful readers view this as a divine test of obedience and faith (v. 7). Critical readers note that oral/19th-century storytelling often compresses desert geography and physiological constraints."
     ],
     tags: ["1 Nephi 3:4–9", "~450–500 mi Round Trip", "Desert Water Logistics"]
@@ -254,7 +254,7 @@ const VERSE_ANALYSES = {
     assumed: "Laban was simply an irrational cartoon villain who hated Laman.",
     actual: "When a stranger walks into a Jerusalem commander's house right after the 597 BCE Babylonian siege and demands the state/family brass archive, Laban's suspicion ('thou art a robber') is completely plausible—and why didn't Laman offer to pay him first?",
     body: [
-      "Notice the sequence: Laman asks for the plates *empty-handed* (v. 11–13). Only *after* Laban threatens to kill him do the brothers think of going to get their family gold and silver (v. 16, 22)!"
+      "Notice the sequence: Laman asks for the plates <em>empty-handed</em> (v. 11–13). Only <em>after</em> Laban threatens to kill him do the brothers think of going to get their family gold and silver (v. 16, 22)!"
     ],
     tags: ["1 Nephi 3:13–15", "Narrative Sequence"]
   },
@@ -391,7 +391,7 @@ const VERSE_ANALYSES = {
     assumed: "Lehi's Tree of Life vision originated solely in 600 BCE Arabia.",
     actual: "Lucy Mack Smith's memoir records that Joseph Smith Sr. had a nearly identical dream in 1811 in New Hampshire: a barren desolate world, a narrow path, a river/stream, a rope/rod along the bank, a tree with dazzling white fruit (the love of God), and a spacious building full of mockers.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Apologists argue Joseph Sr. had a preparatory prophetic dream—or that Lucy Mack Smith (dictating in 1844–45, published 1853) unconsciously absorbed Book of Mormon language. That fails to explain why the *narrative structure* (desolate field, guide, stream, rope/rod, white fruit, mocking building) matches 1 Nephi 8 element-for-element; it is far more parsimonious that Joseph Jr. adapted his father's well-known family dream."
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue Joseph Sr. had a preparatory prophetic dream—or that Lucy Mack Smith (dictating in 1844–45, published 1853) unconsciously absorbed Book of Mormon language. That fails to explain why the <em>narrative structure</em> (desolate field, guide, stream, rope/rod, white fruit, mocking building) matches 1 Nephi 8 element-for-element; it is far more parsimonious that Joseph Jr. adapted his father's well-known family dream."
     ],
     tags: ["Joseph Smith Sr. (1811 Dream)", "Lucy Mack Smith Memoir", "1 Nephi 8:5–34"]
   },
@@ -403,7 +403,7 @@ const VERSE_ANALYSES = {
     actual: "Textual historians note this chapter (only 6 verses) was dictated in 1829 to explain D&C 10's solution to the 116 lost pages: the Small Plates cover the same era as the lost Book of Lehi so critics couldn't compare a re-translation.",
     body: [
       "In 1 Nephi 9:5, Nephi candidly writes: 'I know not' the wise purpose—mirroring Joseph Smith's own situation in 1829.",
-      "<strong>JSP Factoid & Rational View:</strong> Royal Skousen's Critical Text analysis of the Original Manuscript confirms Oliver Cowdery and the Whitmers wrote 1 Nephi *after* Moroni in late June 1829. Asking readers to believe a 600 BCE prophet engraved a duplicate 400-year record without knowing why—solely to solve an 1828 manuscript theft in New York—is classic post-hoc framing."
+      "<strong>JSP Factoid & Rational View:</strong> Royal Skousen's Critical Text analysis of the Original Manuscript confirms Oliver Cowdery and the Whitmers wrote 1 Nephi <em>after</em> Moroni in late June 1829. Asking readers to believe a 600 BCE prophet engraved a duplicate 400-year record without knowing why—solely to solve an 1828 manuscript theft in New York—is classic post-hoc framing."
     ],
     tags: ["D&C 10", "116 Lost Pages", "1 Nephi 9:3–5"]
   },
@@ -423,7 +423,7 @@ const VERSE_ANALYSES = {
     assumed: "Lehi prophetically saw the exact town where John would baptize.",
     actual: "The earliest Greek manuscripts of John 1:28 actually read 'Bethany beyond Jordan'—the church father Origen (~230 CE) changed it to 'Bethabara' because he couldn't find a Bethany on the Jordan, and the 1611 KJV followed Origen! Lehi in 600 BCE uses Origen's 3rd-century CE textual variant.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Some apologists argue 'Bethabara' was an ancient local ford name independent of John 1:28. Yet 'beyond Jordan' + 'Bethabara' is an *exact* 1611 KJV rendering of Origen's ~230 CE textual emendation (earliest Greek MSS P66, P75, Sinaiticus all read 'Bethany'). A 600 BCE prophet could not independently reproduce a 3rd-century CE Greek scribal guess."
+      "<strong>Rebuttal & Rational View:</strong> Some apologists argue 'Bethabara' was an ancient local ford name independent of John 1:28. Yet 'beyond Jordan' + 'Bethabara' is an <em>exact</em> 1611 KJV rendering of Origen's ~230 CE textual emendation (earliest Greek MSS P66, P75, Sinaiticus all read 'Bethany'). A 600 BCE prophet could not independently reproduce a 3rd-century CE Greek scribal guess."
     ],
     tags: ["John 1:28 Variant", "Origen (~230 CE)", "1611 KJV"]
   },
@@ -493,7 +493,7 @@ const VERSE_ANALYSES = {
     assumed: "A 600 BCE prophet foresaw 1492 and 1776 in detail.",
     actual: "1 Nephi 13:12–19 reads like an 1820s American patriotic sermon: 'a man among the Gentiles' (Columbus) inspired by the Spirit crosses 'many waters' to 'the seed of my brethren' (Native Americans), followed by Gentile 'multitudes' and the American Revolution ('mother Gentiles' vs. 'wrath of God').",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Apologists cite the accuracy of Columbus (v. 12) and the Revolutionary War (v. 16–19) as proof of prophecy. Notice the classic hallmark of <em>vaticinium ex eventu</em>: the 'prophecy' is hyper-specific for events *before* 1830 (Columbus, Pilgrims, 1776, Joseph Smith's translation) and turns completely vague immediately *after* 1830."
+      "<strong>Rebuttal & Rational View:</strong> Apologists cite the accuracy of Columbus (v. 12) and the Revolutionary War (v. 16–19) as proof of prophecy. Notice the classic hallmark of <em>vaticinium ex eventu</em>: the 'prophecy' is hyper-specific for events <em>before</em> 1830 (Columbus, Pilgrims, 1776, Joseph Smith's translation) and turns completely vague immediately <em>after</em> 1830."
     ],
     tags: ["Vaticinium ex Eventu", "Columbus & 1776", "1 Nephi 13:12–19"]
   },
@@ -502,7 +502,7 @@ const VERSE_ANALYSES = {
     assumed: "Early Christian priests conspired to delete huge doctrines from the Bible.",
     actual: "We now possess ~5,800 Greek NT manuscripts (back to ~125 CE) and the Dead Sea Scrolls (~250 BCE–68 CE), proving the biblical text was NOT systematically purged of 'plain and precious' Mormon doctrines—and 1 Nephi 13:23 still describes the Bible as 'the record of the Jews' in 19th-century terms.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Apologists point to minor textual variants (like John 8 or Mark 16:9–20) as 'missing plain and precious things.' That misses the scale of 1 Nephi 13:26: with 5,800+ Greek NT manuscripts and the Dead Sea Scrolls (~250 BCE), we can verify that *no* ancient conspiracy deleted temple endowments, pre-mortal existence, or baptism for the dead from the Bible."
+      "<strong>Rebuttal & Rational View:</strong> Apologists point to minor textual variants (like John 8 or Mark 16:9–20) as 'missing plain and precious things.' That misses the scale of 1 Nephi 13:26: with 5,800+ Greek NT manuscripts and the Dead Sea Scrolls (~250 BCE), we can verify that <em>no</em> ancient conspiracy deleted temple endowments, pre-mortal existence, or baptism for the dead from the Bible."
     ],
     tags: ["Dead Sea Scrolls", "5,800+ Greek NT MSS", "1 Nephi 13:26–29"]
   },
@@ -540,7 +540,7 @@ const VERSE_ANALYSES = {
   "1 Nephi 15:30": {
     title: "1820s Hellfire & Universalism Debate in 600 BCE",
     assumed: "600 BCE Jews believed in a Christian heaven/hell final judgment.",
-    actual: "In 600 BCE Israel, the dead went to *Sheol* (a shadowy underworld for everyone)—not an eternal lake of fire. 1 Nephi 15:30–36 ('awful hell,' 'endless torment,' 'eternal gulf') reflects 19th-century Methodist vs. Universalist debates.",
+    actual: "In 600 BCE Israel, the dead went to <em>Sheol</em> (a shadowy underworld for everyone)—not an eternal lake of fire. 1 Nephi 15:30–36 ('awful hell,' 'endless torment,' 'eternal gulf') reflects 19th-century Methodist vs. Universalist debates.",
     body: [
       "Notice how Nephi's brothers ask him to explain spiritual/literal hell (v. 31) in terms straight out of an 1820s camp meeting."
     ],
@@ -571,7 +571,7 @@ const VERSE_ANALYSES = {
     assumed: "1 Nephi 16:34 is either 100% invented or 100% proves the Book of Mormon.",
     actual: "Balanced reality: German archaeologists excavating the Bar'an Temple near Marib, Yemen uncovered 7th–6th century BCE limestone altars bearing the Epigraphic South Arabian tribal consonants 'NHM' (Nihm)—right along the ancient incense route where a caravan turns east toward Oman. Apologists consider this the strongest external match in the Book of Mormon.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Nahom (*NHM*) is genuinely the strongest external geographic match in the Book of Mormon. However, 'Nihm' is a common Semitic root (*nhm* = 'to comfort/mourn,' matching Ishmael's burial) already printed on 18th-century European maps (Carsten Niebuhr, 1774). One regional tribal name cannot outweigh dozens of systematic anachronisms (missing camels, steel bow, Liahona, Pleistocene horses, Deutero-Isaiah)."
+      "<strong>Rebuttal & Rational View:</strong> Nahom (<em>NHM</em>) is genuinely the strongest external geographic match in the Book of Mormon. However, 'Nihm' is a common Semitic root (<em>nhm</em> = 'to comfort/mourn,' matching Ishmael's burial) already printed on 18th-century European maps (Carsten Niebuhr, 1774). One regional tribal name cannot outweigh dozens of systematic anachronisms (missing camels, steel bow, Liahona, Pleistocene horses, Deutero-Isaiah)."
     ],
     tags: ["Bar'an Temple Altars (NHM)", "7th–6th Century BCE Yemen", "1 Nephi 16:34"]
   },
@@ -609,9 +609,9 @@ const VERSE_ANALYSES = {
   "1 Nephi 18:25": {
     title: "Wild Cows, Oxen, Asses, Horses & Goats Waiting in Pre-Columbian America",
     assumed: "North/South America had wild cows, oxen, horses, asses, and goats in 590 BCE.",
-    actual: "Mainstream paleontology is unanimous: native American horses (*Equus*) and Pleistocene megafauna went extinct ~10,000–12,000 years ago, and domestic cows, oxen, asses, and goats did not exist in the Americas until Europeans arrived after 1492.",
+    actual: "Mainstream paleontology is unanimous: native American horses (<em>Equus</em>) and Pleistocene megafauna went extinct ~10,000–12,000 years ago, and domestic cows, oxen, asses, and goats did not exist in the Americas until Europeans arrived after 1492.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Apologists invoke 'loan-shifting' (e.g. 'horse' = tapir/deer) or isolated post-Pleistocene survival pockets. Both fail together: (1) 1 Nephi 18:25 lists *six* specific Old World farm animals side-by-side (cow, ox, ass, horse, goat, wild goat), matching 19th-century New York farms; (2) mainstream paleontology finds zero domesticated horses or cattle in the Americas between ~10,000 BCE and 1493 CE."
+      "<strong>Rebuttal & Rational View:</strong> Apologists invoke 'loan-shifting' (e.g. 'horse' = tapir/deer) or isolated post-Pleistocene survival pockets. Both fail together: (1) 1 Nephi 18:25 lists <em>six</em> specific Old World farm animals side-by-side (cow, ox, ass, horse, goat, wild goat), matching 19th-century New York farms; (2) mainstream paleontology finds zero domesticated horses or cattle in the Americas between ~10,000 BCE and 1493 CE."
     ],
     tags: ["Pleistocene Extinction (~10,000 BCE)", "Loan-Shifting Debate", "1 Nephi 18:25"]
   },
@@ -642,7 +642,7 @@ const VERSE_ANALYSES = {
     assumed: "All 66 chapters of Isaiah were written by the 8th-century BCE prophet Isaiah and were on Laban's brass plates in 597 BCE.",
     actual: "Overwhelming mainstream biblical scholarship divides Isaiah into First Isaiah (ch. 1–39, ~740–700 BCE) and Second/Deutero-Isaiah (ch. 40–55, ~540 BCE)—written during the Babylonian Exile, naming Persian King Cyrus (Isa 44:28–45:1) ~60 years AFTER Lehi left Jerusalem! Even more telling: 1 Nephi 20 quotes Isaiah 48 verbatim from the 1611 King James Version, including KJV italic words and translation artifacts.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Apologists defend single-author Isaiah (8th-century prophecy naming Cyrus 150 years early) plus 'loose translation' using KJV text. That fails because Isaiah 40–55 *presupposes* Jerusalem is already destroyed and addresses Babylonian exiles in the present tense—and 1 Nephi 20–21 copies 1611 KJV translation artifacts where the Dead Sea Scrolls (1QIsa-a) actually read differently."
+      "<strong>Rebuttal & Rational View:</strong> Apologists defend single-author Isaiah (8th-century prophecy naming Cyrus 150 years early) plus 'loose translation' using KJV text. That fails because Isaiah 40–55 <em>presupposes</em> Jerusalem is already destroyed and addresses Babylonian exiles in the present tense—and 1 Nephi 20–21 copies 1611 KJV translation artifacts where the Dead Sea Scrolls (1QIsa-a) actually read differently."
     ],
     tags: ["Deutero-Isaiah (~540 BCE)", "1611 KJV Verbatim", "1 Nephi 20 / Isa 48"]
   },
@@ -673,7 +673,7 @@ const VERSE_ANALYSES = {
     assumed: "Nephi is quoting Moses from the brass plates.",
     actual: "1 Nephi 22:20 ('A prophet shall the Lord your God raise up unto you, like unto me; him shall ye hear in all things whatsoever he shall say unto you. And it shall come to pass that all those who will not hear that prophet shall be cut off from among the people') matches Peter's New Testament paraphrase in Acts 3:22–23 (KJV) word-for-word—not the wording of Deuteronomy 18:15–19!",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Apologists argue Malachi and Nephi drew from a common lost source, or Joseph used KJV Acts 3:22 to render a similar prophecy. Yet Acts 3:22–23 is Peter's *unique Greek paraphrase* combining Deut 18:15–19 with Lev 23:29—so Nephi in 590 BCE quoting Peter's 1st-century CE synthesis word-for-word in KJV English is a textbook anachronism."
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue Malachi and Nephi drew from a common lost source, or Joseph used KJV Acts 3:22 to render a similar prophecy. Yet Acts 3:22–23 is Peter's <em>unique Greek paraphrase</em> combining Deut 18:15–19 with Lev 23:29—so Nephi in 590 BCE quoting Peter's 1st-century CE synthesis word-for-word in KJV English is a textbook anachronism."
     ],
     tags: ["Acts 3:22–23 (KJV) vs. Deut 18", "1 Nephi 22:20–21"]
   },
@@ -684,7 +684,7 @@ const VERSE_ANALYSES = {
     assumed: "The Americas were empty of other nations until Lehi arrived, or the verse only meant 'hidden from Europe.'",
     actual: "2 Nephi 1:8–9 explicitly states God 'kept [this land] as yet from the knowledge of other nations' so Lehi's seed could 'possess it unto themselves.' This directly contradicts Neo-Apologist Limited Geography models claiming millions of pre-existing Indigenous peoples lived alongside Lehi.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Camp 2 apologists argue 'other nations' only meant *Old World* nations, not Indigenous Americans already there. Yet verse 9 says if they keep the commandments 'none other nation shall possess this land'—a hemispheric, empty-continent premise that matches 1820s Mound Builder beliefs, not pre-Columbian Mesoamerica."
+      "<strong>Rebuttal & Rational View:</strong> Camp 2 apologists argue 'other nations' only meant <em>Old World</em> nations, not Indigenous Americans already there. Yet verse 9 says if they keep the commandments 'none other nation shall possess this land'—a hemispheric, empty-continent premise that matches 1820s Mound Builder beliefs, not pre-Columbian Mesoamerica."
     ],
     tags: ["2 Nephi 1:8–11", "Limited Geography Tension"]
   },
@@ -693,7 +693,7 @@ const VERSE_ANALYSES = {
     assumed: "Ancient Hebrew poetry about death.",
     actual: "Lehi's dying speech in 580 BCE ('from whence no traveler can return') closely echoes Hamlet Act III, Scene 1 ('The undiscovered country from whose bourn no traveller returns')—written by William Shakespeare ~1600 CE.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Apologists cite Job 10:21 ('I shall not return... land of darkness') as an ancient parallel. Yet Job never uses the phrase 'from whence no traveler can return'—that exact idiom is distinctively Elizabethan English from *Hamlet*, surfacing via 'loose translation' or 19th-century composition."
+      "<strong>Rebuttal & Rational View:</strong> Apologists cite Job 10:21 ('I shall not return... land of darkness') as an ancient parallel. Yet Job never uses the phrase 'from whence no traveler can return'—that exact idiom is distinctively Elizabethan English from <em>Hamlet</em>, surfacing via 'loose translation' or 19th-century composition."
     ],
     tags: ["Shakespeare: Hamlet 3.1", "Job 10:21 Comparison", "2 Nephi 1:14"]
   },
@@ -709,7 +709,7 @@ const VERSE_ANALYSES = {
   "2 Nephi 2:17": {
     title: "Lucifer as a Fallen Angel in Eden — Post-Exilic & Miltonic Development",
     assumed: "Ancient Israelites in 600 BCE knew the Eden serpent was a fallen angel named Lucifer.",
-    actual: "In Genesis 3, the serpent is simply 'more subtil than any beast of the field'—never called Satan or a fallen angel. Identifying the Eden serpent as a fallen angel ('Lucifer' / 'devil') developed centuries later in intertestamental Judaism, Revelation 12:9, and Milton's *Paradise Lost* (1667).",
+    actual: "In Genesis 3, the serpent is simply 'more subtil than any beast of the field'—never called Satan or a fallen angel. Identifying the Eden serpent as a fallen angel ('Lucifer' / 'devil') developed centuries later in intertestamental Judaism, Revelation 12:9, and Milton's <em>Paradise Lost</em> (1667).",
     body: [
       "<strong>Rebuttal & Rational View:</strong> Apologists assume Adam/Lehi had 'restored' knowledge lost from Genesis. Yet no pre-exilic Hebrew text connects 'Lucifer' (Isa 14:12, actually mocking Babylon's king) with Genesis 3's serpent—making 2 Nephi 2:17–18 a textbook post-biblical synthesis."
     ],
@@ -720,7 +720,7 @@ const VERSE_ANALYSES = {
     assumed: "Joseph of Egypt accurately foresaw Joseph Smith Jr. by name 3,500 years in advance.",
     actual: "2 Nephi 3:15 ('his name shall be called after me; and it shall be after the name of his father') inserts an explicit prophecy of Joseph Smith Jr., son of Joseph Smith Sr., into a speech attributed to Joseph of Egypt—completely absent from Genesis 37–50.",
     body: [
-      "<strong>JSP Factoid & Rational View:</strong> Dictated in late June 1829, Joseph Smith literally wrote himself into ancient scripture as a 'choice seer' greater than Moses (v. 9–11). In historical-critical scholarship, self-naming prophecies written *during* the subject's lifetime are the clearest signature of *vaticinium ex eventu*."
+      "<strong>JSP Factoid & Rational View:</strong> Dictated in late June 1829, Joseph Smith literally wrote himself into ancient scripture as a 'choice seer' greater than Moses (v. 9–11). In historical-critical scholarship, self-naming prophecies written <em>during</em> the subject's lifetime are the clearest signature of <em>vaticinium ex eventu</em>."
     ],
     tags: ["Vaticinium ex Eventu", "Genesis 37–50", "2 Nephi 3:6–15"]
   },
@@ -754,7 +754,7 @@ const VERSE_ANALYSES = {
   "2 Nephi 6:7": {
     title: "Jacob Quotes Deutero-Isaiah (Isaiah 49:22–26) ~540 BCE",
     assumed: "Jacob read Isaiah 49–52 from 600 BCE brass plates.",
-    actual: "2 Nephi 6–8 quotes Isaiah 49:22–26, Isaiah 50, and Isaiah 51–52:2—all part of Deutero-Isaiah (ch. 40–55), composed in Babylon ~540 BCE decades *after* Lehi left Jerusalem, reproduced verbatim from the 1611 KJV.",
+    actual: "2 Nephi 6–8 quotes Isaiah 49:22–26, Isaiah 50, and Isaiah 51–52:2—all part of Deutero-Isaiah (ch. 40–55), composed in Babylon ~540 BCE decades <em>after</em> Lehi left Jerusalem, reproduced verbatim from the 1611 KJV.",
     body: [
       "<strong>Rebuttal & Rational View:</strong> Notice 2 Nephi 6:7–18 splices Isaiah 49:22–23 into Jacob's sermon with KJV italics intact—the same chronological barrier as 1 Nephi 20–21."
     ],
@@ -783,23 +783,23 @@ const VERSE_ANALYSES = {
     assumed: "Jacob preached an ancient Hebrew sermon in ~550 BCE.",
     actual: "2 Nephi 9 blends 19th-century Methodist atonement theory ('infinite atonement,' v. 7), Revelation 20:10 ('lake of fire and brimstone,' v. 16), and a word-for-word quote of Paul's Romans 8:6 KJV ('to be carnally-minded is death, and to be spiritually-minded is life eternal,' v. 39).",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> 'Carnally-minded' (Greek *phronēma tēs sarkos*) is Paul's signature theological vocabulary in Romans 8—impossible to explain as a coincidence 600 years earlier."
+      "<strong>Rebuttal & Rational View:</strong> 'Carnally-minded' (Greek <em>phronēma tēs sarkos</em>) is Paul's signature theological vocabulary in Romans 8—impossible to explain as a coincidence 600 years earlier."
     ],
     tags: ["Romans 8:6 (KJV)", "Revelation 20:10", "2 Nephi 9:7–39"]
   },
   "2 Nephi 10:3": {
     title: "An Angel Reveals the Greek Title 'Christ' in ~550 BCE",
     assumed: "Ancient Israelites used the name 'Christ' before Greek influence.",
-    actual: "Jacob announces an angel told him 'last night' that the Messiah's name would be 'Christ'—a *Greek* translation (*Christos*) of Hebrew *Mashiach*, which didn't enter Jewish usage until centuries after Alexander the Great (332 BCE).",
+    actual: "Jacob announces an angel told him 'last night' that the Messiah's name would be 'Christ'—a <em>Greek</em> translation (<em>Christos</em>) of Hebrew <em>Mashiach</em>, which didn't enter Jewish usage until centuries after Alexander the Great (332 BCE).",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Apologists argue Joseph Smith translated the Hebrew word for 'Anointed One' into English as 'Christ.' Yet 2 Nephi 10:3 treats 'Christ' as a *newly revealed proper name* given by an angel 'last night'—and 2 Nephi 25:19 gives 'Jesus Christ' as his explicit name."
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue Joseph Smith translated the Hebrew word for 'Anointed One' into English as 'Christ.' Yet 2 Nephi 10:3 treats 'Christ' as a <em>newly revealed proper name</em> given by an angel 'last night'—and 2 Nephi 25:19 gives 'Jesus Christ' as his explicit name."
     ],
     tags: ["Greek: Christos", "2 Nephi 10:3", "2 Nephi 25:19"]
   },
   "2 Nephi 10:11": {
     title: "\"No Kings Upon the Land\" — 1820s American Anti-Monarchy Sentiment",
     assumed: "A 550 BCE prophecy about America.",
-    actual: "2 Nephi 10:11 promises 'there shall be no kings upon the land'—reflecting 1820s Jacksonian American republicanism, even though **Nephi himself** was just crowned king in 2 Nephi 5:18 and later Nephites were ruled by King Mosiah and King Benjamin!",
+    actual: "2 Nephi 10:11 promises 'there shall be no kings upon the land'—reflecting 1820s Jacksonian American republicanism, even though *<em>Nephi himself</em>* was just crowned king in 2 Nephi 5:18 and later Nephites were ruled by King Mosiah and King Benjamin!",
     body: [
       "<strong>Rebuttal & Rational View:</strong> Notice the internal tension: Jacob declares 'no kings' on the promised land just five chapters after Nephi became king—because 2 Nephi 10:10–14 is addressing 1820s American Gentile readers."
     ],
@@ -819,7 +819,7 @@ const VERSE_ANALYSES = {
     assumed: "Nephi translated Isaiah directly from 600 BCE brass plates.",
     actual: "2 Nephi 12–24 reproduces Isaiah 2–14 from the 1611 King James Bible—retaining KJV italic additions and translation choices. In 2 Nephi 12:16 (Isa 2:16), the text keeps BOTH the Greek Septuagint reading ('ships of the sea') AND the KJV reading ('pleasant pictures').",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Apologists cite 2 Nephi 12:16's dual phrasing as evidence of a 'superior' ancient brass-plate text. Yet across all 13 chapters, 2 Nephi preserves unique 1611 KJV errors and italicized filler words (words *not* in the Hebrew text) verbatim."
+      "<strong>Rebuttal & Rational View:</strong> Apologists cite 2 Nephi 12:16's dual phrasing as evidence of a 'superior' ancient brass-plate text. Yet across all 13 chapters, 2 Nephi preserves unique 1611 KJV errors and italicized filler words (words <em>not</em> in the Hebrew text) verbatim."
     ],
     tags: ["1611 KJV Italics", "Septuagint vs. Masoretic", "2 Nephi 12–24"]
   },
@@ -862,7 +862,7 @@ const VERSE_ANALYSES = {
   "2 Nephi 17:14": {
     title: "Isaiah 7:14 — Hebrew 'Young Woman' (Almah) vs. Greek 'Virgin' (Parthenos)",
     assumed: "Isaiah 7:14 was originally a direct prophecy of Mary's virgin birth.",
-    actual: "In 735 BCE Hebrew, Isaiah 7:14 uses *almah* ('young woman of marriageable age'), referring to a child born during King Ahaz's Syro-Ephraimite crisis (v. 15–16). It only became 'virgin' centuries later in the Greek Septuagint (*parthenos*) and Matthew 1:23.",
+    actual: "In 735 BCE Hebrew, Isaiah 7:14 uses <em>almah</em> ('young woman of marriageable age'), referring to a child born during King Ahaz's Syro-Ephraimite crisis (v. 15–16). It only became 'virgin' centuries later in the Greek Septuagint (<em>parthenos</em>) and Matthew 1:23.",
     body: [
       "<strong>Rebuttal & Rational View:</strong> Because 2 Nephi 17:14 copies 1611 KJV 'virgin,' it reads Matthew's later Christian interpretation back into 600 BCE brass plates."
     ],
@@ -925,7 +925,7 @@ const VERSE_ANALYSES = {
   "2 Nephi 24:12": {
     title: "\"O Lucifer, Son of the Morning!\" — A Latin Vulgate Mistranslation About Babylon's King",
     assumed: "Isaiah 14:12 is about the fall of Satan ('Lucifer').",
-    actual: "In Hebrew, Isaiah 14:12 reads *helel ben shachar* ('shining one / morning star / Venus'), part of a political taunt against the **King of Babylon** (v. 4). Jerome's 4th-century Latin Vulgate translated 'morning star' as *lucifer* ('light-bearer'), and the 1611 KJV capitalized it as 'Lucifer.'",
+    actual: "In Hebrew, Isaiah 14:12 reads <em>helel ben shachar</em> ('shining one / morning star / Venus'), part of a political taunt against the *<em>King of Babylon</em>* (v. 4). Jerome's 4th-century Latin Vulgate translated 'morning star' as <em>lucifer</em> ('light-bearer'), and the 1611 KJV capitalized it as 'Lucifer.'",
     body: [
       "<strong>Rebuttal & Rational View:</strong> A 600 BCE brass-plate text could not contain a 4th-century CE Latin Vulgate proper noun ('Lucifer') capitalized by 1611 English translators."
     ],
@@ -934,9 +934,9 @@ const VERSE_ANALYSES = {
   "2 Nephi 25:19": {
     title: "Explicitly Naming 'Jesus Christ' in ~550 BCE",
     assumed: "Pre-Christian prophets knew the exact name 'Jesus Christ.'",
-    actual: "2 Nephi 25:19 declares 'his name shall be Jesus Christ, the Son of God.' 'Jesus' (*Iēsous*) is the Greek transliteration of Hebrew *Yeshua*, and 'Christ' (*Christos*) is Greek for *Mashiach*—a bilingual Greek hybrid name unknown in 550 BCE Judah.",
+    actual: "2 Nephi 25:19 declares 'his name shall be Jesus Christ, the Son of God.' 'Jesus' (<em>Iēsous</em>) is the Greek transliteration of Hebrew <em>Yeshua</em>, and 'Christ' (<em>Christos</em>) is Greek for <em>Mashiach</em>—a bilingual Greek hybrid name unknown in 550 BCE Judah.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Invoking 'loose translation' fails here because the verse explicitly claims the *name itself* ('his name shall be Jesus Christ') was revealed to Nephi."
+      "<strong>Rebuttal & Rational View:</strong> Invoking 'loose translation' fails here because the verse explicitly claims the <em>name itself</em> ('his name shall be Jesus Christ') was revealed to Nephi."
     ],
     tags: ["Greek Hybrid: Jesus Christ", "2 Nephi 25:19"]
   },
@@ -952,7 +952,7 @@ const VERSE_ANALYSES = {
   "2 Nephi 27:15": {
     title: "Reenacting Martin Harris & Charles Anthon (1828) Inside Isaiah 29",
     assumed: "Isaiah 29:11–12 predicted Martin Harris taking characters to Professor Charles Anthon.",
-    actual: "2 Nephi 27:12–20 rewrites Isaiah 29:11–12 to insert the Three Witnesses (v. 12) and Martin Harris's 1828 visit to Columbia professor Charles Anthon ('I cannot read a sealed book,' v. 15–18)—written in June 1829 *after* the event occurred.",
+    actual: "2 Nephi 27:12–20 rewrites Isaiah 29:11–12 to insert the Three Witnesses (v. 12) and Martin Harris's 1828 visit to Columbia professor Charles Anthon ('I cannot read a sealed book,' v. 15–18)—written in June 1829 <em>after</em> the event occurred.",
     body: [
       "<strong>JSP Factoid & Rational View:</strong> In Isaiah 29, 'the vision of all is become unto you as the words of a book that is sealed' was Isaiah's metaphor for 8th-century BCE spiritual blindness in Jerusalem—not a 19th-century New York professor inspecting 'reformed Egyptian' characters."
     ],
@@ -963,7 +963,7 @@ const VERSE_ANALYSES = {
     assumed: "A 550 BCE prophecy about distant churches.",
     actual: "2 Nephi 28:8–22 attacks 'Eat, drink, and be merry' (1 Cor 15:32 / Luke 12:19) and 'there is no hell' (v. 22)—directly targeting 1820s New York Universalists, Methodists, and rival denominations ('built up to get gain').",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Pre-exilic Israelite religion had no doctrine of eternal hellfire (the dead went to *Sheol*)—so 'there is no hell' was an 1820s Protestant theological debate, not a 550 BCE Nephite heresy."
+      "<strong>Rebuttal & Rational View:</strong> Pre-exilic Israelite religion had no doctrine of eternal hellfire (the dead went to <em>Sheol</em>)—so 'there is no hell' was an 1820s Protestant theological debate, not a 550 BCE Nephite heresy."
     ],
     tags: ["1820s Universalism", "1 Cor 15:32", "2 Nephi 28:8–22"]
   },
@@ -972,14 +972,14 @@ const VERSE_ANALYSES = {
     assumed: "Nephi foresaw modern Christians rejecting the Book of Mormon.",
     actual: "2 Nephi 29:3–10 directly answers the #1 objection Joseph Smith heard in Palmyra in 1828–1829 ('We have got a Bible, and there cannot be any more Bible').",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Notice the word 'Bible' (from Greek *ta biblia*, 'the books')—a post-biblical term that didn't exist in 550 BCE."
+      "<strong>Rebuttal & Rational View:</strong> Notice the word 'Bible' (from Greek <em>ta biblia</em>, 'the books')—a post-biblical term that didn't exist in 550 BCE."
     ],
     tags: ["1829 Palmyra Objections", "Greek: ta biblia", "2 Nephi 29:3–10"]
   },
   "2 Nephi 30:6": {
     title: "1830 'White and Delightsome' → 1840 'Pure' → 1920 'White' → 1981 'Pure'",
     assumed: "2 Nephi 30:6 always meant 'pure and delightsome.'",
-    actual: "The 1830 first edition read 'they shall be a **white** and a delightsome people' (matching 2 Nephi 5:21's skin-color curse). Joseph Smith changed it to 'pure' in 1840, later LDS editions reverted it to 'white' in 1920, and the Church changed it back to 'pure' in 1981.",
+    actual: "The 1830 first edition read 'they shall be a *<em>white</em>* and a delightsome people' (matching 2 Nephi 5:21's skin-color curse). Joseph Smith changed it to 'pure' in 1840, later LDS editions reverted it to 'white' in 1920, and the Church changed it back to 'pure' in 1981.",
     body: [
       "<strong>JSP Factoid & Rational View:</strong> This documented textual edit proves the 1830 Book of Mormon originally taught literal skin-color whitening upon conversion—before modern racial sensibilities prompted the 1981 change."
     ],
@@ -990,7 +990,7 @@ const VERSE_ANALYSES = {
     assumed: "Ancient Israelites practiced Christian baptism in the name of the Son.",
     actual: "2 Nephi 31:7–20 teaches Christian baptism 'in the name of my Beloved Son,' 'baptism of fire and of the Holy Ghost' (Matt 3:11), and 'strait and narrow path' (Matt 7:14)—centuries before John the Baptist or Christian baptism existed.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> In 550 BCE Judah, ritual washings (*mikveh*) were for Levitical purity, not one-time Christian initiation into Jesus' name."
+      "<strong>Rebuttal & Rational View:</strong> In 550 BCE Judah, ritual washings (<em>mikveh</em>) were for Levitical purity, not one-time Christian initiation into Jesus' name."
     ],
     tags: ["Matthew 3:11 & 7:14", "2 Nephi 31:7–20"]
   },
@@ -1006,9 +1006,9 @@ const VERSE_ANALYSES = {
   "2 Nephi 33:14": {
     title: "\"Pleasing Bar of the Great Jehovah\" — Closing 2 Nephi With KJV & Jacob 6:13",
     assumed: "Nephi's independent 550 BCE farewell.",
-    actual: "2 Nephi 33:14–15 closes with 'the pleasing bar of the great Jehovah'—echoing Jacob 6:13 (which was dictated *earlier* in 1829 on the Small Plates!) and using 'Jehovah,' an early-modern European hybrid misreading of the Hebrew Tetragrammaton (YHWH).",
+    actual: "2 Nephi 33:14–15 closes with 'the pleasing bar of the great Jehovah'—echoing Jacob 6:13 (which was dictated <em>earlier</em> in 1829 on the Small Plates!) and using 'Jehovah,' an early-modern European hybrid misreading of the Hebrew Tetragrammaton (YHWH).",
     body: [
-      "<strong>JSP Factoid & Rational View:</strong> 'Jehovah' was coined by medieval/Renaissance Christian scholars combining YHWH's consonants with *Adonai*'s vowels—a pronunciation never used in 550 BCE Israel."
+      "<strong>JSP Factoid & Rational View:</strong> 'Jehovah' was coined by medieval/Renaissance Christian scholars combining YHWH's consonants with <em>Adonai</em>'s vowels—a pronunciation never used in 550 BCE Israel."
     ],
     tags: ["Tetragrammaton (YHWH)", "Jacob 6:13", "2 Nephi 33:14–15"]
   },
@@ -1019,16 +1019,16 @@ const VERSE_ANALYSES = {
     assumed: "Nephites naturally named kings after Nephi.",
     actual: "Jacob 1:11 institutes a hereditary Nephite monarchy ('Second Nephi, Third Nephi')—directly contradicting Jacob's own sermon five chapters earlier in 2 Nephi 10:11 ('there shall be no kings upon the land'), and consecrating Jacob and Joseph as priests despite being from Manasseh (Alma 10:3), not Levi.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Apologists argue 2 Nephi 10:11 only meant *Gentile* kings in the modern US. Yet 2 Nephi 10:10–14 explicitly refers to 'this land' broadly—and the shift between 2 Nephi 10 (1820s American anti-monarchy) and Jacob 1 (Israelite-style kings) reflects shifting 1829 narrative framing."
+      "<strong>Rebuttal & Rational View:</strong> Apologists argue 2 Nephi 10:11 only meant <em>Gentile</em> kings in the modern US. Yet 2 Nephi 10:10–14 explicitly refers to 'this land' broadly—and the shift between 2 Nephi 10 (1820s American anti-monarchy) and Jacob 1 (Israelite-style kings) reflects shifting 1829 narrative framing."
     ],
     tags: ["2 Nephi 10:11 vs. Jacob 1:11", "Alma 10:3 (Manasseh)"]
   },
   "Jacob 2:24": {
     title: "Condemning David & Solomon's Polygamy — Direct Contradiction With D&C 132",
     assumed: "Jacob 2:30 leaves an open door for Joseph Smith's later polygamy revelation (D&C 132).",
-    actual: "Jacob 2:24 explicitly declares David and Solomon's many wives and concubines 'abominable before me, saith the Lord,' and v. 27 commands 'there shall not any man among you have save it be one wife; and concubines he shall have none.' Yet D&C 132:38–39 (1843) states God *gave* David and Solomon their wives and concubines and they did *not* sin (except Uriah).",
+    actual: "Jacob 2:24 explicitly declares David and Solomon's many wives and concubines 'abominable before me, saith the Lord,' and v. 27 commands 'there shall not any man among you have save it be one wife; and concubines he shall have none.' Yet D&C 132:38–39 (1843) states God <em>gave</em> David and Solomon their wives and concubines and they did <em>not</em> sin (except Uriah).",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Apologists cite Jacob 2:30 ('if I will... raise up seed unto me, I will command my people'). That fails on two counts: (1) Jacob 2:24–27 calls David and Solomon's polygamy an *uncommanded abomination*, which D&C 132:39 flatly reverses; (2) in 1829, Joseph Smith condemned polygamy alongside 1820s Protestant norms, before adopting plural marriage in Nauvoo (1841–1843)."
+      "<strong>Rebuttal & Rational View:</strong> Apologists cite Jacob 2:30 ('if I will... raise up seed unto me, I will command my people'). That fails on two counts: (1) Jacob 2:24–27 calls David and Solomon's polygamy an <em>uncommanded abomination</em>, which D&C 132:39 flatly reverses; (2) in 1829, Joseph Smith condemned polygamy alongside 1820s Protestant norms, before adopting plural marriage in Nauvoo (1841–1843)."
     ],
     tags: ["Jacob 2:24–30 vs. D&C 132", "1829 vs. 1843 Theology"]
   },
@@ -1100,7 +1100,7 @@ const VERSE_ANALYSES = {
     assumed: "Nephites farmed Old World grains and herded horses and cattle in 420 BCE America.",
     actual: "Enos 1:20–21 claims Nephites raised 'all manner of grain... flocks of all manner of cattle of every kind, and goats, and wild goats, and also many horses'—even though native American horses went extinct ~10,000 BCE and domestic cattle/goats arrived with Europeans after 1492.",
     body: [
-      "<strong>Rebuttal & Rational View:</strong> Apologists invoke 'loan-shifting' (e.g., 'horse' = tapir/deer). Yet Enos 1:21 lists *four* distinct Old World domesticates plus 'all manner of grain' (before European wheat/barley), matching 19th-century New York farming."
+      "<strong>Rebuttal & Rational View:</strong> Apologists invoke 'loan-shifting' (e.g., 'horse' = tapir/deer). Yet Enos 1:21 lists <em>four</em> distinct Old World domesticates plus 'all manner of grain' (before European wheat/barley), matching 19th-century New York farming."
     ],
     tags: ["Pleistocene Extinction (~10,000 BCE)", "Loan-Shifting Debate", "Enos 1:20–21"]
   },
@@ -1791,6 +1791,16 @@ function renderCurrentChapterSelectionOnly() {
   saveSpot();
 }
 
+function formatBodyParagraph(p, book, chapter) {
+  const match = p.match(/^<strong>([^<]+):<\/strong>\s*(.*)$/);
+  if (match) {
+    const label = match[1];
+    const rest = annotateText(match[2], book, chapter);
+    return `<div class="rebuttal-box"><span class="compare-label">${label}</span>${rest}</div>`;
+  }
+  return `<p>${annotateText(p, book, chapter)}</p>`;
+}
+
 function renderRightPanel(chObj, analyzedVerses) {
   const ref = `${currentBook} ${currentChapter}:${selectedVerse}`;
   const analysis = VERSE_ANALYSES[ref];
@@ -1826,7 +1836,7 @@ function renderRightPanel(chObj, analyzedVerses) {
         </div>
       </div>
       <div class="insight-body">
-        ${analysis.body.map((p) => `<p>${annotateText(p, currentBook, currentChapter)}</p>`).join("")}
+        ${analysis.body.map((p) => formatBodyParagraph(p, currentBook, currentChapter)).join("")}
       </div>
       <div class="meta-pills">
         ${analysis.tags.map((t) => `<span class="meta-pill">${annotateText(t, currentBook, currentChapter)}</span>`).join("")}
