@@ -1787,3 +1787,38 @@ body.dark .verdict-fit {
     max-height: 160px;
   }
 }
+
+/* How strong a point is, 1 to 5 */
+.strength-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+}
+.strength-dots {
+  display: inline-flex;
+  gap: 4px;
+}
+.strength-dots i {
+  width: 18px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--border);
+}
+.strength-dots i.on {
+  background: var(--accent);
+}
+.strength-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.strength-favor .strength-label {
+  color: #2f7d4f;
+}
+body.dark .strength-favor .strength-label {
+  color: #7fd3a0;
+}
+
+.top-notes-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; align-items: start; }
+@media (max-width: 800px) { .top-notes-grid { grid-template-columns: 1fr; } }

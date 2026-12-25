@@ -234,17 +234,17 @@ export default function BookOfMormon() {
           </div>
         </Proof>
 
-        <Proof n={10} title="Chapter-by-chapter textual findings (1 Nephi – Enos)"
-          lede={<>A brief summary of what emerges when reading 1 Nephi, 2 Nephi, Jacob, and Enos line by line against primary manuscripts, archaeology, and 1820s history.</>}
-          sources={<>Full verse-by-verse breakdown in the <Src href="/scripture/">Critical Scripture Reader</Src>; primary manuscripts at <Src href="https://www.josephsmithpapers.org/paper-summary/original-manuscript-of-the-book-of-mormon-circa-12-april-1828-circa-1-july-1829/1">Joseph Smith Papers</Src>.</>}
+        <Proof n={10} title="Every book, chapter by chapter (1 Nephi to Moroni)"
+          lede={<>The whole text, read verse by verse against the King James Bible, the early manuscripts, archaeology and the newspapers and sermons of Joseph Smith’s day.</>}
+          sources={<>Verse notes with sources in the <Src href="/scripture/">Critical Scripture Reader</Src>; manuscripts at the <Src href="https://www.josephsmithpapers.org/paper-summary/original-manuscript-of-the-book-of-mormon-circa-12-april-1828-circa-1-july-1829/1">Joseph Smith Papers</Src>.</>}
         >
           <div className="mini-grid">
-            <div className="mini"><div className="big">1829</div><h4>Dictated last (Mosiah Priority)</h4><p>1 Nephi–Enos were dictated in late June 1829 <em>after</em> Mosiah–Moroni to replace the lost 116 pages—explaining 1 Nephi 1:20’s thesis, ch. 6 &amp; 9’s “two sets of plates,” and 2 Nephi 27’s reenactment of Martin Harris’s 1828 visit to Charles Anthon.</p></div>
-            <div className="mini"><div className="big">KJV</div><h4>1611 text &amp; post-exilic quotes</h4><p>600–420 BCE prophets quote post-exilic Deutero-Isaiah (1 Ne 20–21; 2 Ne 6–8), Malachi 4:1 (1 Ne 22:15), Origen’s ~230 CE “Bethabara” variant (1 Ne 10:9), <em>Hamlet</em> (2 Ne 1:14), Latin “Lucifer” (2 Ne 24:12), Romans 7–8, Revelation 15:3, Luke 17:19 (Enos 1:8), and French “adieu” (Jacob 7:27).</p></div>
-            <div className="mini"><div className="big">1830→</div><h4>Theological &amp; racial edits</h4><p>The 1830 edition read “mother of God” (1 Ne 11:18, edited to “Son of God” in 1837) and “white and delightsome” (2 Ne 30:6, changed to “pure” in 1840/1981), while Jacob 2:24–27 condemns David &amp; Solomon’s polygamy—directly contradicting D&amp;C 132:38–39 (1843).</p></div>
+            <div className="mini"><div className="big">KJV</div><h4>Mistakes in the Bible, copied</h4><p>Jesus says “one fold” (3 Ne 15:17), where the Greek says one flock. He says “groves” (3 Ne 21:18), where the Hebrew means the poles of a goddess. Mormon repeats “easily” (Moroni 7:45), a word the 1611 translators added to Paul.</p></div>
+            <div className="mini"><div className="big">Too early</div><h4>People quote books not yet written</h4><p>The Spirit speaks John the Baptist’s words a century before him (Alma 5:52). Alma uses Paul’s changed version of Isaiah (Mosiah 27:31). Mormon 9:24 repeats the later ending of Mark, 67 words in a row.</p></div>
+            <div className="mini"><div className="big">1820s</div><h4>Debates from Joseph Smith’s own time</h4><p>Universalism (Alma 1:4; 11:37; 42), infant baptism (Moroni 8), money-digging lore about treasure that slips away (Helaman 13:35), and horses, steel, wheat and cattle in ancient America.</p></div>
           </div>
           <p className="fig-note" style={{ marginTop: 12 }}>
-            <strong>Bottom line across 1 Nephi – Enos:</strong> USARIEM desert-march physiology (8–12 L water/day without camels), pre-Columbian horses/cattle/steel (1 Ne 18:25; Enos 1:21), and 1820s revivalist conversions (Joseph Sr.’s 1811 dream in 1 Ne 8; Enos 1:4) all converge on a single 1829 New York composition. <a href="/scripture/" style={{ color: 'var(--accent)', fontWeight: 600 }}>Explore every chapter &amp; verse in the Critical Reader →</a>
+            <strong>Fair is fair:</strong> the reader also marks what counts for the book, such as Nahom in Yemen, the thirty-name king list in Ether, and “without a cause” missing from 3 Nephi 12:22, as it is from the oldest copies of Matthew. <a href="/scripture/" style={{ color: 'var(--accent)', fontWeight: 600 }}>Open the verse-by-verse reader →</a>
           </p>
         </Proof>
       </div>
