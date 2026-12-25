@@ -3097,6 +3097,43 @@
    "strength": 4,
    "topic": "KJV"
   },
+  "2 Nephi 8:19": {
+   "title": "“These two things” became “these two sons”",
+   "assumed": "Jacob quotes an older and better copy of Isaiah 51:19, which says that two sons came to Jerusalem.",
+   "actual": "The King James Bible reads \"These two things are come unto thee,\" and prints \"things\" in italics, because the translators supplied it. The Book of Mormon has \"sons\" in that place. The Hebrew word for \"two\" here, and the pronoun after it, are feminine. \"Sons\" is masculine, so the traditional Hebrew text does not support it. The two things are named in the same verse: ruin and destruction, famine and sword.",
+   "body": [
+    "The change is not a printing slip. The printer's manuscript and the 1830 edition both have \"sons\", and verse 20 adds \"save these two\" to fit it. Changes in the Isaiah chapters fall on italic King James words more often than chance. David Wright found that 3.6 percent of the words in his sample are italic, but 22 to 38 percent of the changes involve them.",
+    "<strong>Rebuttal & Rational View:</strong> Believing scholars see an intended change that points to the two prophets of Revelation 11, or an older reading. The Great Isaiah Scroll does have a masculine pronoun in this verse, but its word for \"two\" stays feminine and it does not say \"sons\". The nearest source for the word is verse 18, just before, which speaks of the sons of Jerusalem."
+   ],
+   "tags": [
+    "Isaiah 51",
+    "King James italics"
+   ],
+   "sources": [
+    {
+     "label": "2 Nephi 8, Church edition",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/8?lang=eng"
+    },
+    {
+     "label": "Isaiah 51:19 in Hebrew, Sefaria",
+     "url": "https://www.sefaria.org/Isaiah.51.19"
+    },
+    {
+     "label": "Book of Mormon, 1830, page 78, Joseph Smith Papers",
+     "url": "https://www.josephsmithpapers.org/paper-summary/book-of-mormon-1830/84"
+    },
+    {
+     "label": "David P. Wright, Isaiah in the Book of Mormon",
+     "url": "https://user.xmission.com/~research/central/isabm2.html"
+    },
+    {
+     "label": "Stan Spencer on the italics, a believing view",
+     "url": "https://scholarsarchive.byu.edu/interpreter/vol38/iss1/7"
+    }
+   ],
+   "strength": 4,
+   "topic": "KJV"
+  },
   "2 Nephi 9:9": {
    "title": "The devil as \"an angel of light,\" from 2 Corinthians 11:14",
    "assumed": "Jacob draws his picture of the devil from Genesis.",
