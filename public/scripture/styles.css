@@ -1828,3 +1828,9 @@ body.dark .strength-favor .strength-label {
 
 .top-notes-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; align-items: start; }
 @media (max-width: 800px) { .top-notes-grid { grid-template-columns: 1fr; } }
+
+/* Small number tables inside a note */
+.note-table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.86rem; font-variant-numeric: tabular-nums; }
+.note-table caption { text-align: left; font-weight: 600; margin-bottom: 6px; line-height: 1.4; }
+.note-table th, .note-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border, rgba(128, 128, 128, 0.3)); vertical-align: top; }
+.note-table th { font-weight: 600; }

@@ -5336,10 +5336,11 @@
    "topic": "race"
   },
   "Enos 1:25": {
-   "title": "Two lives cover at least 171 years",
+   "title": "Two lives cover 172 years",
    "assumed": "Enos, the son of Jacob and grandson of Lehi, is still writing 179 years after Lehi left Jerusalem.",
-   "actual": "Jacob was born in the wilderness within the first eight years of the journey (1 Nephi 17:4; 18:7). So from Jacob's birth to Enos's old age is at least 171 years, covered by two people. If Jacob fathered Enos at 70, Enos was over 100 when he wrote this. Church scholar John W. Welch reaches the same result: either one of them passed 115, or both lived to about 95. In the second case Welch has Jacob fathering Enos at about 77.",
+   "actual": "Jacob was born in the wilderness, and so was his younger brother Joseph, all within the first eight years of the journey (1 Nephi 17:4; 18:7). That puts Jacob's birth in year 7 at the latest. From his birth to Enos's old age is then 172 years, covered by two people. If Jacob fathered Enos at 70, Enos was over 100 when he wrote this. Church scholar John W. Welch reaches the same result: either one of them passed 115, or both lived to about 95. In the second case Welch has Jacob fathering Enos at about 77.",
    "body": [
+    "<table class=\"note-table\"><caption>If Jacob was born in year 7, how old is Enos in year 179?</caption><thead><tr><th>Jacob becomes a father at</th><th>Enos is</th></tr></thead><tbody><tr><td>20</td><td>152</td></tr><tr><td>30</td><td>142</td></tr><tr><td>40</td><td>132</td></tr><tr><td>50</td><td>122</td></tr><tr><td>60</td><td>112</td></tr><tr><td>70</td><td>102</td></tr></tbody></table>",
     "<strong>Rebuttal & Rational View:</strong> Welch's second option is possible. Old men do father sons, and one such pair in a family line would raise no alarm. Others propose shorter lunar years.",
     "The problem is the repetition that follows. The same stretch is needed at nearly every handover down to Amaleki, as shown at Omni 1:25. These are ages without doctors, in a people described as constantly at war."
    ],
@@ -5578,8 +5579,9 @@
   "Omni 1:25": {
    "title": "Seven generations stretch across more than four centuries",
    "assumed": "Amaleki is old and childless and gives the plates to King Benjamin.",
-   "actual": "From Jacob, born by about year 8, to Amaleki there are six father-to-son steps: Enos, Jarom, Omni, Chemish, Abinadom, Amaleki. John W. Welch works out that \"the average father must have been over 63 years old\" at the birth of the next keeper. Studies of many societies put the average gap between fathers and sons at about 31 years. The small plates need an average of double that across six steps.",
+   "actual": "From Jacob, born by about year 8, to Amaleki there are six father-to-son steps: Enos, Jarom, Omni, Chemish, Abinadom, Amaleki. John W. Welch works out that \"the average father must have been over 63 years old\" at the birth of the next keeper. Studies of many societies put the average gap between fathers and sons at about 31 years. The small plates need an average of double that across six steps. A second count agrees. King Mosiah was 30 years old in year 476 (Mosiah 6:4), so he was born in year 446. From Jacob's birth to his is 439 years. With Mosiah's own birth as the seventh step, that is an average of 62.7 years.",
    "body": [
+    "<table class=\"note-table\"><caption>From Jacob’s birth (year 7) to Mosiah’s birth (year 446): 439 years and 7 generations</caption><thead><tr><th>Average age as a father</th><th>Years nobody covers</th><th>Generations missing</th></tr></thead><tbody><tr><td>20</td><td>299</td><td>14.9</td></tr><tr><td>25</td><td>264</td><td>10.6</td></tr><tr><td>30</td><td>229</td><td>7.6</td></tr><tr><td>40</td><td>159</td><td>4.0</td></tr><tr><td>50</td><td>89</td><td>1.8</td></tr><tr><td>60</td><td>19</td><td>0.3</td></tr><tr><td>62.7</td><td>0</td><td>0</td></tr></tbody></table>",
     "<strong>Rebuttal & Rational View:</strong> Welch replies that the plates may have passed to younger sons born in old age. That can happen in one generation or two, and the text never says it did. Lunar-year theories shorten the numbers a little and conflict with the dated events in the rest of the book.",
     "The simple cause is that the author had a fixed end date, King Benjamin around year 470, and too few names to fill the space. Each step alone is possible. An average that high across all six is very unlikely."
    ],
@@ -17533,7 +17535,7 @@
     {
      "title": "Time and animals",
      "items": [
-      "Enos 1:25 is dated 179 years after the family left Jerusalem. Jacob was born in the first eight years, so two men cover at least 171 years.",
+      "Enos 1:25 is dated 179 years after the family left Jerusalem. Jacob was born in the first eight years, so two men cover 172 years.",
       "Enos 1:21 lists cattle, goats and many horses in America."
      ]
     },

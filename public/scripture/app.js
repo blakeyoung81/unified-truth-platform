@@ -1915,6 +1915,7 @@ function formatNumberedText(rawText, book, chapter) {
 }
 
 function formatBodyParagraph(p, book, chapter) {
+  if (p.startsWith("<table")) return p;
   const match = p.match(/^<strong>([^<]+):<\/strong>\s*(.*)$/);
   if (match) {
     const label = match[1];
