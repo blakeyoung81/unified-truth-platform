@@ -80,7 +80,7 @@ export default function BookOfMormon() {
       <Hero
         kicker="Claim 02 · History"
         claim={<>“The Book of Mormon is <span className="strike">an ancient record</span>, translated from gold plates engraved between 600 BC and AD 421.”</>}
-        verdict={<>We fed every chapter into the authorship-attribution tools used to unmask anonymous writers, alongside the King James Bible, Joseph Smith’s own writings and thirty authors of his era. The fingerprints point one way: <b>upstate New York, 1829, one dictating voice.</b></>}
+        verdict={<>We fed every chapter into the authorship-attribution tools used to unmask anonymous writers, alongside the King James Bible, Joseph Smith’s own writings and thirty authors of his era. The fingerprints point one way: <b>Joseph Smith’s America, 1829, one dictating voice.</b></>}
         stats={[
           { n: <CountUp to={bom.meta.bom_chunks} />, l: 'text chunks analysed' },
           { n: '36', l: 'comparison authors & corpora' },
@@ -229,7 +229,7 @@ export default function BookOfMormon() {
         >
           <div className="mini-grid">
             <div className="mini"><div className="big">DNA</div><h4>No Israelite lineage in the Americas</h4><p>Genome studies of ancient and living Native Americans trace their ancestry before 1492 to founders from Asia, who came more than 15,000 years ago. No sign of Near Eastern ancestry from before Columbus has been found. The Church’s own 2014 essay concedes the genetic data and argues only that the Lamanites might be undetectable.</p></div>
-            <div className="mini"><div className="big">Dig</div><h4>No horses, steel, chariots, wheat, silk</h4><p>The text describes all of these in the pre-Columbian Americas. None existed there. Two centuries of archaeology have found no Nephite city, coin, inscription or burial; the Smithsonian’s standing statement is that its archaeologists see “no direct connection” between the book and New World archaeology.</p></div>
+            <div className="mini"><div className="big">Dig</div><h4>No horses, steel, chariots, wheat, silk</h4><p>The text describes all of these in the Americas between about 2200 BC and AD 400. None of them is known there in those years. Two centuries of archaeology have found no Nephite city, coin, inscription or burial; the Smithsonian’s standing statement is that its archaeologists see “no direct connection” between the book and New World archaeology.</p></div>
             <div className="mini"><div className="big">Isaiah</div><h4>Quoting chapters not yet written</h4><p>Lehi leaves Jerusalem in 600 BC carrying scripture on brass plates. His descendants then quote Isaiah 48–54 — the “Second Isaiah” chapters written during the Babylonian exile, c. 540 BC — in the King James wording.</p></div>
           </div>
         </Proof>
@@ -249,7 +249,7 @@ export default function BookOfMormon() {
         </Proof>
       </div>
 
-      <Verdict title="Verdict: written in 1829, in New York, in Joseph Smith’s voice."
+      <Verdict title="Verdict: dictated in 1829, in Pennsylvania and New York, in Joseph Smith’s voice."
         links={<>
           <a className="btn primary" href="/stylometric/index.html">Open the full 20-test dashboard</a>
           <a className="btn" href="/scripture/">Open Critical Scripture Reader →</a>
