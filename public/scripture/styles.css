@@ -625,6 +625,12 @@ body {
   background: rgba(0, 0, 0, 0.18);
 }
 
+body.dark .verse-row.selected-verse,
+body.dark .verse-row.selected-verse .v-num,
+body.dark .verse-row.selected-verse .verse-badge {
+  color: #1c1206;
+}
+
 body.no-highlights .verse-row.has-analysis:not(.selected-verse) {
   background: transparent;
   border-color: transparent;
