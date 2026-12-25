@@ -439,6 +439,42 @@
    "strength": 3,
    "topic": "anachronism"
   },
+  "1 Nephi 3:3": {
+   "title": "Writing on metal plates was described in books before 1830",
+   "assumed": "No one in Joseph Smith's America could have thought of records on metal plates.",
+   "actual": "Two printed books had such ideas before 1830. In 1775 James Adair reported that a Creek town, Tuckabatchee, kept \"two brazen tables, and five of copper\" as holy objects. He had not seen them. An old man there said other plates, now buried, had writing on them. Adair used such reports to argue that American Indians came from the Israelites. In 1823 an American translation of Johann Jahn's Biblical Archaeology was printed in Andover, Massachusetts. It says books on tablets of \"wood, lead, brass, or ivory, were connected together by rings\" at the back. A rod went through the rings to carry them. Joseph Smith later said his plates were held by three rings. We found no evidence that he read either book.",
+   "body": [
+    "<strong>Rebuttal & Rational View:</strong> Joseph was a poor farm boy who would not have owned these books, and Jahn actually confirms an ancient practice. there is no evidence he owned or read them, and Jahn does describe an Old World practice. The books only show that the idea was available in print. They do not show where Joseph got it."
+   ],
+   "tags": [
+    "metal plates",
+    "James Adair"
+   ],
+   "sources": [
+    {
+     "label": "James Adair, The History of the American Indians, 1775, page 178 footnote",
+     "url": "https://archive.org/details/historyofamerica00adairich"
+    },
+    {
+     "label": "Adair, Project Gutenberg text",
+     "url": "https://gutenberg.org/cache/epub/67699/pg67699-images.html"
+    },
+    {
+     "label": "Jahn's Biblical Archaeology, trans. Thomas Upham, Andover, 1823, sections 87 and 88",
+     "url": "https://archive.org/details/jahnsbiblicalarc00jahn"
+    },
+    {
+     "label": "Joseph Smith, Wentworth Letter, 1842",
+     "url": "https://www.gutenberg.org/cache/epub/6720/pg6720-images.html"
+    },
+    {
+     "label": "1 Nephi 3, Church edition",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/3?lang=eng"
+    }
+   ],
+   "strength": 3,
+   "topic": "language"
+  },
   "1 Nephi 3:4": {
    "title": "Four sons sent back the whole way for a record",
    "assumed": "Going back for the plates was a short errand.",
@@ -2490,10 +2526,11 @@
   },
   "2 Nephi 1:8": {
    "title": "A land kept \"from the knowledge of other nations\"",
-   "assumed": "The text allows for large native populations living beside Lehi's family.",
-   "actual": "Lehi says the land \"should be kept as yet from the knowledge of other nations; for behold, many nations would overrun the land.\" In verse 9 he adds that his people will be \"kept from all other nations, that they may possess this land unto themselves.\" By 600 BC the Americas had been settled for well over 10,000 years, with large societies in Mexico, Central America and the Andes.",
+   "assumed": "The text easily allows for large native populations living beside Lehi's family.",
+   "actual": "Lehi says the land \"should be kept as yet from the knowledge of other nations.\" The reason he gives is that many nations would overrun it, leaving no place for an inheritance. In verse 9 he says his righteous people will be \"kept from all other nations.\" He adds that they may \"possess this land unto themselves.\"<br><br>The Americas were not empty. People had come from Siberia more than 10,000 years before Lehi. In South America, a study of 5,464 radiocarbon dates found fast population growth in some areas from about 5,000 years ago. That is well before 600 BC. We did not find a firm total for how many people lived in the Americas in 600 BC.",
    "body": [
-    "<strong>Rebuttal & Rational View:</strong> The Church now says other people may have been there and that the book does not claim to describe everyone. Some believers read \"other nations\" as powers across the sea, which is a fair reading of verse 8. The gap is in what the book leaves out. Lehi speaks of an inheritance kept for his family, and the narrative never says that the party met a native people on arrival."
+    "<strong>Rebuttal & Rational View:</strong> \"Other nations\" means powers across the sea, not people already there. Verses 5 and 6 say the Lord would lead others to the land. The Church's essay says the book does not claim its peoples were the only inhabitants. Some readers see a hint of others in Nephi's words \"all those who would go with me\" (2 Nephi 5:6).",
+    "Reading \"nations\" as powers across the sea is fair for verse 8. Verse 9's promise also depends on keeping the commandments. But Lehi speaks of a land his family may have to themselves. The story never clearly says they met a people who already lived there. Room for others has to be read into the text."
    ],
    "tags": [
     "Native peoples",
@@ -2509,8 +2546,12 @@
      "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-and-dna-studies?lang=eng"
     },
     {
-     "label": "Genetics and the Book of Mormon, Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Genetics_and_the_Book_of_Mormon"
+     "label": "Raghavan et al., Science 2015",
+     "url": "https://doi.org/10.1126/science.aab3884"
+    },
+    {
+     "label": "Goldberg et al., Nature 2016, South American population history",
+     "url": "https://doi.org/10.1038/nature17176"
     }
    ],
    "strength": 4,
@@ -2751,6 +2792,38 @@
    ],
    "strength": 5,
    "topic": "New Testament"
+  },
+  "2 Nephi 4:33": {
+   "title": "\"Robe of righteousness\", a phrase from a late part of Isaiah",
+   "assumed": "Nephi's prayer uses only words and pictures he could have known before 600 BC.",
+   "actual": "Nephi prays, \"wilt thou encircle me around in the robe of thy righteousness!\" Jacob uses \"the robe of righteousness\" in 2 Nephi 9:14. In the King James Bible that phrase is in Isaiah 61:10: \"he hath covered me with the robe of righteousness.\" Scholars usually give Isaiah 56 to 66 to a later writer, after the Jews came home from exile in 539 BC. Lehi's family left Jerusalem about 600 BC. Colby Townsend argued in Dialogue in 2022 that Nephi's words depend on Isaiah 61:10.",
+   "body": [
+    "<strong>Rebuttal & Rational View:</strong> A believer can say the picture is older than Isaiah 61. That is partly right. Job 29:14 has righteousness, clothing and a robe in one verse: \"I put on righteousness, and it clothed me: my judgment was as a robe.\" Psalm 132:9 speaks of priests \"clothed with righteousness.\" Townsend wrote that \"robe\" and \"righteousness\" share no other King James verse, but Job 29:14 has both. Still, the exact four words \"the robe of righteousness\" match Isaiah 61:10. Believers can also say that Isaiah wrote all 66 chapters, or that the translator chose familiar Bible words. This is a short phrase, so it is a small piece of evidence on its own."
+   ],
+   "tags": [
+    "Isaiah 61",
+    "Colby Townsend"
+   ],
+   "sources": [
+    {
+     "label": "Colby Townsend, \"The Robe of Righteousness\", Dialogue 55:3 (2022)",
+     "url": "https://www.dialoguejournal.com/wp-content/uploads/sbi/articles/Dialogue_V55N03_3.pdf"
+    },
+    {
+     "label": "Isaiah 61, King James Version",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/61?lang=eng"
+    },
+    {
+     "label": "Job 29, King James Version",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/job/29?lang=eng"
+    },
+    {
+     "label": "2 Nephi 4, Church edition",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/4?lang=eng"
+    }
+   ],
+   "strength": 2,
+   "topic": "Old Testament dating"
   },
   "2 Nephi 4:35": {
    "title": "God gives \"liberally\" if I \"ask not amiss\": two lines of James",
@@ -3288,6 +3361,38 @@
    "strength": 4,
    "topic": "KJV"
   },
+  "2 Nephi 12:1": {
+   "title": "Nephi copies a heading that an editor likely added",
+   "assumed": "The line that opens Nephi's long Isaiah quotation was written by Isaiah and was on the brass plates before 600 BC.",
+   "actual": "2 Nephi 12:1 reads, \"The word that Isaiah, the son of Amoz, saw concerning Judah and Jerusalem.\" Apart from commas, this is Isaiah 2:1 in the King James Bible. It is a title that talks about Isaiah by name. Many scholars think an editor added it while putting the book of Isaiah together. Colby Townsend reports that H. G. M. Williamson dates it late in the exile, before the return in 539 BC. J. J. M. Roberts also calls it a late addition and dates it even later.",
+   "body": [
+    "<strong>Rebuttal & Rational View:</strong> A believer can say that prophets or their students often put titles on their words, so this one could be early. The title is also in the ancient Greek translation. That is true, but the Greek was made centuries after Lehi, so it cannot show the line existed in 600 BC. No one has a copy of Isaiah from that time to settle it. The date rests on how scholars think the book was put together. It is a strong scholarly view and not a proven fact. If they are right, Nephi copied an editor's title from a later form of the book."
+   ],
+   "tags": [
+    "Isaiah 2",
+    "heading"
+   ],
+   "sources": [
+    {
+     "label": "Colby Townsend, \"The Robe of Righteousness\", Dialogue 55:3 (2022), section 3.1",
+     "url": "https://www.dialoguejournal.com/wp-content/uploads/sbi/articles/Dialogue_V55N03_3.pdf"
+    },
+    {
+     "label": "Isaiah 2, King James Version",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/2?lang=eng"
+    },
+    {
+     "label": "2 Nephi 12, Church edition",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/12?lang=eng"
+    },
+    {
+     "label": "Isaiah 2 in the Greek Septuagint, with English",
+     "url": "https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=43&page=2"
+    }
+   ],
+   "strength": 3,
+   "topic": "Old Testament dating"
+  },
   "2 Nephi 12:16": {
    "title": "Two \"ships\" lines where the Hebrew and the Greek each have one",
    "assumed": "Only an ancient text could have kept both lines.",
@@ -3436,6 +3541,47 @@
    ],
    "strength": 2,
    "topic": "KJV"
+  },
+  "2 Nephi 16:13": {
+   "title": "The \"holy seed\" line that many scholars call a late addition",
+   "assumed": "The hopeful last line of Isaiah's vision was part of the chapter before Lehi left Jerusalem.",
+   "actual": "The verse ends, \"so the holy seed shall be the substance thereof,\" matching the King James Isaiah 6:13. Many scholars think this last line was added later to give hope after a picture of total ruin. The old Greek translation of Isaiah does not have it. Townsend, following Jacob Stromberg, lists twelve scholars who treat it as a later note, including Blenkinsopp, Clements, Kaiser, Emerton and Williamson. They do not all agree on the date. Grzegorz Szamocki argued in 2022 that it was added in the 100s BC.",
+   "body": [
+    "<strong>Rebuttal & Rational View:</strong> The best believer answer is that the line is original and the Greek lost it by mistake. The Great Isaiah Scroll from Qumran, copied about 125 BC, has the line. The scholar de Waard also thought the Greek gap was an accidental loss. So the missing Greek line does not prove by itself that the line is late. The stronger argument is in the verse. It describes total destruction and then suddenly speaks of hope. The idea of a \"holy seed\" also appears in Ezra 9:2, written after the exile. Scholars still debate this. If the line is a later addition, Nephi has words that did not yet exist in his day."
+   ],
+   "tags": [
+    "Isaiah 6",
+    "Septuagint",
+    "Great Isaiah Scroll"
+   ],
+   "sources": [
+    {
+     "label": "Colby Townsend, \"The Robe of Righteousness\", Dialogue 55:3 (2022), section 4.2",
+     "url": "https://www.dialoguejournal.com/wp-content/uploads/sbi/articles/Dialogue_V55N03_3.pdf"
+    },
+    {
+     "label": "Grzegorz Szamocki, \"Holy Seed\" in Isaiah 6:13, Verbum Vitae 40:4 (2022)",
+     "url": "https://dlibra.kul.pl//Content/69071/document-146.pdf"
+    },
+    {
+     "label": "Isaiah 6 in the Greek Septuagint, with English",
+     "url": "https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=43&page=6"
+    },
+    {
+     "label": "Cambridge Bible for Schools and Colleges, Isaiah 6",
+     "url": "https://biblehub.com/commentaries/cambridge/isaiah/6.htm"
+    },
+    {
+     "label": "Translation commentary on Isaiah 6:13",
+     "url": "https://tips.translation.bible/story/translation-commentary-on-isaiah-613/"
+    },
+    {
+     "label": "2 Nephi 16, Church edition",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/16?lang=eng"
+    }
+   ],
+   "strength": 4,
+   "topic": "Old Testament dating"
   },
   "2 Nephi 17:14": {
    "title": "\"A virgin shall conceive\" follows the Greek tradition",
@@ -4063,10 +4209,9 @@
   "2 Nephi 27:15": {
    "title": "The visit to Charles Anthon, written into Isaiah 29",
    "assumed": "Isaiah foretold Martin Harris's trip to a professor in New York.",
-   "actual": "In early 1828 Martin Harris took copied characters to scholars, among them Charles Anthon in New York. This chapter was dictated in June 1829. It expands Isaiah 29:11 into a story: the words are given to \"another,\" who takes them to the learned, who says, \"Bring hither the book, and I will read them,\" and later, \"I cannot read it\" (27:18). In Joseph Smith's 1832 history the learned man also says that if the plates were brought \"they would read it.\"",
+   "actual": "In early 1828 Martin Harris took copied characters to scholars, among them Charles Anthon in New York. This chapter was dictated in June 1829. It expands Isaiah 29:11 into a story. The words are given to \"another,\" who takes them to the learned. The learned man says, \"Bring hither the book, and I will read them,\" and later, \"I cannot read it\" (27:18). In Joseph Smith's 1832 history the learned man also says that if the plates were brought \"they would read it.\" Joseph Blenkinsopp, an Isaiah scholar, has called Isaiah 29:11-12 a prose comment on the two verses before it. If so, the chapter builds its story on a comment added to Isaiah's words.",
    "body": [
-    "<strong>Rebuttal & Rational View:</strong> Believers see an exact prophecy. The difficulty is that this version reached paper about sixteen months after the visit. Anthon also denied the story in letters of 1834 and 1841, and said he had warned Harris of a fraud. In Isaiah the sealed book is a comparison. The people cannot understand the prophet's vision, just as a reader cannot read a sealed scroll.",
-    "The words that match the visit are the words that are missing from Isaiah."
+    "<strong>Rebuttal & Rational View:</strong> Believers see an exact prophecy, with details that were lost from the Bible. The difficulty is that this version reached paper about sixteen months after the visit. Anthon also denied Harris's account in letters of 1834 and 1841. In 1834 he said he had warned Harris of a fraud. In Isaiah the sealed book is a comparison. The people cannot understand the vision, just as a reader cannot read a sealed scroll. The words that match the visit are not in Isaiah. On the later comment, be careful. That is Blenkinsopp's view. An older Cambridge commentary reads verses 11 and 12 as a picture of reading in Isaiah's own time. The case does not need the later date."
    ],
    "tags": [
     "Martin Harris",
@@ -4089,6 +4234,14 @@
     {
      "label": "Charles Anthon, Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Charles_Anthon"
+    },
+    {
+     "label": "Joseph Blenkinsopp, summary of \"The Sealed Book of Isaiah 29:11-12\", Society for Old Testament Study, 2006",
+     "url": "https://www.sots.ac.uk/meetings-2006/"
+    },
+    {
+     "label": "Cambridge Bible for Schools and Colleges, Isaiah 29",
+     "url": "https://biblehub.com/commentaries/cambridge/isaiah/29.htm"
     }
    ],
    "strength": 5,
@@ -4208,10 +4361,11 @@
   },
   "2 Nephi 30:4": {
    "title": "The remnant are \"descendants of the Jews\"",
-   "assumed": "The book never says who the ancestors of Native Americans were.",
-   "actual": "Nephi says that the remnant of his family's descendants will learn \"that they are descendants of the Jews.\" For more than a century Church leaders applied this to Native Americans in general. The book's introduction called the Lamanites their \"principal ancestors\" until 2006, when it was changed to \"among the ancestors.\" The Church's essay on DNA says the evidence shows that most Native Americans carry largely Asian DNA.",
+   "assumed": "DNA has nothing to say about this verse, or newer DNA tests may still show that Native Americans descend from Jews.",
+   "actual": "Nephi says the remnant of his family's descendants will learn \"that they are descendants of the Jews.\" Church leaders long applied this to Native Americans in general. The book's introduction called the Lamanites their \"principal ancestors.\" In 2006 this became \"among the ancestors.\"<br><br>DNA studies point mainly to Asia. A 2015 study of ancient and modern genomes found that Native American ancestors came from Siberia no earlier than 23,000 years ago. The Church's essay also says most Native Americans carry \"largely Asian DNA.\"<br><br>Some Native Americans carry a rare maternal line called X2a, which some have linked to the Near East. But Kennewick Man, who lived in Washington State about 8,500 years ago, already had it. That is thousands of years before Lehi left Jerusalem about 600 BC. A 2009 study concluded that X2a entered from the Bering region about 15,000 to 17,000 years ago.<br><br>Some Latin Americans do carry DNA linked to Sephardic Jews and other eastern and southern Mediterranean peoples. A 2018 study of over 6,500 people found that its date of mixing matched the Spanish and Portuguese era. The authors say it probably came mostly from Conversos. These were recent converts to Christianity who moved to the colonies.<br><br>Lehi was from the tribe of Manasseh, so \"Jews\" here seems to mean people from the kingdom of Judah.",
    "body": [
-    "<strong>Rebuttal & Rational View:</strong> The essay argues that a small group could leave no trace that can be found today, because lines are lost over time and mix with others. That is possible in genetics. It rests on a small group within a large native population, and the text does not describe one. Lehi himself was of the tribe of Manasseh, so \"Jews\" here must mean people from the kingdom of Judah."
+    "<strong>Rebuttal & Rational View:</strong> The Church's essay says the book does not claim its people were the only ones in the land. A small group joining a large one can lose its genetic markers through chance, deaths from war and disease, and mixing. The essay says DNA cannot decisively prove or disprove the book. It also notes that an ancient Siberian genome shows a link to western Eurasians.",
+    "It is true that a very small group could vanish without a trace, so DNA cannot rule that out. But this is a reason why evidence might be missing. It is not evidence that the group came. The western Eurasian link is from a person who lived about 24,000 years ago, long before Lehi. The idea of a tiny group also has to fit a text that describes large nations."
    ],
    "tags": [
     "DNA",
@@ -4232,8 +4386,24 @@
      "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/introduction?lang=eng"
     },
     {
-     "label": "Genetics and the Book of Mormon, Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Genetics_and_the_Book_of_Mormon"
+     "label": "Raghavan et al., Science 2015",
+     "url": "https://doi.org/10.1126/science.aab3884"
+    },
+    {
+     "label": "Chacón-Duque et al., Nature Communications 2018 (full text)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6300600/"
+    },
+    {
+     "label": "Perego et al., Current Biology 2009",
+     "url": "https://doi.org/10.1016/j.cub.2008.11.058"
+    },
+    {
+     "label": "University of Kansas on Raff and Bolnick's X2a review, 2015",
+     "url": "https://news.ku.edu/2015/12/17/genetic-data-does-not-support-ancient-trans-atlantic-migration-professor-says"
+    },
+    {
+     "label": "Raghavan et al. on the Mal'ta genome, Nature 2014",
+     "url": "https://doi.org/10.1038/nature12736"
     }
    ],
    "strength": 5,
@@ -5084,6 +5254,56 @@
    ],
    "strength": 4,
    "topic": "New Testament"
+  },
+  "Enos 1:13": {
+   "title": "Joseph Smith said who the Lamanites were",
+   "assumed": "The Lamanites could be a small, lost group, and Joseph Smith never said which living people they were.",
+   "actual": "Enos asks God to save a record that could one day be brought \"unto the Lamanites.\" Joseph Smith said who those people were.<br><br>A revelation of September 1830 told Oliver Cowdery to \"go unto the Lamanites\" (D&C 28:8). Another in October 1830 sent men \"into the wilderness among the Lamanites\" (D&C 32:2). Missionaries then preached to Native American nations. In June 1831 a revelation sent members to Missouri, \"unto the borders of the Lamanites\" (D&C 54:8).<br><br>On 4 January 1833 Joseph wrote to editor N. C. Saxton. He called the book a record of the forefathers of \"our western Tribes of Indians.\" In 1842 he wrote: \"The remnant are the Indians that now inhabit this country.\"<br><br>In June 1834 Joseph's marching group, Zion's Camp, found bones in a mound in Illinois. Some of the men wrote that Joseph identified the man as Zelph, a \"white Lamanite.\" Joseph left no account of his own about Zelph, and the men's accounts differ. On 4 June 1834 he did write to his wife Emma about \"wandering over the plains of the Nephites.\"",
+   "body": [
+    "<strong>Rebuttal & Rational View:</strong> Joseph used the words of his time, and a prophet's views on geography are not always revelation. The Zelph story comes from other people and was edited later. Kenneth Godfrey's study in BYU Studies shows that it is a weak base for any map. The Lamanites could be only some of the ancestors of the tribes he named.",
+    "The point about Zelph is right. It should not carry the case alone. But the other statements do not depend on it. Three are in revelations now printed as scripture, and two come from Joseph's own letter and history. Together they apply the name Lamanite, or the book's remnant, to Native Americans of his day. They do not say that every Native American descends only from Lehi. Still, they are hard to fit with an unknown group that left no trace."
+   ],
+   "tags": [
+    "Lamanites",
+    "Joseph Smith letters",
+    "Zelph"
+   ],
+   "sources": [
+    {
+     "label": "Enos 1, Church edition",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/enos/1?lang=eng"
+    },
+    {
+     "label": "Doctrine and Covenants 28",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/28?lang=eng"
+    },
+    {
+     "label": "Doctrine and Covenants 32",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/32?lang=eng"
+    },
+    {
+     "label": "Doctrine and Covenants 54",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/54?lang=eng"
+    },
+    {
+     "label": "Joseph Smith to N. C. Saxton, 4 January 1833",
+     "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-noah-c-saxton-4-january-1833/4"
+    },
+    {
+     "label": "Joseph Smith, Church History, 1 March 1842",
+     "url": "https://www.josephsmithpapers.org/paper-summary/church-history-1-march-1842/2"
+    },
+    {
+     "label": "Joseph Smith to Emma Smith, 4 June 1834",
+     "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-4-june-1834/2"
+    },
+    {
+     "label": "Godfrey, The Zelph Story, BYU Studies 1989",
+     "url": "https://byustudies.byu.edu/article/the-zelph-story"
+    }
+   ],
+   "strength": 4,
+   "topic": "population"
   },
   "Enos 1:20": {
    "title": "The Lamanites drawn as a frontier stereotype",
@@ -8456,10 +8676,10 @@
   "Alma 18:9": {
    "title": "Lamoni's horses and chariots",
    "assumed": "The king's servants feed his horses and prepare his \"horses and chariots\" for a journey.",
-   "actual": "The scene is about 90 BC. Horses died out in the Americas roughly 10,000 years ago and returned with the Spanish from 1493. Sediment DNA from Alaska and Yukon may extend survival to about 5,000 years ago, still long before this story. No horse remains securely dated to the period have been accepted, and no wheeled vehicle for transport has been found in pre-Columbian America. Wheels are known in Mesoamerica only on small clay figures.",
+   "actual": "The scene is about 90 BC. Horses died out in the Americas roughly 10,000 years ago and returned with the Spanish from 1493. Sediment DNA from Alaska and Yukon may extend survival to about 5,000 years ago, still long before this story. No horse remains securely dated to the period have been accepted, and no wheeled vehicle for transport has been found in pre-Columbian America. Wheels are known in Mesoamerica only on small clay figures.<br><br>Joseph Smith's mother, Lucy Mack Smith, recalled that he talked about animals people rode here before the book was dictated. She places this after his first visit to the plates in 1823. In her 1853 book she says he described the ancient people, including \"their dress, mode of travelling, and the animals upon which they rode\" (page 85). She also lists their cities, buildings, warfare and worship. Her 1844-45 manuscript says the same and calls these talks \"the most ammusing recitals\" (her spelling).",
    "body": [
-    "<strong>Rebuttal & Rational View:</strong> Some defenders suggest that \"horse\" was applied to a deer or a tapir, as some Native languages later did in reverse when they first saw horses. Others think \"chariot\" could be a litter or a sled.",
-    "Here the animals are fed, made ready with chariots, and used to carry a king (Alma 18:9-12, 20:6). Each word would have to be mistranslated in the same direction. In plain reading the passage describes horse-drawn vehicles, and they did not exist there."
+    "<strong>Rebuttal & Rational View:</strong> Some defenders suggest that \"horse\" was applied to a deer or a tapir, as some Native languages later did in reverse when they first saw horses. Others think \"chariot\" could be a litter or a sled. Here the animals are fed, made ready with chariots, and used to carry a king (Alma 18:9-12, 20:6). Each word would have to be mistranslated in the same direction. In plain reading the passage describes horse-drawn vehicles, and they did not exist there.",
+    "On Lucy's memory, a believer can say Joseph learned these things from the angel, and that is how her account presents it. That explains how he could talk about them, but it does not show that the animals existed. She does not name the animals, and no one in the Book of Mormon is described riding one. She also dictated this about 20 years later, so later ideas may have shaped her memory."
    ],
    "tags": [
     "horses",
@@ -8477,6 +8697,18 @@
     {
      "label": "FAIR, Horses in the Book of Mormon",
      "url": "https://www.fairlatterdaysaints.org/answers/Book_of_Mormon/Animals/Horses"
+    },
+    {
+     "label": "Lucy Mack Smith, Biographical Sketches (1853), p. 85",
+     "url": "https://archive.org/details/BiographicalSketchesOfJosephSmithTheProphet"
+    },
+    {
+     "label": "Lucy Mack Smith, History, 1844-1845, book 4, page [1] (Joseph Smith Papers)",
+     "url": "https://www.josephsmithpapers.org/paper-summary/lucy-mack-smith-history-1844-1845/43"
+    },
+    {
+     "label": "Lucy Mack Smith, History, 1844-1845, book 4, page [2] (Joseph Smith Papers)",
+     "url": "https://www.josephsmithpapers.org/paper-summary/lucy-mack-smith-history-1844-1845/44"
     }
    ],
    "strength": 5,
@@ -8724,15 +8956,27 @@
   "Alma 24:12": {
    "title": "Swords that rust, stain and shine",
    "assumed": "The converted king says \"our swords have become bright\" and asks that they never be stained with blood again.",
-   "actual": "Alma 24:12-15 speaks of stained swords made bright, and of keeping them bright as a testimony. That imagery fits polished metal blades. The known Mesoamerican sword-like weapon, the macuahuitl, was a wooden club edged with obsidian. No metal swords are known from the Americas in this period, and 2 Nephi 5:14-15 has Nephi copying Laban's steel sword and teaching his people to work iron and steel.",
+   "actual": "Alma 24:12-15 speaks of stained swords made bright, and of hiding them to keep them bright as a testimony. That picture fits polished metal blades. Blood does stain metal. A 2022 training lesson for surgical instrument staff says baked-on blood can leave dark brown stains and cause corrosion. That is about stainless steel, which resists rust. Canada's Conservation Institute says salts with chloride speed up rust on iron, and blood contains such salt. The known Mesoamerican sword-like weapon, the macuahuitl, was a wooden club edged with obsidian. No metal swords are known from the Americas in this period. 2 Nephi 5:14-15 has Nephi making many swords like Laban's and teaching his people to work iron and steel.",
    "body": [
-    "<strong>Rebuttal & Rational View:</strong> Defenders answer that wood stains more deeply than metal, so stained swords suit a wooden weapon, and that \"bright\" may be figurative. The point about stains is fair. Brightness restored by cleaning is still more natural for metal."
+    "<strong>Rebuttal & Rational View:</strong> the language is about forgiveness, and a wooden macuahuitl would stain for good, which fits the king's worry. the religious meaning is clearly there. But the king also speaks of real swords that are bright, hidden and kept bright. That is most natural for metal, and metal swords from that time and place have not been found."
    ],
    "tags": [
     "swords",
     "macuahuitl"
    ],
    "sources": [
+    {
+     "label": "Alma 24, Church edition",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/24?lang=eng"
+    },
+    {
+     "label": "Processing and Care of Surgical Instruments, CIS 294, 2022",
+     "url": "https://www.eventreg.purdue.edu/info/central-service/pdf/CIS294.pdf"
+    },
+    {
+     "label": "Canadian Conservation Institute, Care and Cleaning of Iron, Note 9/6",
+     "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care-iron.html"
+    },
     {
      "label": "Macuahuitl, Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Macuahuitl"
@@ -9608,6 +9852,37 @@
    ],
    "strength": 2,
    "topic": "New Testament"
+  },
+  "Alma 36:1": {
+   "title": "A control test: chiasms in Joseph Smith's other writings",
+   "assumed": "A chiasm (ideas listed in one order, then repeated in reverse) shows an ancient Hebrew author.",
+   "actual": "People have also reported chiasms in Joseph Smith's own revelations. A Latter-day Saint writer says Charles Kroupa and Richard Shipp reported one in Doctrine and Covenants 76 in 1972. In 2010 the physicists Boyd and Farrell Edwards tested several texts in BYU Studies. The best one they knew in the Doctrine and Covenants, 88:34-39, scored P = 0.52. Put simply, a pattern like it could easily happen by accident. A chiasm in an 1838 letter from Joseph to Emma scored 0.68. Alma 36 scored 0.00018, far less likely to be an accident by their method. So short chiasms prove little, but this test did not find one like Alma 36 in the Doctrine and Covenants. The score depends on which words are picked, and Earl Wunderli disputes that choice.",
+   "body": [
+    "<strong>Rebuttal & Rational View:</strong> Alma 36 passes a statistical test that Doctrine and Covenants 88 and Joseph's letter fail. yes, that is the published result. It comes from the same two authors who had already defended Alma 36 against Wunderli, and it does not test how the elements were chosen. Even a planned chiasm would show a careful author, not by itself a Hebrew one."
+   ],
+   "tags": [
+    "chiasmus"
+   ],
+   "sources": [
+    {
+     "label": "Edwards and Edwards, When Are Chiasms Admissible as Evidence?, BYU Studies 49:4",
+     "url": "https://byustudies.byu.edu/article/when-are-chiasms-admissible-as-evidence"
+    },
+    {
+     "label": "D. Lynn Johnson on D&C 76, Latter-day Saint Magazine, 2005",
+     "url": "https://latterdaysaintmag.com/article-1-738/"
+    },
+    {
+     "label": "Earl Wunderli, Critique of Alma 36 as an Extended Chiasm, Dialogue 38:4, 2005",
+     "url": "https://www.dialoguejournal.com/articles/critique-of-alma-36-as-an-extended-chiasm/"
+    },
+    {
+     "label": "Alma 36, Church edition",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/36?lang=eng"
+    }
+   ],
+   "strength": 2,
+   "topic": "authorship"
   },
   "Alma 36:11": {
    "title": "Did the angel speak again after his “last words”?",
@@ -11209,6 +11484,34 @@
    "strength": 2,
    "topic": "geography"
   },
+  "Alma 53:18": {
+   "title": "\"Two thousand\" volunteers in an 1816 book written in Bible style",
+   "assumed": "Two thousand young volunteers marching under a godly leader has no likely source near Joseph Smith.",
+   "actual": "Gilbert Hunt's The Late War (New York, 1816) tells the War of 1812 in King James style. Chapter 35, verse 5 says Andrew Jackson took \"two thousand hardy men, who were called volunteers, because they fought freely for their country\". Alma 53 has \"two thousand of those young men\" who make a covenant \"to defend their country\" (53:18). Both have the number two thousand, fighters who choose to serve, and a country to defend. There are clear differences. Hunt's men are not called young or \"stripling\". They are Tennessee soldiers in a fight with the Creeks, led by Jackson. This likeness does not show that one book copied the other.",
+   "body": [
+    "<strong>Rebuttal & Rational View:</strong> a shared round number is coincidence, and Alma's soldiers are young men bound by a covenant, which Hunt's are not. that is reasonable. On its own this is weak evidence. It should only be shown as a likeness in style, with the differences stated."
+   ],
+   "tags": [
+    "The Late War",
+    "volunteers"
+   ],
+   "sources": [
+    {
+     "label": "Gilbert J. Hunt, The Late War, 1816, chapter 35",
+     "url": "https://archive.org/details/latewarbetween_00hunt"
+    },
+    {
+     "label": "Alma 53, Church edition",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/53?lang=eng"
+    },
+    {
+     "label": "FAIR, Does The Late War talk of 2000 striplings? (believers' reply)",
+     "url": "https://fairlatterdaysaints.org/answers/Question:_Does_Gilbert_Hunt%27s_%27%27The_Late_War%27%27_talk_of_2000_%22striplings%22_who_go_to_war%3F"
+    }
+   ],
+   "strength": 2,
+   "topic": "1800s politics"
+  },
   "Alma 54:11": {
    "title": "“Child of hell” comes from Jesus' rebuke of the Pharisees",
    "assumed": "Moroni's insult to Ammoron is a Nephite soldier's own language.",
@@ -11783,9 +12086,10 @@
   "Helaman 6:22": {
    "title": "Secret signs, secret words, and protecting a brother whatever he does",
    "assumed": "The Gadianton robbers were an ancient American criminal society.",
-   "actual": "The band has secret signs and secret words to recognize a 'brother' who has 'entered into the covenant', a duty to protect him whatever he does, and its own tribunal for members who reveal its secrets (verse 24). It also fills the judgment seats (7:4). These were the public charges against Freemasonry after William Morgan of Batavia, New York, disappeared in September 1826 while preparing to publish Masonic secrets. The backlash produced the Anti-Masonic Party. The Book of Mormon was dictated in New York and neighboring Pennsylvania in 1828 and 1829.",
+   "actual": "The band has secret signs and secret words to recognize a 'brother' who has 'entered into the covenant', a duty to protect him whatever he does, and its own tribunal for members who reveal its secrets (verse 24). It also fills the judgment seats (7:4). These were the public charges against Freemasonry after William Morgan of Batavia, New York, disappeared in September 1826 while preparing to publish Masonic secrets. The backlash produced the Anti-Masonic Party. The Book of Mormon was dictated in New York and neighboring Pennsylvania in 1828 and 1829.<br><br>Some people in 1831 read the book this way. On 24 March 1831 the Ohio Star of Ravenna reprinted a line from the Geauga Gazette: \"The Mormon Bible is anti-masonic\". It added that its followers, as far as the editor could tell, were all anti-masons. The Gazette of 15 March is also reported to have quoted Martin Harris, one of the Three Witnesses, calling it \"the Anti-masonick Bible\". He reportedly added that all who did not believe it would be damned.",
    "body": [
-    "<strong>Rebuttal & Rational View:</strong> Believers point out that secret oath-bound bands are common in history, and that the phrase 'secret combinations' was used for many groups besides Masons. That second point is right, and the phrase alone proves nothing. What remains is the cluster: signs, words, brotherhood, private punishment for telling, and capture of the courts, all being argued over in western New York newspapers in those years."
+    "<strong>Rebuttal & Rational View:</strong> Believers point out that secret oath-bound bands are common in history, and that the phrase 'secret combinations' was used for many groups besides Masons. That second point is right, and the phrase alone proves nothing. What remains is the cluster: signs, words, brotherhood, private punishment for telling, and capture of the courts, all being argued over in western New York newspapers in those years.",
+    "A believer can also say the 1831 lines come from newspapers that were not friendly to the church, and that the Harris remark is secondhand. That is true. The wording of the Harris quote comes to us here through historian Dan Vogel's 1989 article. We did not see the original Gazette page. The Ohio Star item we checked does not mention Harris."
    ],
    "tags": [
     "Freemasonry",
@@ -11793,6 +12097,14 @@
     "Gadianton robbers"
    ],
    "sources": [
+    {
+     "label": "Ohio Star, 24 March 1831, 'Antimasonic Religion' (transcription, B. H. Roberts Foundation)",
+     "url": "https://mormonr.org/records/qqPgcb-Kddmxc"
+    },
+    {
+     "label": "Geauga Gazette, 15 March 1831, with Vogel's Harris quotation (Dale Broadhurst's transcriptions and note)",
+     "url": "http://www.sidneyrigdon.com/dbroadhu/OH/chrd1831.htm"
+    },
     {
      "label": "Wikipedia, William Morgan (anti-Mason)",
      "url": "https://en.wikipedia.org/wiki/William_Morgan_(anti-Mason)"
@@ -13992,7 +14304,8 @@
    "actual": "He says plainly: <em>These scriptures, which ye had not with you</em>. Six centuries earlier Nephi writes that <em>all the proud and they who do wickedly shall be as stubble</em> and <em>the day cometh that they must be burned</em> (1 Nephi 22:15), that the righteous are led up <em>as calves of the stall</em> (22:24), that the Messiah rises <em>with healing in his wings</em> (2 Nephi 25:13), that <em>the day that cometh shall burn them up, saith the Lord of Hosts</em> (2 Nephi 26:4), and that the <em>Son of Righteousness</em> will appear (2 Nephi 26:9). Each one is from Malachi 4:1-2.",
    "body": [
     "<strong>Rebuttal & Rational View:</strong> FAIR says the translation may simply use Bible language for a similar idea. The blog Scriptural Mormonism suggests that Nephi, who credits \"the prophet\", is quoting a lost writer such as Zenos. Fire and stubble are common images, so one parallel would prove nothing. Five phrases from two consecutive verses of Malachi are a different matter, and the lost source is a guess made to solve this problem.",
-    "The order of dictation explains it simply. Most scholars, including LDS ones, think Joseph Smith dictated 1 and 2 Nephi last, after 3 Nephi. By then Malachi 4 was already part of the book. An author who had just dictated it would echo it. A prophet in 550 BC could not."
+    "The order of dictation explains it simply. Most scholars, including LDS ones, think Joseph Smith dictated 1 and 2 Nephi last, after 3 Nephi. By then Malachi 4 was already part of the book. An author who had just dictated it would echo it. A prophet in 550 BC could not.",
+    "You can test this with a word search. Take five phrases from Malachi 4:1-2: \"stubble\", \"burn them up\", \"healing in his wings\", \"calves of the stall\" and \"Righteousness\" as a name for the Messiah. None of them is used that way in Mosiah, Alma or Helaman, which were dictated before Jesus recites Malachi. They appear after it, in Ether 9:22 and in 1 and 2 Nephi. In the story, the Nephites had Nephi's plates for all those centuries and never repeat him."
    ],
    "tags": [
     "Malachi",
@@ -14801,6 +15114,46 @@
    "strength": 4,
    "topic": "language"
   },
+  "Mormon 9:33": {
+   "title": "Does Egyptian take less room than Hebrew? No one can measure it here",
+   "assumed": "The Nephites wrote in reformed Egyptian because it fit much more text on a plate than Hebrew.",
+   "actual": "The verse says they would have written in Hebrew if the plates had been large enough. There is no known text in this reformed Egyptian with a checked translation, so its length cannot be compared with Hebrew. Real Egyptian writing does not always save space. One sign can stand for a whole word. Scribes also added extra sound signs and signs that only show what kind of word is meant. Joseph Smith's circle later described Egyptian as extremely compact. In the 1835 Grammar and Alphabet, mostly written by W. W. Phelps, one character carries about 150 English words about stars and planets. A rule there says one character's meaning can grow from 5 parts of speech to 25, 125 and 625. The Church says these translations do not match what Egyptologists recognize today.",
+   "body": [
+    "<strong>Rebuttal & Rational View:</strong> Demotic and hieratic were abbreviated scripts, one sign can mean a whole word, and the Grammar book was mostly Phelps's work. all three points have support. But no one has a measured sample of reformed Egyptian, so the space claim is untested. The Church itself says Joseph's history reports he worked on the grammar, and that its translations do not match Egyptology."
+   ],
+   "tags": [
+    "reformed Egyptian",
+    "Kirtland Egyptian papers"
+   ],
+   "sources": [
+    {
+     "label": "Mormon 9, Church edition",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/9?lang=eng"
+    },
+    {
+     "label": "Joseph Smith Papers, Grammar and Alphabet of the Egyptian Language, page 1",
+     "url": "https://www.josephsmithpapers.org/paper-summary/grammar-and-alphabet-of-the-egyptian-language-circa-july-circa-november-1835/7"
+    },
+    {
+     "label": "Joseph Smith Papers, Grammar and Alphabet, second part, fifth degree",
+     "url": "https://www.josephsmithpapers.org/paper-summary/grammar-and-alphabet-of-the-egyptian-language-circa-july-circa-november-1835/94"
+    },
+    {
+     "label": "Gospel Topics Essay, Translation and Historicity of the Book of Abraham",
+     "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/translation-and-historicity-of-the-book-of-abraham?lang=eng"
+    },
+    {
+     "label": "Scripture Central, Compact Egyptian Script (believers' case)",
+     "url": "https://scripturecentral.org/evidence/compact-egyptian-script"
+    },
+    {
+     "label": "Egyptian hieroglyphs, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+    }
+   ],
+   "strength": 3,
+   "topic": "language"
+  },
   "Mormon 9:34": {
    "title": "'None other people knoweth our language', yet Anthon supposedly certified it",
    "assumed": "Smith's 1838 history says that Professor Anthon confirmed the translation of the characters.",
@@ -15499,7 +15852,8 @@
    "actual": "Mammoths and mastodons did live in the Americas. Scripture Central says most fossils date to no later than about 10,000 BC, and it lists a few disputed later dates. DNA in Yukon soil suggests small mammoth groups lasted some thousands of years longer in the far north. No evidence shows anyone in the Americas taming one. Cureloms and cumoms are left untranslated and undescribed.",
    "body": [
     "<strong>Rebuttal & Rational View:</strong> The believer's best reply is that late survival is possible and that the Jaredites are early. Scripture Central adds fairly that this \"certainly doesn't prove\" the passage.",
-    "American elephants were a popular subject in Joseph Smith's day. Charles Willson Peale dug up a mastodon in New York in 1801 and showed it in Philadelphia, and Jefferson reported a tradition that the mammoth still lived in the north. A book about ancient America would be expected to include them."
+    "American elephants were a popular subject in Joseph Smith's day. Charles Willson Peale dug up a mastodon in New York in 1801 and showed it in Philadelphia, and Jefferson reported a tradition that the mammoth still lived in the north. A book about ancient America would be expected to include them.",
+    "The verse is also hard for the idea that \"horse\" may stand for a tapir or a deer. Three animals here have familiar names, and two were left as cureloms and cumoms. So the translator did keep a strange name when an animal had no English word. Believers answer that a translator may use a close English word when there is one, and copy the name only when there is none. That is possible, but it gives no rule for telling which animals are meant literally."
    ],
    "tags": [
     "Elephants",
@@ -16094,9 +16448,10 @@
   "Moroni 8:9": {
    "title": "Infant baptism called 'solemn mockery'",
    "assumed": "Mormon wrote this letter to settle a Nephite dispute in the late fourth century.",
-   "actual": "The letter answers a Christian debate: whether infants need baptism to remove Adam's curse (8:8), whether unbaptized infants are lost (8:12-13), and whether baptism replaces circumcision (8:8). These were the standard points between Baptists and infant-baptizing churches. Alexander Campbell debated baptism with John Walker in 1820 and infant baptism with W. L. McCalla in 1823, and the debates were published. The Nephites are not said to have had any teacher of infant baptism, and the letter does not explain where the practice came from.",
+   "actual": "The letter answers a Christian debate: whether infants need baptism to remove Adam's curse (8:8), whether unbaptized infants are lost (8:12-13), and whether baptism replaces circumcision (8:8). These were the standard points between Baptists and infant-baptizing churches. Alexander Campbell debated baptism with John Walker in 1820 and infant baptism with W. L. McCalla in 1823, and the debates were published. The Nephites are not said to have had any teacher of infant baptism, and the letter does not explain where the practice came from.<br><br>Campbell noticed this pattern early. In February 1831 he wrote that the book takes up \"every error and almost every truth discussed in N. York\" over ten years. His list starts with infant baptism, ordination and the trinity. It goes on through the fall, the atonement, church government and who may baptize. It ends with freemasonry, republican government and the rights of man (Millennial Harbinger, volume 2, page 93; page 13 of the 1832 Boston reprint).",
    "body": [
-    "<strong>Rebuttal & Rational View:</strong> Believers reply that Old World Christians were also disputing infant baptism around AD 400, in Augustine's day, so the date is not absurd. That is a good point about the idea. The Nephites had no contact with those Christians, and Mormon 9 and Moroni 8 both answer questions that Smith's neighbors were asking."
+    "<strong>Rebuttal & Rational View:</strong> Believers reply that Old World Christians were also disputing infant baptism around AD 400, in Augustine's day, so the date is not absurd. That is a good point about the idea. The Nephites had no contact with those Christians, and Mormon 9 and Moroni 8 both answer questions that Smith's neighbors were asking.",
+    "A believer can also say that the book was written for readers in the latter days (Mormon 8:35), so it should speak to their arguments. They can add that Campbell was an opponent. Both points are fair. His list is one man's reading, not proof of who wrote the book. It does show that a well-informed reader saw these as local, current debates within a year of publication."
    ],
    "tags": [
     "infant baptism",
@@ -16104,6 +16459,14 @@
     "1820s debate"
    ],
    "sources": [
+    {
+     "label": "Alexander Campbell, Delusions, Millennial Harbinger 2 (7 February 1831), p. 93",
+     "url": "https://archive.org/details/millennialharbinger1831"
+    },
+    {
+     "label": "Campbell, Delusions: An Analysis of the Book of Mormon (Boston, 1832), p. 13",
+     "url": "https://archive.org/details/delusionsanalysi01camp"
+    },
     {
      "label": "Wikipedia, Alexander Campbell (minister)",
      "url": "https://en.wikipedia.org/wiki/Alexander_Campbell_(minister)"
@@ -16252,6 +16615,43 @@
    ],
    "strength": 5,
    "topic": "New Testament"
+  },
+  "Moroni 10:31": {
+   "title": "The book ends where it began to quote: Isaiah 52",
+   "assumed": "Moroni's last call, and the same words earlier in the book, come from scripture that Lehi's family carried from Jerusalem.",
+   "actual": "Moroni writes, \"awake, and arise from the dust, O Jerusalem\" and \"put on thy beautiful garments.\" This draws on Isaiah 52:1-2. His next words, \"strengthen thy stakes\", are in Isaiah 54:2. David Bokovoy showed that Isaiah 52:1-2 runs through the whole book. Lehi echoes it (2 Nephi 1:13-14, 23). Jacob's first recorded sermon quotes it (2 Nephi 8:24-25). Jesus quotes it (3 Nephi 20:36-37). Moroni returns to it at the end. Most scholars date Isaiah 40 to 55 to about 540 BC, during the exile in Babylon. Lehi left Jerusalem about 600 BC.",
+   "body": [
+    "<strong>Rebuttal & Rational View:</strong> A believer can answer that Isaiah himself wrote these chapters around 700 BC, so they were on the brass plates. Moroni could then simply be repeating a text his people loved. The repeated use also shows careful design, and Bokovoy reads it as a strong literary ending. That reading is fair. The problem is the date. If Isaiah 52 was written about 540 BC, then Lehi could not have echoed it, and Jacob could not have quoted it. The issue is then built into the book's beginning, middle and end, not only into one copied chapter. Bokovoy set the history question aside in his articles and studied the verses as literature. So the dating argument here is not a conclusion he argued in those posts."
+   ],
+   "tags": [
+    "Isaiah 52",
+    "Second Isaiah",
+    "David Bokovoy"
+   ],
+   "sources": [
+    {
+     "label": "David Bokovoy, Deutero-Isaiah in the Book of Mormon, part 1 (2014)",
+     "url": "https://www.patheos.com/blogs/davidbokovoy/?p=353"
+    },
+    {
+     "label": "David Bokovoy, Deutero-Isaiah in the Book of Mormon, part 2 (2014)",
+     "url": "https://www.patheos.com/blogs/davidbokovoy/?p=377"
+    },
+    {
+     "label": "Isaiah 52, King James Version",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/52?lang=eng"
+    },
+    {
+     "label": "Isaiah 54, King James Version",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/54?lang=eng"
+    },
+    {
+     "label": "Moroni 10, Church edition",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/10?lang=eng"
+    }
+   ],
+   "strength": 4,
+   "topic": "Old Testament dating"
   },
   "Moroni 10:34": {
    "title": "'The great Jehovah, the Eternal Judge of both quick and dead'",
