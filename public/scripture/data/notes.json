@@ -14496,6 +14496,40 @@
    "strength": 3,
    "topic": "1800s religion"
   },
+  "3 Nephi 28:6": {
+   "title": "John's lost parchment grew by 111 words",
+   "assumed": "Joseph Smith translated an old parchment by John that says John never died.",
+   "actual": "Jesus tells the three disciples that they want what \"John, my beloved\" wanted. In April 1829 Joseph Smith had dictated a text on that same question. Its heading says it was \"translated from parchment, written and hid up by\" John himself. The 1833 printing has 141 words. The 1835 printing has 252, under the same heading. New lines give Peter, James and John \"the keys of this ministry\".",
+   "body": [
+    "A finished document does not get longer. The new lines name the same three men who, by 1835, were said to have given Joseph Smith his authority. Today it is Doctrine and Covenants 7, still described as a translation of John's record.",
+    "<strong>Rebuttal & Rational View:</strong> Believers point out that he never claimed to hold the parchment. He saw it in vision, so he could have seen more of it later, or been told to add to it. That keeps the claim from being tested. It also means that \"translated\" did not mean turning the words of one text into English, which matters for the Book of Mormon too."
+   ],
+   "tags": [
+    "Doctrine and Covenants 7",
+    "changed revelation",
+    "translation"
+   ],
+   "sources": [
+    {
+     "label": "Book of Commandments, 1833, page 18",
+     "url": "https://www.josephsmithpapers.org/paper-summary/book-of-commandments-1833/22"
+    },
+    {
+     "label": "Doctrine and Covenants, 1835, page 160",
+     "url": "https://www.josephsmithpapers.org/paper-summary/doctrine-and-covenants-1835/168"
+    },
+    {
+     "label": "Doctrine and Covenants, 1835, page 161",
+     "url": "https://www.josephsmithpapers.org/paper-summary/doctrine-and-covenants-1835/169"
+    },
+    {
+     "label": "Doctrine and Covenants 7, Church edition",
+     "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/7?lang=eng"
+    }
+   ],
+   "strength": 5,
+   "topic": "text edits"
+  },
   "3 Nephi 28:7": {
    "title": "Three undying disciples rest on a rumor John denies",
    "assumed": "Three Nephites asked to live until Jesus returns, as the apostle John had done.",
@@ -15607,6 +15641,37 @@
    ],
    "strength": 4,
    "topic": "New Testament"
+  },
+  "Ether 5:3": {
+   "title": "What Martin Harris said about seeing the plates",
+   "assumed": "The witnesses saw the gold plates the way anyone sees an object on a table.",
+   "actual": "Moroni says the three will \"know of a surety\". In April 1838 Stephen Burnett, who was leaving the church, wrote that he had heard Martin Harris tell a public meeting that he \"never saw the plates with his natural eyes only in vision or imagination\". Burnett says that was what ended his own belief. The letter is copied into Joseph Smith's own letterbook.",
+   "body": [
+    "Harris spoke after Burnett at a later meeting, and Burnett recorded that too. Harris said the Book of Mormon was true. He had lifted the plates many times in a box with a cloth over them, but \"he never saw them only as he saw a city through a mountain\".",
+    "Burnett also wrote that, according to Harris, the eight other witnesses never saw the plates and were slow to sign for that reason. Harris was not one of the eight.",
+    "<strong>Rebuttal & Rational View:</strong> This is one man's report, written after he had left. Harris kept saying for the rest of his life that he had seen the angel and the plates, and some later reports have him say he saw them with his own eyes. None of the three witnesses is known to have taken back his printed statement. Even so, the report is early, it includes Harris's reply in favor of the book, and it describes a vision."
+   ],
+   "tags": [
+    "Three Witnesses",
+    "Martin Harris",
+    "1838"
+   ],
+   "sources": [
+    {
+     "label": "Stephen Burnett's letter, April 1838, Joseph Smith Letterbook 2",
+     "url": "https://www.josephsmithpapers.org/paper-summary/letterbook-2/69"
+    },
+    {
+     "label": "Three Witnesses, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Three_Witnesses"
+    },
+    {
+     "label": "A believing answer, FAIR",
+     "url": "https://www.fairlatterdaysaints.org/answers/Book_of_Mormon/Witnesses/%22Eye_of_Faith%22_and_%22Spiritual_Eye%22_statements_by_Martin_Harris"
+    }
+   ],
+   "strength": 4,
+   "topic": "folk magic"
   },
   "Ether 5:4": {
    "title": "Three witnesses and a verse added to 1 John",
