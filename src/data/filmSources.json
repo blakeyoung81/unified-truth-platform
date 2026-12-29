@@ -1,0 +1,1630 @@
+[
+ {
+  "key": "scripture",
+  "title": "Scripture and first printings",
+  "items": [
+   {
+    "n": 1,
+    "author": "Joseph Smith",
+    "title": "The Book of Mormon, first edition",
+    "where": "E. B. Grandin, Palmyra, 1830",
+    "url": "https://archive.org/details/bookofmormonacco1830smit"
+   },
+   {
+    "n": 2,
+    "title": "A Book of Commandments",
+    "where": "W. W. Phelps & Co., Zion, 1833",
+    "url": "https://archive.org/details/per_utah-and-the-mormons_a-book-of-commandments-_1833"
+   },
+   {
+    "n": 3,
+    "title": "Doctrine and Covenants, first edition",
+    "where": "F. G. Williams & Co., Kirtland, 1835",
+    "url": "https://archive.org/details/GR_711"
+   },
+   {
+    "n": 4,
+    "title": "Doctrine and Covenants, sections 87, 130 and 132, today’s text",
+    "where": "The Church of Jesus Christ of Latter-day Saints, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/87"
+   },
+   {
+    "n": 5,
+    "title": "The Pearl of Great Price: Joseph Smith-History and the Book of Abraham, today’s text",
+    "where": "The Church of Jesus Christ of Latter-day Saints, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1"
+   },
+   {
+    "n": 6,
+    "title": "King James Bible",
+    "where": "1611 and today’s printing"
+   },
+   {
+    "n": 7,
+    "title": "Hebrew Bible text",
+    "where": "Sefaria, read December 2026",
+    "url": "https://www.sefaria.org"
+   },
+   {
+    "n": 8,
+    "author": "Eep Talstra Centre for Bible and Computer",
+    "title": "Great Isaiah Scroll (1QIsa-a), transcription of the Hebrew; the English is ours",
+    "where": "ETCBC/dss, after Martin Abegg, read December 2026",
+    "url": "https://github.com/ETCBC/dss"
+   },
+   {
+    "n": 9,
+    "title": "Codex Vaticanus, printed facsimile of the New Testament",
+    "where": "Internet Archive, manuscript, 300s",
+    "url": "https://archive.org/details/codexvaticanusnt_202003"
+   },
+   {
+    "n": 10,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Doctrine and Covenants, sections 9, 19, 20, 76, 77, 84, 107, 111, 115, 128, 130 and 132, and Official Declaration 1",
+    "where": "today’s text, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/77"
+   },
+   {
+    "n": 11,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Joseph Smith Translation, Genesis 50",
+    "where": "today’s text, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/jst/jst-gen/50"
+   },
+   {
+    "n": 12,
+    "title": "The Holy Bible, with Canne’s notes, pages 508 and 509 (Isaiah 5:24; 6:8)",
+    "where": "Collins and Co., New York, 1816",
+    "url": "https://archive.org/details/holybiblecontain1816newy"
+   },
+   {
+    "n": 13,
+    "title": "Doctrine and Covenants 8, 42:18, 57, 86, 90:37, 95:7, 97, 101, 109:60, 122:9 and 124",
+    "where": "today’s text, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8"
+   },
+   {
+    "n": 14,
+    "title": "Doctrine and Covenants, first edition, pages 216, 233, 239 and 254",
+    "where": "F. G. Williams & Co., Kirtland, 1835",
+    "url": "https://archive.org/details/GR_711"
+   },
+   {
+    "n": 15,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Bible Dictionary: Sabaoth",
+    "where": "today’s text, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sabaoth"
+   },
+   {
+    "n": 16,
+    "author": "Joseph Smith",
+    "title": "The Book of Mormon, 1840 edition",
+    "where": "Nauvoo, 1840",
+    "url": "https://archive.org/details/the-book-of-mormon-1840-nauvoo-edition"
+   },
+   {
+    "n": 17,
+    "title": "The Book of Mormon, 1837 edition",
+    "where": "Kirtland, 1837"
+   },
+   {
+    "n": 18,
+    "title": "Leningrad Codex, the Hebrew Bible",
+    "where": "manuscript, about 1008"
+   },
+   {
+    "n": 19,
+    "title": "Septuagint, the old Greek translation of the Bible",
+    "where": "used for Isaiah"
+   },
+   {
+    "n": 20,
+    "title": "Hebrew Bible in English",
+    "where": "Jewish Publication Society, 1985"
+   },
+   {
+    "n": 21,
+    "title": "Modern Bibles compared at Isaiah 13",
+    "where": "NIV, ESV, Christian Standard and New King James"
+   }
+  ]
+ },
+ {
+  "key": "old-pages",
+  "title": "Old books, papers and letters",
+  "items": [
+   {
+    "n": 22,
+    "author": "E. D. Howe",
+    "title": "Mormonism Unvailed",
+    "where": "Painesville, Ohio, 1834",
+    "url": "https://archive.org/details/mormonismunvaile00howe"
+   },
+   {
+    "n": 23,
+    "author": "Alexander Campbell",
+    "title": "“Delusions”",
+    "where": "Millennial Harbinger, February 1831",
+    "url": "https://archive.org/details/millennialharbinger1831"
+   },
+   {
+    "n": 24,
+    "author": "Lucy Smith",
+    "title": "Biographical Sketches of Joseph Smith the Prophet",
+    "where": "Liverpool, 1853",
+    "url": "https://archive.org/details/BiographicalSketchesOfJosephSmithTheProphet"
+   },
+   {
+    "n": 25,
+    "author": "William Morgan",
+    "title": "Illustrations of Masonry",
+    "where": "Printed for the author, 1826",
+    "url": "https://archive.org/details/illustrationsofm00morg"
+   },
+   {
+    "n": 26,
+    "author": "Willoughby Mynors",
+    "title": "Comfort under Affliction",
+    "where": "London, 1716",
+    "url": "https://archive.org/details/bim_eighteenth-century_comfort-under-affliction_mynors-willoughby_1716"
+   },
+   {
+    "n": 27,
+    "title": "Fraser’s Magazine, page 230",
+    "where": "London, February 1873",
+    "url": "https://archive.org/details/sim_frasers-magazine_1873-02_7_38"
+   },
+   {
+    "n": 28,
+    "title": "Camp meeting report, page 313",
+    "where": "Methodist Magazine 9, August 1826",
+    "url": "https://archive.org/details/sim_methodist-review_1826-08_9_8"
+   },
+   {
+    "n": 29,
+    "title": "The Evening and the Morning Star",
+    "where": "Independence, Missouri, July 1832",
+    "url": "https://archive.org/details/per_utah-and-the-mormons_evening-and-morning-star_1832-07_1_2"
+   },
+   {
+    "n": 30,
+    "author": "Oliver Cowdery",
+    "title": "Letter VII, page 158",
+    "where": "Messenger and Advocate, July 1835",
+    "url": "https://archive.org/details/LDSMessengerAndAdvocate18341837"
+   },
+   {
+    "n": 31,
+    "author": "Joseph Smith, editor",
+    "title": "The Book of Abraham and its three facsimiles",
+    "where": "Times and Seasons 3, March to May 1842",
+    "url": "https://archive.org/details/TimesAndSeasonsVol3"
+   },
+   {
+    "n": 32,
+    "title": "Signed statement on marriage, pages 939 to 940",
+    "where": "Times and Seasons 3, 1 October 1842",
+    "url": "https://archive.org/details/per_utah-and-the-mormons_times-and-seasons_1842-10-01_3_23"
+   },
+   {
+    "n": 33,
+    "title": "Nauvoo Expositor",
+    "where": "Nauvoo, Illinois, 7 June 1844",
+    "url": "https://archive.org/details/NauvooExpositor1844"
+   },
+   {
+    "n": 34,
+    "title": "A Brief Account of the Discovery of the Brass Plates",
+    "where": "Nauvoo; Library of Congress, 24 June 1843",
+    "url": "https://archive.org/details/loc-broadsides-ephemer-2021769002-a-brief-account-of-the-discovery-of-the"
+   },
+   {
+    "n": 35,
+    "author": "Ethan Smith",
+    "title": "View of the Hebrews",
+    "where": "Poultney, Vermont, 1823; second edition 1825",
+    "url": "https://archive.org/details/ViewOfTheHebrews1823EthanSmith"
+   },
+   {
+    "n": 36,
+    "author": "Adam Clarke",
+    "title": "The Holy Bible, with a Commentary and Critical Notes",
+    "where": "on Colossians 2:22, words added in Joseph Smith’s Bible, 1800s"
+   },
+   {
+    "n": 37,
+    "author": "Gilbert J. Hunt",
+    "title": "The Late War",
+    "where": "New York, 1816",
+    "url": "https://archive.org/details/latewarbetween_00hunt"
+   },
+   {
+    "n": 38,
+    "title": "The First Book of Napoleon",
+    "where": "Edinburgh, 1809",
+    "url": "https://archive.org/details/firstbooknapole00gruagoog"
+   },
+   {
+    "n": 39,
+    "author": "Timothy Dwight",
+    "title": "The Conquest of Canaan",
+    "where": "Hartford, 1785",
+    "url": "https://archive.org/details/bim_eighteenth-century_the-conquest-of-canaan-_dwight-timothy_1785"
+   },
+   {
+    "n": 40,
+    "author": "Charles Anthon",
+    "title": "Letter to T. W. Coit, 3 April 1841",
+    "where": "in John A. Clark, Gleanings by the Way, 1842",
+    "url": "https://archive.org/details/gleaningsbyway00clarrich"
+   },
+   {
+    "n": 41,
+    "author": "George Washington",
+    "title": "Address to the Inhabitants of Canada",
+    "where": "Founders Online, National Archives, September 1775",
+    "url": "https://founders.archives.gov/documents/Washington/03-01-02-0358"
+   },
+   {
+    "n": 42,
+    "title": "Interview of Emma Smith by Joseph Smith III",
+    "where": "Saints’ Herald, 1 October 1879"
+   },
+   {
+    "n": 43,
+    "author": "Brigham Young",
+    "title": "Discourse, 9 April 1852, pages 50 to 51",
+    "where": "Journal of Discourses 1, Liverpool, 1854",
+    "url": "https://archive.org/details/per_utah-and-the-mormons_journal-of-discourses-_brigham-young-_1854_1"
+   },
+   {
+    "n": 44,
+    "author": "Brigham Young",
+    "title": "Discourse, 21 September 1856, page 54",
+    "where": "Journal of Discourses 4, Liverpool, 1857",
+    "url": "https://archive.org/details/per_utah-and-the-mormons_journal-of-discourses-_brigham-young-_1857_4"
+   },
+   {
+    "n": 45,
+    "author": "Orson Pratt",
+    "title": "Discourse, 5 May 1870, page 362",
+    "where": "Journal of Discourses 13, Liverpool, 1871",
+    "url": "https://archive.org/details/per_utah-and-the-mormons_journal-of-discourses-_brigham-young-_1871_13"
+   },
+   {
+    "n": 46,
+    "author": "Joshua Seixas",
+    "title": "Manual Hebrew Grammar, second edition",
+    "where": "Andover, 1834",
+    "url": "https://archive.org/details/manualhebrewgram00seix"
+   },
+   {
+    "n": 47,
+    "author": "William Smith",
+    "title": "William Smith on Mormonism, page 27",
+    "where": "Lamoni, Iowa; as described by the Joseph Smith Papers editors, 1883",
+    "url": "https://archive.org/details/williamsmithonmo00smit"
+   },
+   {
+    "n": 48,
+    "author": "William Clayton",
+    "title": "Journal, 18 May 1843",
+    "where": "as printed; typed extracts",
+    "url": "https://archive.org/stream/WilliamClaytonJournal/WilliamClaytonJournal_djvu.txt"
+   },
+   {
+    "n": 49,
+    "author": "Brigham Young",
+    "title": "Discourse, 8 June 1873",
+    "where": "Deseret News, 18 June 1873, quoted in David John Buerger, Dialogue 15:1, 1982"
+   },
+   {
+    "n": 50,
+    "author": "Emily D. P. Young",
+    "title": "Statement, page 240",
+    "where": "The Historical Record 6, May 1887"
+   },
+   {
+    "n": 51,
+    "author": "Heber C. Kimball",
+    "title": "Letter to Parley P. Pratt, 17 June 1842",
+    "where": "from a transcript"
+   },
+   {
+    "n": 52,
+    "author": "Mary Elizabeth Rollins Lightner",
+    "title": "Remarks and statement, about 1905",
+    "where": "read in published copies"
+   },
+   {
+    "n": 53,
+    "author": "Joseph Smith",
+    "title": "Letter on slavery, page 291",
+    "where": "Messenger and Advocate, April 1836",
+    "url": "https://archive.org/details/LDSMessengerAndAdvocate18341837"
+   },
+   {
+    "n": 54,
+    "author": "Joseph Smith",
+    "title": "Views of the Powers and Policy of the Government of the United States",
+    "where": "Nauvoo, Illinois, 1844",
+    "url": "https://www.josephsmithpapers.org/paper-summary/general-smiths-views-of-the-powers-and-policy-of-the-government-of-the-united-states-circa-26-january-7-february-1844/1"
+   },
+   {
+    "n": 55,
+    "author": "Wilford Woodruff",
+    "title": "Journal, 8 May 1884 (page 357) and 22 August 1863",
+    "where": "read in published copies, 1863 and 1884"
+   },
+   {
+    "n": 56,
+    "author": "David Whitmer",
+    "title": "An Address to All Believers in Christ",
+    "where": "1887",
+    "url": "https://archive.org/details/addresstoallbeli00whit"
+   },
+   {
+    "n": 57,
+    "author": "Charles Anthon",
+    "title": "Letter to E. D. Howe, 17 February 1834",
+    "where": "in Mormonism Unvailed, pages 270 to 272, 1834",
+    "url": "https://archive.org/details/mormonismunvaile00howe"
+   },
+   {
+    "n": 58,
+    "author": "Helen Mar Kimball Whitney",
+    "title": "Letter to her children",
+    "where": "30 March 1881"
+   },
+   {
+    "n": 59,
+    "title": "Wayne Sentinel",
+    "where": "Palmyra, New York, 16 February and 11 October 1825"
+   },
+   {
+    "n": 60,
+    "title": "Painesville Telegraph",
+    "where": "Painesville, Ohio, 21 December 1832"
+   },
+   {
+    "n": 61,
+    "author": "John C. Bennett",
+    "title": "Letter printed in the Sangamo Journal",
+    "where": "19 August 1842"
+   },
+   {
+    "n": 62,
+    "author": "John Wesley",
+    "title": "Explanatory Notes upon the Old Testament, on Isaiah 2:16",
+    "where": "1765"
+   },
+   {
+    "n": 63,
+    "author": "Francis Brown, S. R. Driver and Charles A. Briggs",
+    "title": "A Hebrew and English Lexicon of the Old Testament",
+    "where": "1906",
+    "url": "https://archive.org/details/hebrewenglishlex00browuoft"
+   },
+   {
+    "n": 64,
+    "author": "Jean-François Champollion",
+    "title": "Lettre à M. Dacier",
+    "where": "Paris, 1822",
+    "url": "https://archive.org/details/bnf-bpt6k1040333p"
+   },
+   {
+    "n": 65,
+    "title": "Rosetta Stone",
+    "where": "British Museum, 196 BC"
+   },
+   {
+    "n": 66,
+    "title": "Babylonian Chronicle",
+    "where": "British Museum 21946"
+   },
+   {
+    "n": 67,
+    "author": "David H. Burr",
+    "title": "Map of the State of New-York",
+    "where": "1832"
+   },
+   {
+    "n": 68,
+    "author": "Laurie & Whittle, after D’Anville and Niebuhr",
+    "title": "Map of Arabia",
+    "where": "Library of Congress, 1794"
+   }
+  ]
+ },
+ {
+  "key": "jsp",
+  "title": "Joseph Smith Papers",
+  "items": [
+   {
+    "n": 69,
+    "title": "History, circa Summer 1832",
+    "where": "The Joseph Smith Papers",
+    "url": "https://www.josephsmithpapers.org/paper-summary/history-circa-summer-1832/1"
+   },
+   {
+    "n": 70,
+    "title": "Revelation, circa August 1830 (Doctrine and Covenants 27)",
+    "where": "The Joseph Smith Papers",
+    "url": "https://www.josephsmithpapers.org/paper-summary/revelation-circa-august-1830-dc-27/1"
+   },
+   {
+    "n": 71,
+    "title": "Revelation, 25 December 1832 (Doctrine and Covenants 87)",
+    "where": "The Joseph Smith Papers",
+    "url": "https://www.josephsmithpapers.org/paper-summary/revelation-25-december-1832-dc-87/1"
+   },
+   {
+    "n": 72,
+    "title": "Introduction to State of New York v. Joseph Smith",
+    "where": "The Joseph Smith Papers, 1826",
+    "url": "https://www.josephsmithpapers.org/paper-summary/introduction-to-state-of-new-york-v-js-a"
+   },
+   {
+    "n": 73,
+    "title": "Blessing to Joseph Kingsbury",
+    "where": "The Joseph Smith Papers, 23 March 1843",
+    "url": "https://www.josephsmithpapers.org/paper-summary/blessing-to-joseph-kingsbury-23-march-1843"
+   },
+   {
+    "n": 74,
+    "title": "Marriage certificate for Joseph Kingsbury and Sarah Ann Whitney",
+    "where": "The Joseph Smith Papers, 29 April 1843",
+    "url": "https://www.josephsmithpapers.org/paper-summary/marriage-certificate-for-joseph-kingsbury-and-sarah-ann-whitney-29-april-1843/"
+   },
+   {
+    "n": 75,
+    "title": "Letter to Nancy Rigdon (attributed), as printed by John C. Bennett",
+    "where": "The Joseph Smith Papers, circa April 1842",
+    "url": "https://www.josephsmithpapers.org/paper-summary/appendix-letter-to-nancy-rigdon-circa-mid-april-1842/1"
+   },
+   {
+    "n": 76,
+    "title": "Discourse",
+    "where": "The Joseph Smith Papers, 26 May 1844",
+    "url": "https://www.josephsmithpapers.org/paper-summary/discourse-26-may-1844/15"
+   },
+   {
+    "n": 77,
+    "title": "Copy of the hypocephalus (Facsimile 2)",
+    "where": "The Joseph Smith Papers, circa 1835 to 1842",
+    "url": "https://www.josephsmithpapers.org/paper-summary/copy-of-hypocephalus-between-circa-july-1835-and-circa-march-1842/1"
+   },
+   {
+    "n": 78,
+    "author": "Joseph Smith",
+    "title": "Conference address, 7 April 1844, page 614",
+    "where": "Times and Seasons 5, 15 August 1844",
+    "url": "https://www.josephsmithpapers.org/paper-summary/discourse-7-april-1844-as-published-in-times-and-seasons/3"
+   },
+   {
+    "n": 79,
+    "title": "Letter to Emma Smith, 4 June 1834, letterbook copy",
+    "where": "The Joseph Smith Papers",
+    "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-4-june-1834/3"
+   },
+   {
+    "n": 80,
+    "title": "Letter to Noah C. Saxton, 4 January 1833",
+    "where": "The Joseph Smith Papers",
+    "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-noah-c-saxton-4-january-1833/4"
+   },
+   {
+    "n": 81,
+    "title": "Minutes, discourse and blessings, 14 and 15 February 1835",
+    "where": "The Joseph Smith Papers",
+    "url": "https://www.josephsmithpapers.org/paper-summary/minutes-discourse-and-blessings-14-15-february-1835/1"
+   },
+   {
+    "n": 82,
+    "title": "Minutes, 3 May 1834: the new name of the church",
+    "where": "The Joseph Smith Papers",
+    "url": "https://www.josephsmithpapers.org/paper-summary/minutes-3-may-1834/1"
+   },
+   {
+    "n": 83,
+    "title": "Discourse, 11 June 1843, reported by Willard Richards",
+    "where": "The Joseph Smith Papers",
+    "url": "https://www.josephsmithpapers.org/paper-summary/discourse-11-june-1843-a-as-reported-by-willard-richards/3"
+   },
+   {
+    "n": 84,
+    "title": "History, volume D-1, 18 May 1843",
+    "where": "The Joseph Smith Papers",
+    "url": "https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-d-1-1-august-1842-1-july-1843/195"
+   },
+   {
+    "n": 85,
+    "title": "Statement on Marriage, 1835 Doctrine and Covenants, page 251",
+    "where": "The Joseph Smith Papers",
+    "url": "https://www.josephsmithpapers.org/paper-summary/doctrine-and-covenants-1835/259"
+   },
+   {
+    "n": 86,
+    "author": "Joseph Smith Papers",
+    "title": "Letter to Newel K., Elizabeth Ann and Sarah Ann Whitney, 18 August 1842",
+    "where": "read on josephsmithpapers.org",
+    "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-newel-k-elizabeth-ann-smith-and-sarah-ann-whitney-18-august-1842/1"
+   },
+   {
+    "n": 87,
+    "author": "Joseph Smith Papers",
+    "title": "Printer’s manuscript of the Book of Mormon, page 19",
+    "where": "read on josephsmithpapers.org, about 1829 to 1830",
+    "url": "https://www.josephsmithpapers.org/paper-summary/printers-manuscript-of-the-book-of-mormon-circa-august-1829-circa-january-1830/23"
+   },
+   {
+    "n": 88,
+    "author": "Joseph Smith Papers",
+    "title": "Book of Abraham manuscripts A, B and C",
+    "where": "read on josephsmithpapers.org, 1835",
+    "url": "https://www.josephsmithpapers.org/paper-summary/book-of-abraham-manuscript-circa-july-circa-november-1835-a-abraham-14-26/1"
+   },
+   {
+    "n": 89,
+    "title": "Revelation of April 1829 on the gift of the rod, oldest copy (“the sprout”)",
+    "where": "The Joseph Smith Papers",
+    "url": "https://www.josephsmithpapers.org/paper-summary/revelation-april-1829-b-dc-8/1"
+   },
+   {
+    "n": 90,
+    "title": "Notice about John C. Bennett, dated 11 May 1842",
+    "where": "Nauvoo, Illinois",
+    "url": "https://www.josephsmithpapers.org/paper-summary/notice-11-may-1842/1"
+   },
+   {
+    "n": 91,
+    "title": "Introduction to the revelation of 2 August 1833",
+    "where": "The Joseph Smith Papers, read December 2026"
+   },
+   {
+    "n": 92,
+    "title": "Letter to Oliver Cowdery, 22 October 1829",
+    "where": "The Joseph Smith Papers, 1829",
+    "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-oliver-cowdery-22-october-1829/1"
+   },
+   {
+    "n": 93,
+    "title": "Revelation, March 1829 (Doctrine and Covenants 5)",
+    "where": "The Joseph Smith Papers, 1829",
+    "url": "https://www.josephsmithpapers.org/paper-summary/revelation-march-1829-dc-5/1"
+   },
+   {
+    "n": 94,
+    "title": "Journal, 18 December 1833",
+    "where": "The Joseph Smith Papers, Journal, 1832 to 1834",
+    "url": "https://www.josephsmithpapers.org/paper-summary/journal-1832-1834/1"
+   },
+   {
+    "n": 95,
+    "title": "Notebook of copied Egyptian characters (“Valuable Discovery”)",
+    "where": "The Joseph Smith Papers, 1835",
+    "url": "https://www.josephsmithpapers.org/paper-summary/notebook-of-copied-egyptian-characters-circa-early-july-1835/1"
+   },
+   {
+    "n": 96,
+    "title": "Stephen Burnett to Lyman Johnson, 15 April 1838",
+    "where": "The Joseph Smith Papers, Letterbook 2, page 64",
+    "url": "https://www.josephsmithpapers.org/paper-summary/letterbook-2/69"
+   },
+   {
+    "n": 97,
+    "title": "Journal and history draft, 4 May 1842",
+    "where": "The Joseph Smith Papers, 1842",
+    "url": "https://www.josephsmithpapers.org/paper-summary/journal-december-1841-december-1842/1"
+   },
+   {
+    "n": 98,
+    "author": "William Clayton",
+    "title": "Journal, 1 May 1843, on the Kinderhook plates",
+    "where": "The Joseph Smith Papers, 1843"
+   }
+  ]
+ },
+ {
+  "key": "church",
+  "title": "The church in its own words",
+  "items": [
+   {
+    "n": 99,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Book of Mormon Translation",
+    "where": "Gospel Topics Essays, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-translation"
+   },
+   {
+    "n": 100,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Book of Mormon and DNA Studies",
+    "where": "Gospel Topics Essays, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-and-dna-studies"
+   },
+   {
+    "n": 101,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Translation and Historicity of the Book of Abraham",
+    "where": "Gospel Topics Essays, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/translation-and-historicity-of-the-book-of-abraham"
+   },
+   {
+    "n": 102,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "First Vision Accounts",
+    "where": "Gospel Topics Essays, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/first-vision-accounts"
+   },
+   {
+    "n": 103,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Plural Marriage in Kirtland and Nauvoo",
+    "where": "Gospel Topics Essays, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/plural-marriage-in-kirtland-and-nauvoo"
+   },
+   {
+    "n": 104,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Race and the Priesthood",
+    "where": "Gospel Topics Essays, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/race-and-the-priesthood"
+   },
+   {
+    "n": 105,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Joseph Smith Translation of the Bible",
+    "where": "Church History Topics, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smith-translation-of-the-bible"
+   },
+   {
+    "n": 106,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Joseph Smith’s 1826 Trial",
+    "where": "Church History Topics, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smiths-1826-trial"
+   },
+   {
+    "n": 107,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Kirtland Safety Society",
+    "where": "Church History Topics, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-safety-society"
+   },
+   {
+    "n": 108,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Nauvoo Expositor",
+    "where": "Church History Topics, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-expositor"
+   },
+   {
+    "n": 109,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Jane Elizabeth Manning James",
+    "where": "Church History Topics, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james"
+   },
+   {
+    "n": 110,
+    "author": "Jeffrey R. Holland",
+    "title": "“A Promised Land”",
+    "where": "Ensign, June 1976",
+    "url": "https://www.churchofjesuschrist.org/study/ensign/1976/06/a-promised-land"
+   },
+   {
+    "n": 111,
+    "author": "Gordon B. Hinckley",
+    "title": "“The Marvelous Foundation of Our Faith”",
+    "where": "General Conference, October 2002",
+    "url": "https://www.churchofjesuschrist.org/study/general-conference/2002/10/the-marvelous-foundation-of-our-faith"
+   },
+   {
+    "n": 112,
+    "author": "Ezra Taft Benson",
+    "title": "“The Book of Mormon: Keystone of Our Religion”",
+    "where": "General Conference, October 1986",
+    "url": "https://www.churchofjesuschrist.org/study/general-conference/1986/10/the-book-of-mormon-keystone-of-our-religion"
+   },
+   {
+    "n": 113,
+    "author": "Brigham Young",
+    "title": "Speech to the Utah legislature, 5 February 1852",
+    "where": "from shorthand, published transcript",
+    "url": "https://bhroberts.org/records/X33sIb-nKJfIb/lajean_carruth_transcribes_of_brighams_speech_instituting_the_priesthood_and_temple_restrictions"
+   },
+   {
+    "n": 114,
+    "author": "First Presidency",
+    "title": "Letters and statement on the priesthood ban, 1949",
+    "where": "read in a published copy",
+    "url": "https://faenrandir.github.io/a_careful_examination/aug-2020-church-historian-communication-on-1949-first-presidency-statement"
+   },
+   {
+    "n": 115,
+    "author": "Lynn G. Robbins",
+    "title": "“Tithing: A Commandment Even for the Destitute”",
+    "where": "General Conference, April 2005",
+    "url": "https://www.churchofjesuschrist.org/study/general-conference/2005/04/tithing-a-commandment-even-for-the-destitute"
+   },
+   {
+    "n": 116,
+    "author": "M. Russell Ballard",
+    "title": "Face to Face broadcast",
+    "where": "churchofjesuschrist.org, 19 November 2017",
+    "url": "https://www.churchofjesuschrist.org/study/video/ysa-face-to-face-events/2017-10-2000-ysa-face-to-face-with-elder-oaks-and-elder-ballard"
+   },
+   {
+    "n": 117,
+    "title": "“Joy and Happiness”",
+    "where": "Ensign, September 1973",
+    "url": "https://www.churchofjesuschrist.org/study/ensign/1973/09/joy-and-happiness"
+   },
+   {
+    "n": 118,
+    "title": "“A Peaceful Heart”",
+    "where": "The Friend, September 1974",
+    "url": "https://www.churchofjesuschrist.org/study/friend/1974/09/a-peaceful-heart"
+   },
+   {
+    "n": 119,
+    "author": "Dallin H. Oaks",
+    "title": "“Recent Events Involving Church History and Forged Documents”",
+    "where": "Ensign, October 1987",
+    "url": "https://www.churchofjesuschrist.org/study/ensign/1987/10/recent-events-involving-church-history-and-forged-documents"
+   },
+   {
+    "n": 120,
+    "author": "Stanley B. Kimball",
+    "title": "“Kinderhook Plates Brought to Joseph Smith Appear to Be a Nineteenth-Century Hoax”",
+    "where": "Ensign, August 1981",
+    "url": "https://www.churchofjesuschrist.org/study/ensign/1981/08/kinderhook-plates-brought-to-joseph-smith-appear-to-be-a-nineteenth-century-hoax"
+   },
+   {
+    "n": 121,
+    "author": "Richard Lloyd Anderson",
+    "title": "“By the Gift and Power of God”",
+    "where": "Ensign, September 1977",
+    "url": "https://www.churchofjesuschrist.org/study/ensign/1977/09/by-the-gift-and-power-of-god"
+   },
+   {
+    "n": 122,
+    "author": "Joseph Fielding Smith",
+    "title": "Doctrines of Salvation",
+    "where": "Bookcraft, 1954 to 1956",
+    "url": "https://archive.org/details/JFSDoctrinesOfSalvation"
+   },
+   {
+    "n": 123,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Statement on the SEC settlement",
+    "where": "newsroom.churchofjesuschrist.org, February 2023",
+    "url": "https://newsroom.churchofjesuschrist.org/article/church-issues-statement-on-sec-settlement"
+   },
+   {
+    "n": 124,
+    "author": "F. Michael Watson",
+    "title": "Letter, and the 1993 fax from the Office of the First Presidency",
+    "where": "copies at FAIR, 16 October 1990 and 23 April 1993",
+    "url": "https://www.fairlatterdaysaints.org/answers/Book_of_Mormon_geography:Statements:First_Presidency_Letter"
+   },
+   {
+    "n": 125,
+    "author": "Spencer W. Kimball",
+    "title": "“Our Own Liahona”",
+    "where": "General Conference, October 1976",
+    "url": "https://www.churchofjesuschrist.org/study/general-conference/1976/10/our-own-liahona"
+   },
+   {
+    "n": 126,
+    "author": "Bruce R. McConkie",
+    "title": "Letter, 19 February 1981",
+    "where": "private letter, read in copies"
+   },
+   {
+    "n": 127,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "The Manifesto and the End of Plural Marriage",
+    "where": "Gospel Topics Essays, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/the-manifesto-and-the-end-of-plural-marriage"
+   },
+   {
+    "n": 128,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Peace and Violence among 19th-Century Latter-day Saints",
+    "where": "Gospel Topics Essays, read December 2026",
+    "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/peace-and-violence-among-19th-century-latter-day-saints"
+   },
+   {
+    "n": 129,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Statement on blood atonement",
+    "where": "Deseret News, 18 June 2010",
+    "url": "https://www.deseret.com/2010/6/18/20122138/mormon-church-statement-on-blood-atonement/"
+   },
+   {
+    "n": 130,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Teachings of Presidents of the Church: Joseph Smith",
+    "where": "chapter 36, 2007",
+    "url": "https://www.churchofjesuschrist.org/study/manual/teachings-joseph-smith/chapter-36"
+   },
+   {
+    "n": 131,
+    "author": "Russell M. Nelson",
+    "title": "“Becoming True Millennials”",
+    "where": "Worldwide devotional, 10 January 2016",
+    "url": "https://www.churchofjesuschrist.org/study/broadcasts/article/worldwide-devotionals/2016/01/becoming-true-millennials"
+   },
+   {
+    "n": 132,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "First Presidency messages, leadership session",
+    "where": "Church Newsroom, 4 April 2019",
+    "url": "https://newsroom.churchofjesuschrist.org/article/first-presidency-messages-general-conference-leadership-session-april-2019"
+   },
+   {
+    "n": 133,
+    "author": "Boyd K. Packer",
+    "title": "“The Candle of the Lord”",
+    "where": "Ensign, January 1983",
+    "url": "https://www.churchofjesuschrist.org/study/ensign/1983/01/the-candle-of-the-lord"
+   },
+   {
+    "n": 134,
+    "title": "What do we know about the location of the Garden of Eden?",
+    "where": "Ensign, January 1994",
+    "url": "https://www.churchofjesuschrist.org/study/ensign/1994/01/i-have-a-question/what-do-we-know-about-the-location-of-the-garden-of-eden"
+   },
+   {
+    "n": 135,
+    "author": "Joseph F. Smith",
+    "title": "Note on Elijah Able, about 1879, as published by W. Paul Reeve",
+    "where": "keepapitchinin.org, 18 January 2019",
+    "url": "https://keepapitchinin.org/2019/01/18/guest-post-newly-discovered-document-provides-dramatic-details-about-elijah-able-and-the-priesthood/"
+   },
+   {
+    "n": 136,
+    "title": "Council minutes on Elijah Able, 26 August 1908",
+    "where": "B. H. Roberts Foundation transcript",
+    "url": "https://bhroberts.org/records/RTW7tb-wo6Hab/joseph_fielding_smith_states_that_joseph_declared_ables_ordination_null_and_void"
+   },
+   {
+    "n": 137,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Church History Topics: Masonry",
+    "where": "churchofjesuschrist.org, read 2026",
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/masonry"
+   },
+   {
+    "n": 138,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Saints, volume 1, chapter 40",
+    "where": "Salt Lake City, 2018",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/40-united-in-an-everlasting-covenant"
+   },
+   {
+    "n": 139,
+    "title": "Report on the McLellin papers",
+    "where": "Church News, 24 October 1992"
+   },
+   {
+    "n": 140,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Book of Mormon Geography",
+    "where": "Gospel Topics, 2019",
+    "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography"
+   },
+   {
+    "n": 141,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Elijah Able",
+    "where": "Church History Topics",
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/elijah-able"
+   },
+   {
+    "n": 142,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Slavery and Abolition",
+    "where": "Church History Topics",
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/slavery-and-abolition"
+   },
+   {
+    "n": 143,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Restoration of the Melchizedek Priesthood",
+    "where": "Church History Topics",
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/restoration-of-the-melchizedek-priesthood"
+   },
+   {
+    "n": 144,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Lectures on Theology (“Lectures on Faith”)",
+    "where": "Church History Topics"
+   },
+   {
+    "n": 145,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Age of the Earth",
+    "where": "Topics and Questions"
+   },
+   {
+    "n": 146,
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Video on the translation of the Book of Mormon",
+    "where": "2020"
+   },
+   {
+    "n": 147,
+    "title": "“A Treasured Testament”",
+    "where": "Ensign, July 1993",
+    "url": "https://www.churchofjesuschrist.org/study/ensign/1993/07/a-treasured-testament"
+   },
+   {
+    "n": 148,
+    "title": "“Joseph the Seer”",
+    "where": "Ensign, October 2015",
+    "url": "https://www.churchofjesuschrist.org/study/ensign/2015/10/joseph-the-seer"
+   },
+   {
+    "n": 149,
+    "title": "The 1842 letter credited to Joseph Smith",
+    "where": "Church News, 26 August 2000"
+   },
+   {
+    "n": 150,
+    "author": "Joseph Smith",
+    "title": "On the Book of Mormon as the keystone, 1841",
+    "where": "History of the Church 4:461"
+   }
+  ]
+ },
+ {
+  "key": "replies",
+  "title": "Believers’ replies and research",
+  "items": [
+   {
+    "n": 151,
+    "author": "Matthew Roper",
+    "title": "“Anachronisms: Accidental Evidence in Book of Mormon Criticisms”",
+    "where": "Interpreter 65, 2025",
+    "url": "https://interpreterfoundation.org/journal/anachronisms-accidental-evidence-in-book-of-mormon-criticisms-chapter-3-metals-and-metallurgy/"
+   },
+   {
+    "n": 152,
+    "author": "FAIR",
+    "title": "“Horses”, in Book of Mormon Anachronisms",
+    "where": "fairlatterdaysaints.org, read December 2026",
+    "url": "https://www.fairlatterdaysaints.org/answers/Book_of_Mormon/Anachronisms/Animals/Horses"
+   },
+   {
+    "n": 153,
+    "author": "Scripture Central",
+    "title": "“Horses”, Evidence 388",
+    "where": "scripturecentral.org, read December 2026",
+    "url": "https://scripturecentral.org/evidence/horses"
+   },
+   {
+    "n": 154,
+    "author": "Stanford Carmack",
+    "title": "“The Implications of Past-Tense Syntax in the Book of Mormon”",
+    "where": "Interpreter 14, 2015",
+    "url": "https://doi.org/10.67160/pkd84309",
+    "note": "Read in summary (abstract)"
+   },
+   {
+    "n": 155,
+    "author": "Kent P. Jackson",
+    "title": "“Some Notes on Joseph Smith and Adam Clarke”",
+    "where": "Interpreter 40, 2020",
+    "url": "https://doi.org/10.67160/hav01327"
+   },
+   {
+    "n": 156,
+    "author": "Kent P. Jackson and Peter M. Jasinski",
+    "title": "“The Process of Inspired Translation”",
+    "where": "BYU Studies 42:2, 2003",
+    "url": "https://byustudies.byu.edu/article/the-process-of-inspired-translation-two-passages-translated"
+   },
+   {
+    "n": 157,
+    "author": "John W. Welch",
+    "title": "“Longevity of Book of Mormon People and the ‘Age of Man’”",
+    "where": "Latter-day Saint law professor, read December 2026"
+   },
+   {
+    "n": 158,
+    "author": "Michael D. Rhodes",
+    "title": "“Teaching the Book of Abraham Facsimiles”",
+    "where": "Religious Educator 4:2, 2003",
+    "url": "https://rsc.byu.edu/vol-4-no-2-2003/teaching-book-abraham-facsimiles"
+   },
+   {
+    "n": 159,
+    "author": "Kerry Muhlestein",
+    "title": "Interview on Egyptology and the Book of Abraham",
+    "where": "FAIR, 14 November 2013",
+    "url": "https://www.fairlatterdaysaints.org/blog/2013/11/14/egyptology-and-the-book-of-abraham-an-interview-with-egyptologist-kerry-muhlestein"
+   },
+   {
+    "n": 160,
+    "author": "John Gee and Stephen O. Smoot",
+    "title": "On the four sons of Horus",
+    "where": "BYU Studies, 2022"
+   },
+   {
+    "n": 161,
+    "author": "Royal Skousen",
+    "title": "“Textual Variants in the Isaiah Quotations in the Book of Mormon”",
+    "where": "in Isaiah in the Book of Mormon, page 382, 1998"
+   },
+   {
+    "n": 162,
+    "author": "Ethan Sproat",
+    "title": "On skins as clothing in the Book of Mormon",
+    "where": "Journal of Book of Mormon Studies, 2015"
+   },
+   {
+    "n": 163,
+    "author": "James E. Smith",
+    "title": "“How Many Nephites?”",
+    "where": "in Book of Mormon Authorship Revisited, pages 273 to 275, 1997"
+   },
+   {
+    "n": 164,
+    "author": "Kerry Muhlestein and Megan Hansen",
+    "title": "“The Work of Translating”",
+    "where": "Brigham Young University, 2016"
+   },
+   {
+    "n": 165,
+    "author": "M. Gary Hadfield",
+    "title": "On the death of Shiz",
+    "where": "BYU Studies 33:2, 1993"
+   },
+   {
+    "n": 166,
+    "title": "“Zeptah and Egyptes”",
+    "where": "BYU Studies, read December 2026",
+    "url": "https://byustudies.byu.edu/article/zeptah-and-egyptes"
+   },
+   {
+    "n": 167,
+    "title": "“The Hathor Cow (Facsimile 2, Figure 5)”",
+    "where": "BYU Studies, read December 2026",
+    "url": "https://byustudies.byu.edu/article/the-hathor-cow-facsimile-2-figure-5"
+   },
+   {
+    "n": 168,
+    "title": "“Joseph Smith and the Red Sea in 2 Nephi 19:1”, with Royal Skousen’s view",
+    "where": "Interpreter, read December 2026",
+    "url": "https://interpreterfoundation.org/journal/joseph-smith-and-the-red-sea-in-2-nephi-191"
+   },
+   {
+    "n": 169,
+    "author": "Scripture Central",
+    "title": "KnoWhy 420, on Passover",
+    "where": "scripturecentral.org, read December 2026"
+   },
+   {
+    "n": 170,
+    "author": "Royal Skousen",
+    "title": "Analysis of Textual Variants of the Book of Mormon (2 Nephi 19:1)",
+    "where": "Provo, 2004 to 2009"
+   },
+   {
+    "n": 171,
+    "title": "Chronology of the Hofmann case",
+    "where": "BYU Studies, read December 2026"
+   },
+   {
+    "n": 172,
+    "author": "John W. Welch",
+    "title": "“Timing the Translation of the Book of Mormon”",
+    "where": "BYU Studies 57:4, 2018",
+    "url": "https://byustudies.byu.edu/article/timing-the-translation-of-the-book-of-mormon-days-and-hours-never-to-be-forgotten"
+   },
+   {
+    "n": 173,
+    "author": "John W. Welch",
+    "title": "On Melchizedek in Alma 13",
+    "where": "1990"
+   },
+   {
+    "n": 174,
+    "author": "John L. Hilton",
+    "title": "“On Verifying Wordprint Studies: Book of Mormon Authorship”",
+    "where": "BYU Studies, 1990",
+    "url": "https://byustudies.byu.edu/article/on-verifying-wordprint-studies-book-of-mormon-authorship"
+   },
+   {
+    "n": 175,
+    "author": "Paul J. Fields, G. Bruce Schaalje and Matthew Roper",
+    "title": "On computer studies of who wrote the Book of Mormon",
+    "where": "2011"
+   },
+   {
+    "n": 176,
+    "author": "Michael D. Rhodes",
+    "title": "“A Translation and Commentary of the Joseph Smith Hypocephalus”",
+    "where": "BYU Studies 17, 1977",
+    "url": "https://byustudies.byu.edu/article/a-translation-and-commentary-of-the-joseph-smith-hypocephalus"
+   },
+   {
+    "n": 177,
+    "author": "Michael D. Rhodes",
+    "title": "“The Joseph Smith Hypocephalus... Seventeen Years Later”",
+    "where": "1994"
+   },
+   {
+    "n": 178,
+    "author": "Stephen O. Smoot and John Gee",
+    "title": "“The Idolatrous Priest (Facsimile 1, Figure 3)”",
+    "where": "BYU Studies, 2022",
+    "url": "https://byustudies.byu.edu/article/the-idolatrous-priest-facsimile-1-figure-3"
+   },
+   {
+    "n": 179,
+    "author": "Scripture Central",
+    "title": "“All the Ships of the Sea”",
+    "where": "scripturecentral.org"
+   },
+   {
+    "n": 180,
+    "author": "George Reynolds",
+    "title": "Commentary on 2 Nephi 10",
+    "where": "1899"
+   }
+  ]
+ },
+ {
+  "key": "scholars",
+  "title": "Historians, Egyptologists and reporters",
+  "items": [
+   {
+    "n": 181,
+    "author": "Dan Vogel",
+    "title": "“Anti-Universalist Rhetoric in the Book of Mormon”",
+    "where": "in New Approaches to the Book of Mormon, edited by Brent Lee Metcalfe, 1993"
+   },
+   {
+    "n": 182,
+    "author": "Klaus Baer",
+    "title": "“The Breathing Permit of Hor”",
+    "where": "Dialogue 3:3, 1968",
+    "url": "https://doi.org/10.2307/45224026"
+   },
+   {
+    "n": 183,
+    "author": "Robert K. Ritner",
+    "title": "“The ‘Breathing Permit of Hor’ Thirty-four Years Later”",
+    "where": "Dialogue 33:4, 2000",
+    "url": "https://doi.org/10.2307/45226742"
+   },
+   {
+    "n": 184,
+    "author": "Stephen E. Thompson",
+    "title": "“Egyptology and the Book of Abraham”",
+    "where": "Dialogue 28:1, 1995",
+    "url": "https://doi.org/10.2307/45228487"
+   },
+   {
+    "n": 185,
+    "author": "Thomas G. Alexander",
+    "title": "“B. H. Roberts and the Book of Mormon”",
+    "where": "Dialogue 19:4, 1986",
+    "url": "https://doi.org/10.2307/45225525"
+   },
+   {
+    "n": 186,
+    "author": "Haley Wilson and Thomas Wayment",
+    "title": "“A Recently Recovered Source: Rethinking Joseph Smith’s Bible Translation”",
+    "where": "BYU Journal of Undergraduate Research, 2017",
+    "url": "https://scholarsarchive.byu.edu/jur/vol2017/iss1/310/",
+    "note": "Read as quoted on other pages"
+   },
+   {
+    "n": 187,
+    "author": "U.S. Securities and Exchange Commission",
+    "title": "Order 34-96951, Ensign Peak Advisors",
+    "where": "sec.gov, 21 February 2023",
+    "url": "https://www.sec.gov/files/litigation/admin/2023/34-96951.pdf"
+   },
+   {
+    "n": 188,
+    "title": "Report on Ensign Peak, with Roger Clarke",
+    "where": "Wall Street Journal, 8 February 2020",
+    "note": "Read in a published copy"
+   },
+   {
+    "n": 189,
+    "author": "Stan Larson",
+    "title": "“The Odyssey of Thomas Stuart Ferguson”",
+    "where": "Dialogue 23:1, 1990",
+    "url": "https://www.dialoguejournal.com/wp-content/uploads/sbi/issues/V23N01.pdf"
+   },
+   {
+    "n": 190,
+    "author": "Dee F. Green",
+    "title": "“Book of Mormon Archaeology: The Myths and the Alternatives”",
+    "where": "Dialogue 4:2, 1969",
+    "url": "https://www.dialoguejournal.com/wp-content/uploads/sbi/articles/Dialogue_V04N02_73.pdf"
+   },
+   {
+    "n": 191,
+    "author": "Kevin L. Barney",
+    "title": "“The Joseph Smith Translation and Ancient Texts of the Bible”",
+    "where": "Dialogue 19:3, 1986",
+    "url": "https://www.dialoguejournal.com/wp-content/uploads/sbi/articles/Dialogue_V19N03_87.pdf"
+   },
+   {
+    "n": 192,
+    "author": "Kenneth W. Godfrey",
+    "title": "On the Zelph accounts",
+    "where": "1989"
+   },
+   {
+    "n": 193,
+    "author": "Los Angeles Times",
+    "title": "Report on the changed temple ceremony, read in published excerpts",
+    "where": "1990"
+   },
+   {
+    "n": 194,
+    "title": "Reports on the temple changes of 2023",
+    "where": "Religion News Service and The Salt Lake Tribune, February 2023",
+    "url": "https://religionnews.com/2023/02/10/more-jesus-less-touching-14-changes-to-the-mormon-temple-endowment-ceremony/"
+   },
+   {
+    "n": 195,
+    "author": "Brent Lee Metcalfe",
+    "title": "“The Priority of Mosiah”",
+    "where": "New Approaches to the Book of Mormon, Salt Lake City, 1993"
+   },
+   {
+    "n": 196,
+    "title": "First Presidency letter on the living allowance, dated 2014, leaked in 2017; the church did not say if it was real",
+    "where": "read in news reports, January 2017"
+   },
+   {
+    "n": 197,
+    "title": "Mark Hofmann",
+    "where": "Utah History Encyclopedia, read December 2026"
+   },
+   {
+    "n": 198,
+    "author": "Dallin Oaks",
+    "title": "On the talk of 15 October 1985",
+    "where": "The Salt Lake Tribune, as quoted, 27 October 1985"
+   },
+   {
+    "n": 199,
+    "author": "B. H. Roberts",
+    "title": "Studies of the Book of Mormon",
+    "where": "written 1922, printed 1985",
+    "url": "https://archive.org/details/studiesofbookofm00bhro"
+   },
+   {
+    "n": 200,
+    "author": "David P. Wright",
+    "title": "On Alma 13 and Hebrews 7",
+    "where": "in New Approaches to the Book of Mormon, 1993"
+   },
+   {
+    "n": 201,
+    "author": "Robert K. Ritner",
+    "title": "The Joseph Smith Egyptian Papyri",
+    "where": "a complete edition of the papyri"
+   },
+   {
+    "n": 202,
+    "author": "German Archaeological Institute",
+    "title": "The altars in Yemen that name the tribe N H M",
+    "where": "altar re-created in the film"
+   }
+  ]
+ },
+ {
+  "key": "science",
+  "title": "Science",
+  "items": [
+   {
+    "n": 203,
+    "author": "Behar and others",
+    "title": "“The Matrilineal Ancestry of Ashkenazi Jewry”",
+    "where": "American Journal of Human Genetics, 2006",
+    "url": "https://doi.org/10.1086/500307",
+    "note": "Read in summary (abstract)"
+   },
+   {
+    "n": 204,
+    "author": "Carmi and others",
+    "title": "“Sequencing an Ashkenazi reference panel...”",
+    "where": "Nature Communications, 2014",
+    "url": "https://doi.org/10.1038/ncomms5835",
+    "note": "Read in summary (abstract)"
+   },
+   {
+    "n": 205,
+    "author": "Raghavan and others",
+    "title": "“Genomic evidence for the Pleistocene and recent population history of Native Americans”",
+    "where": "Science, 2015",
+    "url": "https://doi.org/10.1126/science.aab3884"
+   },
+   {
+    "n": 206,
+    "author": "Rasmussen and others",
+    "title": "“The ancestry and affiliations of Kennewick Man”",
+    "where": "Nature, 2015",
+    "url": "https://doi.org/10.1038/nature14625"
+   },
+   {
+    "n": 207,
+    "author": "Llamas and others",
+    "title": "“Ancient mitochondrial DNA provides high-resolution time scale of the peopling of the Americas”",
+    "where": "Science Advances, 2016",
+    "url": "https://doi.org/10.1126/sciadv.1501385",
+    "note": "Read in summary (abstract)"
+   },
+   {
+    "n": 208,
+    "author": "Moreno-Mayar and others",
+    "title": "“Early human dispersals within the Americas”",
+    "where": "Science, 2018",
+    "url": "https://doi.org/10.1126/science.aav2621",
+    "note": "Read in summary (abstract)"
+   },
+   {
+    "n": 209,
+    "author": "Posth and others",
+    "title": "“Reconstructing the Deep Population History of Central and South America”",
+    "where": "Cell, 2018",
+    "url": "https://doi.org/10.1016/j.cell.2018.10.027",
+    "note": "Read in summary (abstract)"
+   },
+   {
+    "n": 210,
+    "author": "Nakatsuka and others",
+    "title": "“A Paleogenomic Reconstruction of the Deep Population History of the Andes”",
+    "where": "Cell, 2020",
+    "url": "https://doi.org/10.1016/j.cell.2020.04.015",
+    "note": "Read in summary (abstract)"
+   },
+   {
+    "n": 211,
+    "author": "Fernandes and others",
+    "title": "“A genetic history of the pre-contact Caribbean”",
+    "where": "Nature, 2020",
+    "url": "https://doi.org/10.1038/s41586-020-03053-2",
+    "note": "Read in summary (abstract)"
+   },
+   {
+    "n": 212,
+    "author": "Ioannidis and others",
+    "title": "“Native American gene flow into Polynesia predating Easter Island settlement”",
+    "where": "Nature, 2020",
+    "url": "https://doi.org/10.1038/s41586-020-2487-2",
+    "note": "Read in summary (abstract)"
+   },
+   {
+    "n": 213,
+    "author": "Barquera and others",
+    "title": "“Ancient genomes reveal insights into ritual life at Chichén Itzá”",
+    "where": "Nature, 2024",
+    "url": "https://doi.org/10.1038/s41586-024-07509-7"
+   },
+   {
+    "n": 214,
+    "author": "Bennett and others",
+    "title": "“Evidence of humans in North America during the Last Glacial Maximum”",
+    "where": "Science, 2021",
+    "url": "https://doi.org/10.1126/science.abg7586"
+   },
+   {
+    "n": 215,
+    "author": "Bird and others",
+    "title": "“p3k14c, a synthetic global database of archaeological radiocarbon dates”",
+    "where": "Scientific Data, 2022",
+    "url": "https://doi.org/10.1038/s41597-022-01118-7"
+   },
+   {
+    "n": 216,
+    "author": "Kuitems and others",
+    "title": "“Evidence for European presence in the Americas in AD 1021”",
+    "where": "Nature, 2021",
+    "url": "https://doi.org/10.1038/s41586-021-03972-8",
+    "note": "Read in summary (abstract)"
+   },
+   {
+    "n": 217,
+    "author": "Taylor and others",
+    "title": "“Early dispersal of domestic horses into the Great Plains and northern Rockies”",
+    "where": "Science 379, 2023",
+    "url": "https://doi.org/10.1126/science.adc9691"
+   },
+   {
+    "n": 218,
+    "author": "Miller and others",
+    "title": "“Post-Pleistocene Horses (Equus) from México”",
+    "where": "Texas Journal of Science 74, 2022",
+    "url": "https://doi.org/10.32011/txjsci_74_1_article5"
+   },
+   {
+    "n": 219,
+    "author": "Vaughn and others",
+    "title": "“Hematite mining in the ancient Americas: Mina Primavera”",
+    "where": "JOM 59, 2007",
+    "url": "https://doi.org/10.1007/s11837-007-0145-x"
+   },
+   {
+    "n": 220,
+    "author": "Inselmann and others",
+    "title": "“Warriors from the south? Arrowheads from the Tollense Valley and Central Europe”",
+    "where": "Antiquity, 2024",
+    "url": "https://doi.org/10.15184/aqy.2024.140"
+   },
+   {
+    "n": 221,
+    "author": "U.S. Geological Survey",
+    "title": "Study confirms age of oldest fossil human footprints in North America",
+    "where": "usgs.gov, read December 2026",
+    "url": "https://www.usgs.gov/news/national-news-release/study-confirms-age-oldest-fossil-human-footprints-north-america"
+   },
+   {
+    "n": 222,
+    "author": "U.S. Geological Survey",
+    "title": "How fast do tectonic plates move?",
+    "where": "usgs.gov, read December 2026",
+    "url": "https://www.usgs.gov/faqs/how-fast-do-tectonic-plates-move"
+   },
+   {
+    "n": 223,
+    "author": "National Park Service",
+    "title": "Fort Randall",
+    "where": "nps.gov, read December 2026",
+    "url": "https://www.nps.gov/mnrr/learn/historyculture/fortrandall.htm"
+   },
+   {
+    "n": 224,
+    "author": "Perry and others",
+    "title": "Human breathing figures used in the boat model",
+    "where": "NASA, 2012",
+    "url": "https://ntrs.nasa.gov/api/citations/20120015343/downloads/20120015343.pdf"
+   },
+   {
+    "n": 225,
+    "author": "Arnold and Libby",
+    "title": "“Age Determinations by Radiocarbon Content”",
+    "where": "Science 110, 1949",
+    "url": "https://doi.org/10.1126/science.110.2869.678"
+   },
+   {
+    "n": 226,
+    "author": "Sanger and others",
+    "title": "“DNA sequencing with chain-terminating inhibitors”",
+    "where": "PNAS 74, 1977",
+    "url": "https://doi.org/10.1073/pnas.74.12.5463"
+   },
+   {
+    "n": 227,
+    "author": "Behar and others",
+    "title": "“Counting the Founders”",
+    "where": "PLoS ONE 3, 2008",
+    "url": "https://doi.org/10.1371/journal.pone.0002062"
+   },
+   {
+    "n": 228,
+    "author": "Pigati and others",
+    "title": "“Independent age estimates resolve the controversy of ancient human footprints at White Sands”",
+    "where": "Science 382, 2023",
+    "url": "https://doi.org/10.1126/science.adh5007"
+   },
+   {
+    "n": 229,
+    "author": "Holliday and others",
+    "title": "“Paleolake geochronology supports Last Glacial Maximum (LGM) age for human tracks at White Sands, New Mexico”",
+    "where": "Science Advances 11, 2025",
+    "url": "https://doi.org/10.1126/sciadv.adv4951"
+   },
+   {
+    "n": 230,
+    "author": "Jablonski and Chaplin",
+    "title": "“Human skin pigmentation as an adaptation to UV radiation”",
+    "where": "PNAS 107, 2010",
+    "url": "https://doi.org/10.1073/pnas.0914628107"
+   },
+   {
+    "n": 231,
+    "author": "Philip de Barros",
+    "title": "“Bassar”, on a traditional iron-making centre in West Africa",
+    "where": "Africa 56, 1986",
+    "url": "https://doi.org/10.1017/s0001972000041553"
+   },
+   {
+    "n": 232,
+    "author": "Aldenderfer and others",
+    "title": "“Four-thousand-year-old gold artifacts from the Lake Titicaca basin, southern Peru”",
+    "where": "PNAS 105, 2008",
+    "url": "https://doi.org/10.1073/pnas.0710937105"
+   },
+   {
+    "n": 233,
+    "author": "Simmons and Shugar",
+    "title": "Archaeometallurgy in Mesoamerica",
+    "where": "2013",
+    "url": "https://doi.org/10.5876/9781607322009.c01"
+   },
+   {
+    "n": 234,
+    "author": "Dorothy Hosler",
+    "title": "“West Mexican Metallurgy: Revisited and Revised”",
+    "where": "Journal of World Prehistory 22, 2009",
+    "url": "https://doi.org/10.1007/s10963-009-9021-7",
+    "note": "Read in summary (abstract)"
+   },
+   {
+    "n": 235,
+    "author": "Wallace",
+    "title": "On the Norse camp in Newfoundland",
+    "where": "2003"
+   },
+   {
+    "n": 236,
+    "author": "Starley and Cubitt",
+    "title": "On the battlefield of Towton",
+    "where": "2014"
+   },
+   {
+    "n": 237,
+    "title": "Report on the battle of Towton",
+    "where": "Archaeology magazine, 2011"
+   },
+   {
+    "n": 238,
+    "author": "Torres Montes and others",
+    "title": "On lime plaster at Teotihuacan",
+    "where": "2004"
+   },
+   {
+    "n": 239,
+    "author": "National Park Service",
+    "title": "Little barley (Hordeum pusillum)",
+    "where": "nps.gov"
+   }
+  ]
+ },
+ {
+  "key": "data",
+  "title": "Data",
+  "items": [
+   {
+    "n": 240,
+    "author": "lifehug",
+    "title": "Book of Mormon authorship: word-run comparison",
+    "where": "GitHub, CC BY 4.0, read December 2026",
+    "url": "https://github.com/lifehug/book-of-mormon-authorship"
+   },
+   {
+    "n": 241,
+    "title": "Neotoma Paleoecology Database",
+    "where": "neotomadb.org, read December 2026",
+    "url": "https://www.neotomadb.org"
+   },
+   {
+    "n": 242,
+    "title": "GeoNames",
+    "where": "geonames.org, CC BY 4.0, read December 2026",
+    "url": "https://www.geonames.org"
+   },
+   {
+    "n": 243,
+    "author": "Duane Johnson",
+    "title": "Full texts of old books",
+    "where": "book collection on github.com"
+   }
+  ]
+ }
+]

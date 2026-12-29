@@ -4,6 +4,7 @@ import Hub from './pages/Hub'
 
 const EarthDebunk = lazy(() => import('./pages/EarthDebunk'))
 const BookOfMormon = lazy(() => import('./pages/BookOfMormon'))
+const FilmSources = lazy(() => import('./pages/FilmSources'))
 const Evolution = lazy(() => import('./pages/Evolution'))
 const MoonLanding = lazy(() => import('./pages/MoonLanding'))
 const Sunscreen = lazy(() => import('./pages/Sunscreen'))
@@ -34,6 +35,7 @@ export default function App() {
           <Route path="/" element={<Hub />} />
           <Route path="/earth" element={<EarthDebunk />} />
           <Route path="/book-of-mormon" element={<BookOfMormon />} />
+          <Route path="/book-of-mormon/sources" element={<FilmSources />} />
           <Route path="/evolution" element={<Evolution />} />
           <Route path="/moon-landing" element={<MoonLanding />} />
           <Route path="/sunscreen" element={<Sunscreen />} />
