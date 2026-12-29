@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { TopBar } from '../components/ui'
 import groups from '../data/filmSources.json'
 
-const TITLE = '54 Problems With the Book of Mormon, Tested One by One'
+const TITLE = '54 Problems With the Book of Mormon: Can They Be Explained?'
 // Set this to the video's address once the film is public; the button then appears.
 const FILM_URL = null
 
