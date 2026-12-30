@@ -4,8 +4,7 @@ import { TopBar } from '../components/ui'
 import groups from '../data/filmSources.json'
 
 const TITLE = '54 Problems With the Book of Mormon: Can They Be Explained?'
-// Set this to the video's address once the film is public; the button then appears.
-const FILM_URL = null
+const FILM_URL = 'https://youtu.be/sfZfSN0hzdQ'
 
 const total = groups.reduce((sum, g) => sum + g.items.length, 0)
 const host = (url) => new URL(url).hostname.replace(/^www\./, '')
@@ -63,7 +62,10 @@ export default function FilmSources() {
             {total} first printings, letters, church publications, believers’ replies and scientific papers.
             Open them and check our work.
           </p>
-          {FILM_URL && <a className="btn primary" href={FILM_URL}>Watch the film</a>}
+          <a className="src-watch" href={FILM_URL} target="_blank" rel="noopener noreferrer">
+            <img src="/film/book-of-mormon-54.jpg" width="1280" height="720" alt="" />
+            <span className="btn primary">Watch the film</span>
+          </a>
         </header>
 
         <div className="src-tools">
