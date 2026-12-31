@@ -163,7 +163,8 @@ export default function Hub() {
 
         <p className="hub-foot">
           Every chart on this site is generated from the underlying data or from the cited papers — no stock graphics.
-          Think we got something wrong? The full 20-test stylometry dashboard is <a href="/stylometric/index.html">here</a> with every number exposed.
+          Read the full Bible &amp; Book of Mormon with critical notes in <a href="/scripture/">Scripture Unveiled</a>,
+          or inspect every number in the 20-test stylometry dashboard <a href="/stylometric/index.html">here</a>.
         </p>
       </div>
     </div>
